@@ -61,11 +61,13 @@ Select the shaft, then in **Properties**:
 | `height` | number (mm) | — | Or an unconnected height. |
 
 ```text
-shaft {"boundary": [[3000,2000],[5000,2000],[5000,4000],[3000,4000]]}
-shaft {"boundary": [[3000,2000],[5000,2000],[5000,4000],[3000,4000]], "level": "Level 1", "height": 9000}
+wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
+floor {}
+@s = shaft {"boundary": [[3000,2000],[5000,2000],[5000,4000],[3000,4000]]}
+shaft {"boundary": [[6000,2000],[7000,2000],[7000,4000],[6000,4000]], "level": "Level 1", "height": 9000}
 ```
 
-**Returns** `{"id": <shaft>}`.
+**Returns** `{"id": <shaft>}`. `modify` returns the shaft as `elements` shows it; `edit_boundary {id}` returns its `sketch` lines.
 
 **Effect:** floors, ceilings and roofs whose span it reaches are cut through over the outline (`Model::less_shafts`), in
 3D, sections, areas, volumes and IFC. A room containing it as a free island loses its area.
@@ -73,9 +75,9 @@ shaft {"boundary": [[3000,2000],[5000,2000],[5000,4000],[3000,4000]], "level": "
 ### Changing a shaft
 
 ```text
-modify {"id": <shaft>, "top_level": "Level 2"}
-modify {"id": <shaft>, "base_offset": -500}
-edit_boundary {"id": <shaft>}
+modify {"id": "@s", "top_level": "Level 2"}
+modify {"id": "@s", "base_offset": -500}
+edit_boundary {"id": "@s"}
 ```
 
 ### Related

@@ -13,6 +13,9 @@
 - [[Levels and Grids]]
 - [[Walls]]
 - [[Doors and Windows]]
+- [[Floors]]
+- [[Ceilings]]
+- [[Shafts]]
 
 **Help build BIMCraft**
 - [[Contributing]]

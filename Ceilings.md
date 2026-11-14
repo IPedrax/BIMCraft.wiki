@@ -78,27 +78,29 @@ Select it (in a ceiling plan, a section or 3D), then in **Properties**:
 | `openings` | `[[[x,y], …], …]` | `[]` | Holes inside `boundary`, apart from each other. |
 | `sketch` | lines | — | Or sketch lines, as for `floor` ([[Sketch Mode]]). |
 | `level` | name or id | the lowest level | |
-| `type` | string | the first ceiling type | `Generic - 20mm`, `Tile 600 x 600` in an English project. |
+| `type` | string | `Generic - 20mm` | Or `Tile 600 x 600`, in an English project. |
 | `offset` | number (mm) | `2600` | Height of the **underside** above the level. |
 
 One of `point`, `boundary` or `sketch` is required.
 
 ```text
-ceiling {"point": [2000, 3000]}
+wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
+wall {"points": [[4000,0],[4000,6000]], "type": "Interior - 100mm"}
+@c = ceiling {"point": [2000, 3000]}
 ceiling {"point": [6000, 3000], "type": "Tile 600 x 600", "offset": 2700}
 ceiling {"boundary": [[0,0],[4000,0],[4000,3000],[0,3000]], "offset": 2400}
 ```
 
-**Returns** `{"id": <ceiling>}` and its area.
+**Returns** `{"id": <ceiling>, "area_m2": …}`.
 
 **Checks:** outlines and openings must be simple (as for `floor`). `point` must be inside a room bounded by walls on that level.
 
 ### Changing a ceiling
 
 ```text
-modify {"id": <ceiling>, "offset": 2800}
-modify {"id": <ceiling>, "type": "Tile 600 x 600"}
-edit_boundary {"id": <ceiling>}
+modify {"id": "@c", "offset": 2800}
+modify {"id": "@c", "type": "Tile 600 x 600"}
+edit_boundary {"id": "@c"}
 ```
 
 `edit_boundary` works as for floors: without `sketch` it returns the outline and holes as editable lines.

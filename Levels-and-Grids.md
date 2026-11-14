@@ -110,7 +110,7 @@ Adds a level. Its floor plan and ceiling plan are made with it.
 | Param | Type | Default | Meaning |
 |---|---|---|---|
 | `elevation` | number (mm) | required | Height above the internal origin. Negative is allowed. |
-| `name` | string | next in series (*Level 3*, in the project's language) | Must be unique among levels. |
+| `name` | string | a numbered name (*Level 3*, *Level 4*…, in the project's language) | Must be unique among levels. |
 | `extent` | `[[x,y],[x,y]]` | the model's extent plus 1 m | South-west then north-east corner of the level's plane in plan. |
 | `elevation_base` | `base` \| `survey` | `base` | What the level head measures from: the Project Base Point or the Survey Point. |
 
@@ -122,9 +122,17 @@ level {"elevation": 9000, "extent": [[-2000,-2000],[12000,10000]]}
 
 Returns `{"id": <level id>, "name": "<name>"}`.
 
-**Changing a level:** `modify {"id": <level>, "elevation": 3200}`, `modify {"id": <level>, "name": "Ground"}`,
-`modify {"id": <level>, "extent": [[x,y],[x,y]]}`, `modify {"id": <level>, "computation_height": 1000}`. A plan's view
-range is a field of the level: `modify {"id": <level>, "view_range": {"cut": 1500}}` (merged: the other values stay).
+**Changing a level** with `modify`. A plan's view range is a field of the level, merged (the other values stay):
+
+```text
+@top = level {"elevation": 12000, "name": "Top"}
+modify {"id": "@top", "elevation": 12500}
+modify {"id": "@top", "name": "Parapet"}
+modify {"id": "@top", "computation_height": 1000}
+modify {"id": "@top", "view_range": {"cut": 1500}}
+```
+
+`modify` returns the element as `elements` shows it (`elevation`, `computation_height`, `view_range`, …).
 
 **Referring to levels:** commands that take `level`, `top_level` or similar accept the level's **name or id**. Read the
 names from `inspect` (`levels: [{id, name, elevation}]`): they follow the project's language.

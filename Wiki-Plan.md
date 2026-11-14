@@ -44,9 +44,9 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Levels and Grids]] | Level, Grid | ✅ |
 | [[Walls]] | Wall, Flip, Attach Top/Base | ✅ |
 | [[Doors and Windows]] | Door, Window | ✅ |
-| [[Floors]] | Floor, slope arrow | planned |
-| [[Ceilings]] | Ceiling | planned |
-| [[Shafts]] | Shaft Opening | planned |
+| [[Floors]] | Floor, slope arrow | ✅ |
+| [[Ceilings]] | Ceiling | ✅ |
+| [[Shafts]] | Shaft Opening | ✅ |
 | [[Sketch Mode]] | Sketch, Edit Boundary | planned |
 | [[Shape Editing]] | Modify Sub Elements, Add Point, Add Split Line, Reset Shape, Falls | planned |
 | [[Roofs and Dormers]] | Roof by Footprint, Roof by Extrusion, Gable Edge, Dormer | planned |

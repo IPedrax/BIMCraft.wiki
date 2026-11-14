@@ -172,7 +172,7 @@ Makes **one wall per segment** of a polyline. Consecutive walls are joined.
 |---|---|---|---|
 | `points` | `[[x,y], …]` (mm) | required | The location line's points. Two or more. |
 | `closed` | bool | `false` | Adds a segment from the last point back to the first and joins it. |
-| `type` | string | the first wall type | Wall type **name** (see `inspect` → `types.wall`). |
+| `type` | string | `Generic - 200mm` (the project's generic type) | Wall type **name** (see `inspect` → `types.wall`). |
 | `level` | name or id | the lowest level | Base level. |
 | `base_offset` | number (mm) | `0` | Base above (negative: below) the level. |
 | `top_level` | name or id | the next level up | The level the top goes to. |
@@ -186,19 +186,20 @@ Makes **one wall per segment** of a polyline. Consecutive walls are joined.
 
 **Orientation:** the exterior is to the **left** of start→end. Clockwise loops face out.
 
-**Without a top:** with no `top_level` and no `height`, the wall goes up to the next level; if there is no level above, give
-`height`.
+**Without a top:** with no `top_level` and no `height`, the wall goes up to the next level; on the top level, where there is
+none, it gets an unconnected height of 3000 mm.
 
 ```text
+level {"elevation": 6000, "name": "Roof"}
 # A closed 8 × 6 m box of 300 mm exterior walls, facing out
-wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
+@box = wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
 # An interior partition
-wall {"points": [[4000,0],[4000,6000]], "type": "Interior - 100mm"}
+@inner = wall {"points": [[4000,0],[4000,6000]], "type": "Interior - 100mm"}
 # A 1100 mm balustrade wall that rooms ignore
-wall {"points": [[0,7000],[8000,7000]], "type": "Interior - 100mm", "height": 1100, "room_bounding": false}
+@low = wall {"points": [[0,7000],[8000,7000]], "type": "Interior - 100mm", "height": 1100, "room_bounding": false}
 # A half-circle bay, drawn along its outside finish face
-wall {"points": [[8000,1000],[8000,5000]], "arc": 180, "type": "Exterior - 300mm", "location": "exterior-finish"}
-# Walls on Level 2 up to a roof level, 300 mm below it
+@bay = wall {"points": [[12000,1000],[12000,5000]], "arc": 180, "type": "Exterior - 300mm", "location": "exterior-finish"}
+# A wall on Level 2 up to the Roof level, 300 mm below it
 wall {"points": [[0,0],[0,6000]], "level": "Level 2", "top_level": "Roof", "top_offset": -300}
 ```
 
@@ -215,15 +216,17 @@ wall {"points": [[0,0],[0,6000]], "level": "Level 2", "top_level": "Roof", "top_
 `modify {"id": <wall>, …fields}` or `modify {"ids": [...], …}` changes any field `elements` shows. Useful wall fields:
 
 ```text
-modify {"id": 100005, "type": "Generic - 200mm"}
-modify {"ids": [100005, 100006], "height": 2700}
-modify {"id": 100005, "top_level": "Roof", "top_offset": -200}
-modify {"id": 100005, "base_offset": -150}
-modify {"id": 100005, "location": "exterior-finish"}
-modify {"id": 100005, "room_bounding": false}
-modify {"id": 100005, "attach_top": 100020}
-modify {"id": 100005, "join": false}
+modify {"id": "@box.ids.0", "type": "Generic - 200mm"}
+modify {"ids": ["@box.ids.1", "@box.ids.2"], "height": 2700}
+modify {"id": "@box.ids.0", "top_level": "Roof", "top_offset": -200}
+modify {"id": "@box.ids.0", "base_offset": -150}
+modify {"id": "@box.ids.3", "location": "exterior-finish"}
+modify {"id": "@low.ids.0", "room_bounding": true}
+modify {"id": "@inner.ids.0", "join": false}
 ```
+
+(These continue the script above: `"@box.ids.0"` is the first wall `@box` made. Outside a script, use the ids the
+command returned.) `modify` returns the element as `elements` shows it; with `ids`, `{"modified": [ids]}`.
 
 - Changing `location` keeps the wall where it is (its points are recomputed onto the new line).
 - `join: false` is Revit's *Disallow Join*: its ends stay square, and it neither stretches with neighbours nor pulls them.
@@ -236,10 +239,10 @@ modify {"id": 100005, "join": false}
 | `ids` | `[id, …]` | Walls to turn round about their location lines. |
 
 ```text
-flip {"ids": [100005, 100006]}
+flip {"ids": ["@box.ids.0", "@box.ids.1"]}
 ```
 
-Their exterior sides change sides; doors and windows stay where they are.
+Returns `{"flipped": [ids]}`. Their exterior sides change sides; doors and windows stay where they are.
 
 ### `wall_length`
 
@@ -252,7 +255,7 @@ Both ends free or both joined: both move evenly. One joined: the free end moves.
 `{moved, by, length}`.
 
 ```text
-wall_length {"id": 100009, "value": 3500}
+wall_length {"id": "@low.ids.0", "value": 3500}
 ```
 
 ### Related

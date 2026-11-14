@@ -113,7 +113,7 @@ files: see [[Components and Families]]. Names follow the project's language.
 | `at` | `[x,y]` (mm) | — | A point on a wall: the door goes in the wall under it, centred there. Use `at` **or** `wall`. |
 | `wall` | id | — | The host wall, with `offset`. |
 | `offset` | number (mm) | — | Distance from the wall's **start** to the door's middle (with `wall`; with `at` it overrides where along the wall). |
-| `type` | string | the project's first door type, or the family's first type | A project door type name, or with `family` the family's type name. |
+| `type` | string | `Single 900 x 2100`, or with `family` the family's first type | A project door type name, or with `family` the family's type name. |
 | `family` | string | — | A door family's name (`Single Door`, `Double Door`, `Sliding Door`…). |
 | `level` | name or id | see below | Without it: the lowest level at or above elevation 0 whose plan cuts a wall at `at`, else the highest below 0. A level other than the wall's places the door at that level's elevation; otherwise at the wall's base. |
 | `mark` | string | next in the series | Its label. |
@@ -121,9 +121,10 @@ files: see [[Components and Families]]. Names follow the project's language.
 | `flip_hand` | bool | `false` | Hinge on the other side. |
 
 ```text
-door {"at": [2000, 0]}
-door {"wall": 100008, "offset": 1500, "type": "Single 800 x 2100", "flip_hand": true}
-door {"at": [4000, 3000], "family": "Double Door", "type": "1500 x 2100", "mark": "D-Main"}
+@box = wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
+@d1 = door {"at": [2000, 0]}
+door {"wall": "@box.ids.0", "offset": 1500, "type": "Single 800 x 2100", "flip_hand": true}
+door {"at": [5000, 6000], "family": "Double Door", "type": "1500 x 2100", "mark": "D-Main"}
 ```
 
 **Returns** `{"id": <door>, "host": <wall>, "mark": "<mark>", "offset": <mm from the wall's start>}`.
@@ -136,10 +137,12 @@ Same params as `door` except `flip_hand`, plus:
 |---|---|---|---|
 | `sill` | number (mm) | the type's sill (a family's `Sill Height`) | Height of the sill above the wall's base. Must be under the wall's top. |
 
+The default window type is `Fixed 1200 x 1500` (sill 900).
+
 ```text
-window {"at": [8000, 3000]}
-window {"at": [0, 3000], "sill": 900, "type": "Fixed 1200 x 1500"}
-window {"wall": 100006, "offset": 2000, "family": "Casement Window", "type": "1200 x 1500"}
+@w1 = window {"at": [8000, 3000]}
+window {"at": [0, 4500], "sill": 900, "type": "Fixed 1200 x 1500"}
+window {"wall": "@box.ids.1", "offset": 2000, "family": "Casement Window", "type": "1200 x 1500"}
 ```
 
 **Returns** the same shape as `door`.
@@ -154,12 +157,14 @@ window {"wall": 100006, "offset": 2000, "family": "Casement Window", "type": "12
 ### Changing them
 
 ```text
-modify {"id": 100010, "offset": 2500}
-modify {"id": 100010, "flip_facing": true, "flip_hand": true}
-modify {"id": 100011, "sill": 1100}
-modify {"id": 100011, "type": "Fixed 600 x 900"}
-modify {"id": 100010, "mark": "D7"}
+modify {"id": "@d1", "offset": 2500}
+modify {"id": "@d1", "flip_facing": true, "flip_hand": true}
+modify {"id": "@w1", "sill": 1100}
+modify {"id": "@w1", "type": "Fixed 600 x 900"}
+modify {"id": "@d1", "mark": "D7"}
 ```
+
+(These continue the scripts above. Outside a script, use the ids `door` and `window` returned.)
 
 ### Notes
 

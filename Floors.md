@@ -105,24 +105,29 @@ One layer may be marked **variable**, the layer that gets thicker or thinner whe
 |---|---|---|---|
 | `boundary` | `[[x,y], …]` | the outline of the level's walls | The outline's points. Without `boundary` or `sketch`: the outline of the level's walls along their centre lines, open over each free-standing loop with no room in it (a courtyard). |
 | `openings` | `[[[x,y], …], …]` | `[]` | Holes inside the outline, apart from each other. |
-| `sketch` | lines | — | Instead of `boundary`/`openings`: sketch lines, `[[x,y],[x,y]]` straight, `[[x,y],[x,y],[x,y]]` an arc through the middle point, or `{start, end, through?, id?}`. Solved as in [[Sketch Mode]]. |
+| `sketch` | lines | — | Instead of `boundary`/`openings`: sketch lines, `[[x,y],[x,y]]` straight, `[[x,y],[x,y],[x,y]]` an arc (start, end, then a point it passes through), or `{start, end, through?, id?}`. Solved as in [[Sketch Mode]]. |
 | `level` | name or id | the lowest level | The level. |
-| `type` | string | the first floor type | Floor type name. |
+| `type` | string | `Generic - 200mm` | Floor type name. |
 | `offset` | number (mm) | `0` | Top above (negative: below) the level. |
 | `slope` | number (degrees) | — | With `arrow`: rises (negative: falls) toward the head. |
 | `arrow` | `[[x,y],[x,y]]` | — | The slope arrow: tail (where the top is at `offset`), head. |
 | `structural` | bool | `false` | A structural slab. |
 
 ```text
+# floor {} takes its outline from the walls, so draw them first
+wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
 floor {}
-floor {"level": "Level 2", "type": "Generic - 200mm"}
+floor {"level": "Level 2", "type": "Generic - 200mm", "boundary": [[0,0],[8000,0],[8000,6000],[0,6000]]}
 floor {"boundary": [[0,6000],[8000,6000],[8000,8000],[0,8000]], "offset": -50}
 floor {"boundary": [[0,0],[10000,0],[10000,8000],[0,8000]], "openings": [[[4000,3000],[6000,3000],[6000,5000],[4000,5000]]]}
 floor {"boundary": [[0,0],[6000,0],[6000,3000],[0,3000]], "slope": 2, "arrow": [[0,1500],[6000,1500]]}
-floor {"sketch": [[[0,0],[6000,0]], [[6000,0],[6000,4000]], [[6000,4000],[3000,5500],[0,4000]], [[0,4000],[0,0]]]}
+floor {"sketch": [[[0,0],[6000,0]], [[6000,0],[6000,4000]], [[6000,4000],[0,4000],[3000,5500]], [[0,4000],[0,0]]]}
 ```
 
-**Returns** `{"id": <floor>}` (and what else the command reports).
+**Returns** `{"id": <floor>, "area_m2": …}`.
+
+`floor {}` (or `floor {"level": …}` without a boundary) needs walls enclosing an area on that level, else:
+`floor: no walls enclose an area on Level 2; give boundary`.
 
 **Checks:** the outline and each opening must be **simple**: no edge crossing or lying along another, none ending part
 way along one, no spike or keyhole slit; openings inside the outline and apart. The error names the edges. A sloped floor
@@ -131,13 +136,14 @@ needs an arrow; a shaped floor can't have one.
 ### Changing a floor
 
 ```text
-modify {"id": <floor>, "offset": 150}
-modify {"id": <floor>, "slope": 1.5}
-modify {"id": <floor>, "type": "Generic - 200mm"}
-modify {"id": <floor>, "pattern_origin": [0, 0], "pattern_angle": 45}
-edit_boundary {"id": <floor>}
-edit_boundary {"id": <floor>, "sketch": [[[0,0],[9000,0]], [[9000,0],[9000,6000]], [[9000,6000],[0,6000]], [[0,6000],[0,0]]]}
+@f = floor {}
+modify {"id": "@f", "offset": 150}
+modify {"id": "@f", "pattern_origin": [0, 0], "pattern_angle": 45}
+edit_boundary {"id": "@f"}
+edit_boundary {"id": "@f", "sketch": [[[0,0],[9000,0]], [[9000,0],[9000,6000]], [[9000,6000],[0,6000]], [[0,6000],[0,0]]]}
 ```
+
+(In a script after the walls; outside one, use the floor's id.) `modify` returns the floor as `elements` shows it.
 
 - `edit_boundary {id}` without `sketch` returns the current outline and holes **as sketch lines**, each with its `id`;
   send them back edited (keeping `id`s where a line stays) to redraw it.

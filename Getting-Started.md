@@ -133,7 +133,11 @@ Run it, and save the project, an IFC file and a picture of the plan:
 bimcraft-cli run --script house.txt --save house.bimc --save house.ifc --save plan.png
 ```
 
-Open `house.bimc` in the desktop app to see it.
+Open `house.bimc` in the desktop app to see it. This is what it makes:
+
+![The tutorial house in plan](images/getting-started-plan.png)
+
+![The tutorial house in 3D](images/getting-started-3d.png)
 
 ---
 

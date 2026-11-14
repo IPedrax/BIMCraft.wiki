@@ -1,19 +1,35 @@
 # Reference and Work Planes
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+A **reference plane** is a plane you draw to place things on. A **work plane** is the surface a tool draws on.
 
-**It will cover:** Reference Plane, Work Plane, Edit Work Plane
+---
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+## Reference Plane
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/families.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/families.md).
+**Architecture > Reference Plane (RP):** click two points. Drawn in a plan it makes an **upright** plane through that line. Give it
+a **name**. Components of a family that is **work-plane based** can be placed on it, and **move with it**; deleting the plane
+deletes them. Tilt it for a sloped plane.
 
-Want to help write it? See [[Contributing]].
+## Work plane
+
+In a 3D view, **Work Plane** sets what the view draws on: a **level**, a **face** of the model, or **three points**, with an
+**offset**. In the Family Editor, a form can be on any of the family's planes, and **Edit Work Plane** moves it to another.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+reference_plane {"start": [0, 3000], "end": [8000, 3000], "name": "Mid axis"}
+family {"name": "Shelf", "category": "casework", "options": {"work_plane_based": true}, "parameters": [{"name": "Width", "kind": "length", "value": 800}], "types": {"800": {}}, "forms": [{"profile": [[0,0],[800,0],[800,300],[0,300]], "to": 25}]}
+component {"family": "Shelf", "at": [1000, 3000, 1200], "host": {"plane": "Mid axis"}}
+work_plane {"level": "Level 2", "offset": 0}
+```
+
+- `reference_plane {start, end, up?: [x,y,z], name?, level?}`.
+- The family must have `options: {work_plane_based: true}` (set in the Family Editor), else: *family isn't work plane-based*.
+- `component {…, host: {level} | {plane: name|id|GUID} | {face: {element, face}}}`: on a plane, `at` is `[x, y]` taken straight onto it, or `[x, y, z]` along its normal.
+- `edit_work_plane {ids, host}`: moves components, or a family's form or reference line, to another plane.
+- `work_plane {view?, level? | points? | surface?, offset?}`.
+
+Related: [[3D View]], [[Components and Families]].

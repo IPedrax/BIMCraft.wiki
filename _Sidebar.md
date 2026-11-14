@@ -52,6 +52,15 @@
 - [[Sheets]]
 - [[Schedules]]
 
+**Project data**
+- [[Types and Materials]]
+- [[Project Parameters]]
+- [[Project Information]]
+- [[Phasing and Design Options]]
+- [[Project Settings]]
+- [[Property Lines]]
+- [[Reference and Work Planes]]
+
 **Help build BIMCraft**
 - [[Contributing]]
 - [[Wiki Plan]]

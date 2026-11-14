@@ -1,19 +1,23 @@
 # Property Lines
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+A **property line** is a named, closed plot boundary with survey bearings, area and perimeter. It is independent of terrain and
+geographic coordinates.
 
-**It will cover:** Property Line
+---
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+## Using it
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/property-boundaries.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/property-boundaries.md).
-
-Want to help write it? See [[Contributing]].
+Plans draw it **dash-dot**, with its **name and area**. Schedules list name, area and perimeter. IFC writes it as a site footprint.
+Its segments have a **length**, a **bearing** in survey quadrants (N 45° E) and an **azimuth** clockwise from north, turned by
+the georeference's rotation; without one, +y is north. The outline must be **simple**: no crossings, spikes or repeated corners.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+property_line {"points": [[-3000,-3000],[11000,-3000],[11000,9000],[-3000,9000]], "name": "Plot 12"}
+```
+
+`property_line {points, name?, level?}` returns `{id, name, area_m2}`. `elements {"category": "property_line"}` gives `area_m2`,
+`perimeter_m` and `segments`. A repeated closing point is accepted. Related: [[Project Settings]], [[Schedules]].

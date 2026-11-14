@@ -1,19 +1,55 @@
 # Phasing and Design Options
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+**Phasing** says when things are built and demolished (an existing building, a renovation). **Design options** keep alternative
+designs side by side.
 
-**It will cover:** Phases, Phase Filters, Demolish, Design Options
+**On this page:** [Phasing](#phasing) · [Demolish](#demolish) · [Design options](#design-options) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/phasing.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/phasing.md).
+## Phasing
 
-Want to help write it? See [[Contributing]].
+**Manage > Phasing (PH)**. A project starts with **Existing** and **New Construction**.
+
+- **Project Phasing:** type a name and **Add at End**, **Insert Before/After**; **Rename**; **Combine with Previous/Next**
+  (takes one out and gives what was made, taken down and shown in it to its neighbour).
+- **Phase Filters:** pick a filter (or **New Filter**) and set how each status is shown: **By Category**, **Overridden**,
+  **Not Displayed**. Statuses: **New**, **Existing**, **Demolished** (taken down in this phase), **Temporary** (made and taken down in it).
+  Starters: *Show All, Show Complete, Show New, Show Previous + Demolished, Show Previous + New*.
+- **Graphic Overrides:** how each status draws where a filter says Overridden (existing: halftone; demolished: dashed red).
+
+Each element is made in a phase (**Phase Created**, the first by default) and may be taken down in a later one (**Phase
+Demolished**). A view has a **Phase** (the last by default) and a **Phase Filter** in Properties.
+
+![Phasing](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/phasing.png)
+
+## Demolish
+
+**Modify > Phasing > Demolish (DW)**, then click an element: its *Phase Demolished* becomes the view's phase, and it shows
+demolished there. Click again to bring it back. A door or window with no phase of its own comes down with its wall. The tool stays on until **Esc**.
+
+## Design options
+
+**Manage > Design Options (DO):** **New Set** makes a set with one option. **Add Option**, **Rename**, **Make Primary**, **Delete**,
+or **Edit Option** (makes it the active one). **Accept Primary** keeps the primary's elements and takes the others' and the set
+away. The status bar's **Active design option** is what new elements are made in. A view shows the **primary** unless it chooses
+(Visibility/Graphics > Design Options).
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+phase {"name": "Renovation"}
+phase_filter {"name": "Show Mine", "new": "by-category", "existing": "overridden", "demolished": "not-displayed"}
+option {"set": "Kitchen", "options": ["Open plan", "Closed"]}
+```
+
+- `phase {name?, before?, after?, rename?, delete?, into?, now?, overrides?}`: `name` alone adds at the end; `delete` needs `into`
+  while anything holds the phase.
+- `phase_filter {name, new?, existing?, demolished?, temporary?, delete?}`: each `by-category|overridden|not-displayed`.
+- `option {set?, options?, primary?, option?, rename?, delete?, accept?, now?}`.
+- Elements: `modify {id, params: {"Phase Created": "...", "Phase Demolished": "...", "Design Option": "Set: Option"}}`.
+- Views: `graphics {view, phase?, phase_filter?, options?: {set: option|null}}`.
+
+IFC keeps all of this in a `BIMCraft_Phasing` property set and reads it back. Related: [[Visibility and Graphics]].

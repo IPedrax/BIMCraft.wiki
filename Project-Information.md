@@ -1,19 +1,23 @@
 # Project Information
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+The project's name, number, client, address and more: the values title blocks and sheets print.
 
-**It will cover:** Project Information
+---
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+## Manage > Project Information
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/parameters.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/parameters.md).
-
-Want to help write it? See [[Contributing]].
+Fill in: **Name**, **Number**, **Client**, **Address** (several lines), **Status**, **Issue Date**, **Author**, **Organization**,
+**Organization Description**, **Building**. Project parameters of the *Project* category appear too. Sheets' title blocks read these.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+project_info {"name": "Wiki House", "number": "2026-01", "client": "Acme", "address": "1 Main St\nTownsville"}
+project_info {}
+```
+
+`project_info {name?, number?, client?, address?, status?, issue_date?, author?, organization?, organization_description?, building?, params?}`:
+each field is text (`""` empties it; only `address` has lines, by `\n`). `params` sets values of project parameters for the `project`
+category. With nothing, it answers what it holds. See [[Sheets]] (title block fields) and [[Project Parameters]].

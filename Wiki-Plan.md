@@ -53,11 +53,11 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Stairs Ramps and Railings]] | Stair, Ramp, Railing | ✅ |
 | [[Rooms]] | Room, Room Separator, Room Finish, Area and Volume Computations | planned |
 | [[Columns]] | Column | planned |
-| [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | planned |
+| [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | ✅ |
 | [[Adaptive Components]] | Capture Adaptive Context, Place Adaptive Instances, Move Adaptive Point, Evaluate Adaptive Placement | planned |
 | [[Components and Families]] | Component, Load Family, Family Editor, Symbol Sets, Flip, Favorites | ✅ |
 | [[Massing]] | Mass, Mass Floors, Wall/Floor/Roof by Face, Update to Face, Show Mass | ✅ |
-| [[Property Lines]] | Property Line | planned |
+| [[Property Lines]] | Property Line | ✅ |
 
 **Disciplines**
 
@@ -114,11 +114,11 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Types and Materials]] | Edit Type, Delete/Rename Type, Materials, Paint, Purge Unused | planned |
-| [[Project Parameters]] | Parameters, Shared Parameters, dictionaries, import, export, batch, merge, purge, family parameters | planned |
-| [[Project Information]] | Project Information | planned |
-| [[Phasing and Design Options]] | Phases, Phase Filters, Demolish, Design Options | planned |
-| [[Project Settings]] | Units, Language, Technical Standards, Project Location, Coordinates, Location, Specify Coordinates, Rotate Project North, Convert Coordinates | planned |
+| [[Types and Materials]] | Edit Type, Delete/Rename Type, Materials, Paint, Purge Unused | ✅ |
+| [[Project Parameters]] | Parameters, Shared Parameters, dictionaries, import, export, batch, merge, purge, family parameters | ✅ |
+| [[Project Information]] | Project Information | ✅ |
+| [[Phasing and Design Options]] | Phases, Phase Filters, Demolish, Design Options | ✅ |
+| [[Project Settings]] | Units, Language, Technical Standards, Project Location, Coordinates, Location, Specify Coordinates, Rotate Project North, Convert Coordinates | ✅ |
 
 **Files and exchange**
 

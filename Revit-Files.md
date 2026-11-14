@@ -1,19 +1,40 @@
 # Revit Files
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+BIMCraft can **read** Autodesk Revit `.rvt` and `.rfa` files (release 2015 to 2027). It never writes them and never bundles
+Autodesk content. To send a model to Revit, export **IFC**.
 
-**It will cover:** Reading `.rvt` and `.rfa`
+**On this page:** [Opening a Revit file](#opening-a-revit-file) · [What comes in](#what-comes-in) · [The fence](#the-fence) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/revit-import.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/revit-import.md).
+## Opening a Revit file
 
-Want to help write it? See [[Contributing]].
+**File > Open** a `.rvt`. It is read while the window says so, comes in as a **new unsaved project**, and a **Revit import report**
+lists what came in and what was left out, and why.
+
+## What comes in
+
+Levels, walls, floors and ceilings, doors and windows, columns, rooms and roofs (flat ones by footprint, gables and sheds by
+extrusion), plus pipes, ducts, framing and generic elements. Where an element can't be read whole, it comes in as a **stand-in**
+(a box) and a note says what was not read; that is an approximation. Information read from a file (the last save's author and
+path) is shown by `info` and never written into a project or an IFC file.
+
+## The fence
+
+Revit's format has **no public specification**. BIMCraft reads it with a reader of its own (`crates/rvt`), ported in part from
+rvt-rs, kept separate from the core under [docs/rvt-provenance.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/rvt-provenance.md).
+It is licensed **Apache-2.0**, so a build that includes it is distributed under Apache-2.0 (a build with `--no-default-features`
+is MIT OR Apache-2.0). Autodesk's families and templates are **never** copied.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```sh
+bimcraft-cli info building.rvt              # release, build, document GUID, levels, element counts by category
+bimcraft-cli convert building.rvt building.ifc
+bimcraft-cli run building.rvt --save building.bimc
+```
+
+`open {path: "x.rvt"}` over MCP imports it. `info` shows the release, last save, title, levels with elevations and the number of
+elements in each built-in category. Do not attach Autodesk files to issues or pull requests. See [[IFC]] and [[Contributing]].

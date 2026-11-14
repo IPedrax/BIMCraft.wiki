@@ -1,19 +1,83 @@
 # Projects and Files
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Create, open, save and export projects, and bring elements in from another one.
 
-**It will cover:** New, Open, Save, Export, Export Formats, Insert from File, Autosave, Recover
+**On this page:** [File types](#file-types) · [New, Open, Save](#new-open-save) · [Export](#export) · [Insert from File](#insert-from-file) · [Autosave and recovery](#autosave-and-recovery) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/export.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/export.md).
+## File types
 
-Want to help write it? See [[Contributing]].
+| Extension | What it is |
+|---|---|
+| `.bimc` | A BIMCraft **project** (compact JSON; optionally compressed). |
+| `.bimt` | A project **template**. |
+| `.bimb` | A **backup** or autosave. |
+| `.bimf` | A **family**. |
+| `.bimparams` | A parameter **dictionary** ([[Project Parameters]]). |
+| `.bimcraft`, `.json` | What earlier versions used. They still open and are never renamed. |
+
+A file saved by a newer BIMCraft is **refused**, saying so. A field this version doesn't know is **left out** and listed, and the
+rest opens ("a file is read kindly").
+
+## New, Open, Save
+
+- **Ctrl+N** new, **Ctrl+O** open, **Ctrl+S** save. **File > New** offers Project or Family.
+- **Open** takes `.bimc`, `.ifc` ([[IFC]]) and Revit `.rvt`/`.rfa` ([[Revit Files]]). A note says what came in and what was left out.
+- **Compressed save** (File > Settings > Files): the same JSON in a zip. The 100-storey reference tower is 316 MB plain and 44 MB
+  compressed; compressed files are slower to save and open.
+
+## Export
+
+**File > Export:** the project, a view, a sheet or a schedule as:
+
+| Kind | Formats |
+|---|---|
+| Model | **IFC4**, **IFC4.3**, **IFC2x3**, **glTF/.glb**, **OBJ**, **STL** (U3D is planned) |
+| Drawings | **PDF** (pages), **SVG**, **PNG**, **JPEG**, **JPEG XL**, **DXF** (stable), **DWG** (experimental) |
+| Schedules | **CSV**, **XLSX**, **ODS** |
+| Coordination | **BCF** (issue zip) |
+ **Export…** takes a **View/Sheet Set**; **Publisher** writes saved sets.
+See [[Sheets]].
+
+## Insert from File
+
+**Insert > Insert from File:** bring elements of another project (`.bimc` or `.ifc`) into this one: all, or those you name. What
+they point at that this project hasn't comes too; levels of the same name are shared. Each keeps its id unless this project has
+that id, and its GUID unless this project has that GUID (then it's a **copy**, with a GUID of its own). A taken name or number gets
+` 2`, ` 3`…
+
+## Autosave and recovery
+
+Every **two minutes** while there are unsaved changes, BIMCraft writes `<name>.bimb` beside the project (untitled projects: the
+system temporary folder). Next time you open it, it offers **Recover**, **Discard** or **Postpone**. Change the interval in
+**File > Settings > Files**.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+new {"name": "Wiki House"}
+wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
+save {"path": "house.bimc"}
+save {"path": "house.ifc"}
+save {"path": "house.glb"}
+save {"path": "house.svg"}
+open {"path": "house.bimc"}
+insert {"path": "house.bimc"}
+autosave {"path": "house.bimb"}
+recover {"path": "house.bimb"}
+```
+
+| Command | Params |
+|---|---|
+| `new` | `{name?, language?}`: Level 1 at 0 and Level 2 at 3000, named in its language. |
+| `open` | `{path}`: `.bimc` (under 256 MiB), `.ifc` (under 512 MiB, read into a new project: `elements`, `generic`, `skipped`), `.rvt`. |
+| `save` | `{path?, compress?}`: by extension: `.bimc` (Save As with a path), `.ifc` (IFC4), `.glb` (glTF 2.0, metres, y up; returns `elements`, `triangles`), `.svg`/`.png` (lowest level's plan), `.pdf` (every sheet). |
+| `insert` | `{path, ids?, same_parameters?}` → `ids {there: here}`, `copies`, `library`, `left_out`. |
+| `autosave` | `{path}` writes a snapshot atomically. |
+| `recover` | `{path, project?}` opens and validates a snapshot. |
+| `export`, `export_formats` | See [[Sheets]]. |
+
+Commands that read or write files are refused in a Co-Work guest's session ([[Co-Work]]). Related: [[IFC]], [[Linked Models]].

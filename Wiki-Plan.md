@@ -17,7 +17,7 @@ The wiki has two kinds of readers, and every tool page serves both:
 
 ## How the wiki is organised
 
-The sidebar follows this order. Pages marked ✅ are written; the others are planned.
+The sidebar follows this order. Every page below is written (✅). Pages still to be improved with pictures are noted in the list of work at the end.
 
 ### 1. Start here
 
@@ -49,12 +49,12 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Shafts]] | Shaft Opening | ✅ |
 | [[Sketch Mode]] | Sketch, Edit Boundary | ✅ |
 | [[Shape Editing]] | Modify Sub Elements, Add Point, Add Split Line, Reset Shape, Falls | ✅ |
-| [[Roofs and Dormers]] | Roof by Footprint, Roof by Extrusion, Gable Edge, Dormer | planned |
+| [[Roofs and Dormers]] | Roof by Footprint, Roof by Extrusion, Gable Edge, Dormer | ✅ |
 | [[Stairs Ramps and Railings]] | Stair, Ramp, Railing | ✅ |
-| [[Rooms]] | Room, Room Separator, Room Finish, Area and Volume Computations | planned |
-| [[Columns]] | Column | planned |
+| [[Rooms]] | Room, Room Separator, Room Finish, Area and Volume Computations | ✅ |
+| [[Columns]] | Column | ✅ |
 | [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | ✅ |
-| [[Adaptive Components]] | Capture Adaptive Context, Place Adaptive Instances, Move Adaptive Point, Evaluate Adaptive Placement | planned |
+| [[Adaptive Components]] | Capture Adaptive Context, Place Adaptive Instances, Move Adaptive Point, Evaluate Adaptive Placement | ✅ |
 | [[Components and Families]] | Component, Load Family, Family Editor, Symbol Sets, Flip, Favorites | ✅ |
 | [[Massing]] | Mass, Mass Floors, Wall/Floor/Roof by Face, Update to Face, Show Mass | ✅ |
 | [[Property Lines]] | Property Line | ✅ |
@@ -124,36 +124,36 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Projects and Files]] | New, Open, Save, Export, Export Formats, Insert from File, Autosave, Recover | planned |
-| [[IFC]] | IFC import and export | planned |
-| [[Revit Files]] | Reading `.rvt` and `.rfa` | planned |
-| [[Linked Models]] | Link Model, Reload Links | planned |
-| [[CAD Import]] | Import CAD, Link CAD, CAD Layers, Reload CAD, Query | planned |
-| [[Point Clouds]] | Point Cloud | planned |
-| [[3D Model Import]] | Import 3D Model (OBJ, glTF) | planned |
+| [[Projects and Files]] | New, Open, Save, Export, Export Formats, Insert from File, Autosave, Recover | ✅ |
+| [[IFC]] | IFC import and export | ✅ |
+| [[Revit Files]] | Reading `.rvt` and `.rfa` | ✅ |
+| [[Linked Models]] | Link Model, Reload Links | ✅ |
+| [[CAD Import]] | Import CAD, Link CAD, CAD Layers, Reload CAD, Query | ✅ |
+| [[Point Clouds]] | Point Cloud | ✅ |
+| [[3D Model Import]] | Import 3D Model (OBJ, glTF) | ✅ |
 
 **Working together and AI**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Assistant]] | The AI chat inside the app | planned |
-| [[Co-Work]] | Host and join shared sessions | planned |
+| [[Assistant]] | The AI chat inside the app | ✅ |
+| [[Co-Work]] | Host and join shared sessions | ✅ |
 
 **Extend and look up**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Plugins]] | WebAssembly plugins | planned |
-| [[Updates]] | Update check and install | planned |
-| [[Inspecting the Model]] | Inspect, Elements, Library, Render | planned |
+| [[Plugins]] | WebAssembly plugins | ✅ |
+| [[Updates]] | Update check and install | ✅ |
+| [[Inspecting the Model]] | Inspect, Elements, Library, Render | ✅ |
 
 ### 3. Reference
 
 | Page | What it holds | Status |
 |---|---|---|
-| [[All Commands]] | Every command in one table: id, label, shortcut, menu, page | planned |
-| [[Keyboard Shortcuts]] | Every two-letter shortcut and key | planned |
-| [[Troubleshooting]] | When BIMCraft won't start, a command is refused, a file won't open | planned |
+| [[All Commands]] | Every command in one table: id, label, shortcut, menu, page | ✅ |
+| [[Keyboard Shortcuts]] | Every two-letter shortcut and key | ✅ |
+| [[Troubleshooting]] | When BIMCraft won't start, a command is refused, a file won't open | ✅ |
 
 ## How a tool page is written
 

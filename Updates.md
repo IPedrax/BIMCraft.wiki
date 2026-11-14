@@ -1,19 +1,40 @@
 # Updates
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+BIMCraft tells you when a **newer release** is out, and can install it for you.
 
-**It will cover:** Update check and install
+**On this page:** [How it works](#how-it-works) · [Updating](#updating) · [Turning it off](#turning-it-off) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/updates.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/updates.md).
+## How it works
 
-Want to help write it? See [[Contributing]].
+When the desktop app starts, it makes **one HTTPS request** to GitHub for this project's latest release, on a thread of its own with a
+15-second timeout, so the window never waits. Being offline, rate-limited, or getting something that isn't a release is ignored
+without a word. It sends nothing of yours beyond what any HTTPS request carries (your address) and a `User-Agent` naming BIMCraft's
+version. It follows `HTTPS_PROXY` and `ALL_PROXY`. A release counts when it's **published** (not a draft or pre-release) and its tag
+(`vMAJOR.MINOR.PATCH`) is a later version than yours.
+
+## Updating
+
+A **banner** under the Options Bar offers it: **Update now**, **Later** (asks again next time) or **Skip this version**.
+**File > Check for Updates Now** checks by hand.
+
+| Your copy | What Update now does |
+|---|---|
+| **Windows installer** (in Program Files) | Downloads the `.msi`, checks its **SHA-256** against GitHub's digest, then **Restart and install** asks to save, closes, runs the installer and starts again with the same project. |
+| **AppImage** | Replaces the file itself. |
+| **macOS app** | Replaces the app in place. |
+| Any other (deb, rpm, Arch, tarball, a build from source, portable zip) | A **Download** button opens the release page. |
+| **Flatpak** | Has no network, so it never checks; install the newer `.flatpak` the same way. |
+
+## Turning it off
+
+**File > Check for updates at startup** (saved in `update.json` in your settings folder). Setting the environment variable
+`BIMCRAFT_NO_UPDATE_CHECK` (to anything but empty) stops BIMCraft making **any** request and hides the menu items.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+`bimcraft-cli` and the MCP server **never** check for updates or use the network. Only the desktop app, in `crates/update`, does;
+what comes from the network is treated as hostile. Details: `docs/areas/updates.md` in the repository. Related: [[Installing]].

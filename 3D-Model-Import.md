@@ -1,19 +1,23 @@
 # 3D Model Import
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Bring in **OBJ** (with its MTL colours) and **glTF 2.0** (`.gltf` with its buffers, or `.glb`) models.
 
-**It will cover:** Import 3D Model (OBJ, glTF)
+---
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+## Using it
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/export.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/export.md).
-
-Want to help write it? See [[Contributing]].
+**Insert > Import 3D Model:** each object (an OBJ's `o` or `g`, a glTF's mesh node) becomes a **Generic Model family** of its name,
+made of its triangles grouped by material, and is placed as a **component** on a level, standing on its base. Choose the **units**
+(OBJ: m by default) and which axis is **up** (OBJ: y by default; glTF is always metres, y up). Colours become materials. **Left out,
+and said:** lines and points, textures, Draco and meshopt compression, and an object past the family's triangle limit (it comes in as
+numbered pieces).
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+import_mesh {"path": "box.obj", "units": "m", "at": [3000, 3000]}
+```
+
+`import_mesh {path, level?, at?, units?, up?}` returns `{components, families, left_out}`. Related: [[Components and Families]].

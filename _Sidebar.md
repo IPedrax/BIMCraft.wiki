@@ -61,8 +61,32 @@
 - [[Property Lines]]
 - [[Reference and Work Planes]]
 
+**Files and exchange**
+- [[Projects and Files]]
+- [[IFC]]
+- [[Revit Files]]
+- [[Linked Models]]
+- [[CAD Import]]
+- [[Point Clouds]]
+- [[3D Model Import]]
+
+**Components**
+- [[Adaptive Components]]
+
+**Together, AI and extending**
+- [[Assistant]]
+- [[Co-Work]]
+- [[Plugins]]
+- [[Updates]]
+
+**Reference**
+- [[All Commands]]
+- [[Keyboard Shortcuts]]
+- [[Inspecting the Model]]
+- [[Troubleshooting]]
+
 **Help build BIMCraft**
 - [[Contributing]]
 - [[Wiki Plan]]
 
-*More tool pages are on the way: see the [[Wiki Plan]].*
+

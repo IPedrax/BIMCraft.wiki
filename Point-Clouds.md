@@ -1,19 +1,24 @@
 # Point Clouds
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Bring in **laser scans** to draw over or check against.
 
-**It will cover:** Point Cloud
+---
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+## Using it
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/point-clouds.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/point-clouds.md).
-
-Want to help write it? See [[Contributing]].
+**Insert > Point Cloud:** pick a **PTS, XYZ, PLY, LAS or E57** file (E57 scans are placed by their pose; a list of files of one scan's
+stations comes in as one). Choose the **units** of its coordinates (m by default) and a **spacing**: one point is kept in each cube
+that wide (in mm) to keep it light. Its middle goes on the point you give, its foot on the level; or **origin: file** (where the
+file's coordinates put it) or **shared** (where the map's do). A **section box** in 3D can cut a scan's floors and ceilings away to
+show its walls ([[3D View]]). A **High Contrast** colour option helps read scans.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+point_cloud {"path": "scan.xyz", "units": "m", "spacing": 50, "name": "Room scan"}
+```
+
+`point_cloud {path | cloud, name?, level?, at?, offset?, angle?, units?, spacing?, origin?, acquire?}` returns `{id, cloud, points, read,
+origin}`. Related: [[CAD Import]], [[3D View]].

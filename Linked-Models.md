@@ -1,19 +1,28 @@
 # Linked Models
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+**Link Model (LK)** shows another project (a BIMCraft file or an IFC) as a **reference** in this one, as Revit's Link Revit does.
+Use it to draw the electrical wiring or plumbing over an architect's model.
 
-**It will cover:** Link Model, Reload Links
+---
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+## Using it
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/views-and-graphics.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/views-and-graphics.md).
+**Manage > Link Model:** pick the file. What it builds (walls, floors, roofs, ceilings, columns, beams, stairs, railings, pipes and
+the other runs, components, masses) is drawn **halftone** in plans, ceiling plans, sections and 3D, and **snaps** pick it up. It
+**can't be selected or edited**, and schedules, checks and IFC export never see it. The Project Browser lists linked models.
 
-Want to help write it? See [[Contributing]].
+**Position.** It stands with its origin at a point (default 0, 0), turned by an **angle**, with its levels at their own elevations.
+Or place it **by base point** (its Project Base Point on this one's) or **by shared coordinates** (where its location says). **Reload
+Links** reads the files again if they changed on disk. A relative path is relative to this project's file.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+link {"path": "house.ifc", "name": "Architect model", "at": [20000, 0], "angle": 90}
+reload {}
+```
+
+`link {path, name?, at?, angle?, by?: manual|base|shared, location?}` returns `{id, name, at, angle, elements, raised}`;
+`reload {id?}` returns `reloaded` and `failed`. Related: [[Projects and Files]], [[Project Settings]].

@@ -111,7 +111,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **CAD** | Import or link DXF and DWG drawings. | [[CAD Import]] |
 | **3D models** | Import OBJ and glTF models as components. | [[3D Model Import]] |
 | **Point clouds** | Bring in PTS, XYZ, PLY, LAS and E57 scans. | [[Point Clouds]] |
-| **Images and PDF** | Any view as PNG, plans as SVG, sheets as PDF, the 3D scene as glTF (`.glb`). | [[Projects and Files]] |
+| **Export** | Views and sheets as PDF, SVG, PNG, JPEG, DXF and DWG (experimental); the 3D scene as glTF, OBJ and STL; schedules as CSV, XLSX and ODS; issues as BCF. | [[Projects and Files]] |
 | **Insert from File** | Bring elements from another project into this one. | [[Projects and Files]] |
 
 ## Working together and AI

@@ -1,19 +1,145 @@
 # Keyboard Shortcuts
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+BIMCraft uses Revit's **two-letter shortcuts**. **Hold Ctrl (Cmd on a Mac) and type the two letters** over a view: **Ctrl+W A**
+starts Wall. A letter that is also a Ctrl key of its own (S saves, Z undoes) waits half a second for a second letter, and does its
+own job if none comes or you let go of Ctrl. **Ctrl+K** finds any tool or view by typing its name.
 
-**It will cover:** Every two-letter shortcut and key
+**KS** opens the list: add your own, change one, load a file (JSON, Revit's `<Shortcut>` lines, or `KEY - Name` lines), restore
+the defaults. They're kept in `settings.json`.
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section.
+## Drawing and placing
 
-Want to help write it? See [[Contributing]].
+| Keys | Tool | Keys | Tool |
+|---|---|---|---|
+| WA | Wall | CL | Column |
+| DR | Door | CM | Component |
+| WN | Window | RM | Room |
+| LL | Level | GR | Grid |
+| RP | Reference Plane | MS | Mass |
+| MF | Mass Floors | WB / FB / RB | Wall / Floor / Roof by Face |
+| UF | Update to Face | MH | Show Mass |
+| BM | Beam | FI | Isolated Footing |
+| FW | Wall Footing | RF | Reinforce |
+| PI | Pipe | DU | Duct |
+| PX / PF / PA | Plumbing Fixture / Fitting / Accessory | CN | Conduit |
+| CT | Cable Tray | EW | Wire |
+| EE / DV / LF | Electrical Equipment / Device / Lighting | DC / GC | Down / Earthing Conductor |
+| AT / EG / IB | Air Terminal / Earthing Electrode / Inspection Box | CB | Cabling |
+| DT / VO / RK / PB | Data Outlet / Voice Outlet / Rack / Patch Panel | LK | Link Model |
+
+## Modify
+
+| Keys | Tool | Keys | Tool |
+|---|---|---|---|
+| MV | Move | CO | Copy |
+| RO | Rotate | MM / DM | Mirror (pick / draw axis) |
+| AL | Align | TR | Trim/Extend to Corner |
+| SL | Split | OF | Offset |
+| DE | Delete | MA | Match Properties |
+| PN / UP | Pin / Unpin | PJ | Join into Polyline |
+| FL | Fillet | EX | Explode Polyline |
+| PT | Paint | CS | Create Similar |
+| SA | Select all of the same type | GP / UG | Create Group / Ungroup |
+
+## Annotate
+
+| Keys | Tool | Keys | Tool |
+|---|---|---|---|
+| DI | Aligned Dimension | TG | Tag by Category |
+| TX | Text | EL | Spot Elevation |
+| PC | Spot Coordinate | DL | Detail Line |
+| FR | Filled Region | LW | Linework |
+| ME | Measure | | |
+
+## Views
+
+| Keys | Does |
+|---|---|
+| CR | Section |
+| DP | Duplicate View |
+| VV / VG | Visibility/Graphics |
+| FT | Filters |
+| VT | View Templates |
+| TB | Title Blocks |
+| PH | Phasing |
+| DO | Design Options |
+| DW | Demolish |
+| UN | Project Units |
+| GD | Graphic Display Options |
+| WF / HL / SD | Wireframe / Hidden Line / Shaded |
+| TL | Thin Lines |
+| ZF / ZE / ZA | Zoom to fit |
+| PP | Show or hide Properties |
+| KS | Keyboard Shortcuts |
+
+## Hiding
+
+| Keys | Does |
+|---|---|
+| EH | Hide Element |
+| VH | Hide Category |
+| EO | Override Graphics |
+| EU | Unhide Elements |
+| VU | Unhide Category |
+| HH / HC | Temporarily hide elements / categories |
+| HI / IC | Temporarily isolate elements / categories |
+| HR | Reset temporary hide/isolate |
+| RH | Reveal hidden elements |
+
+## Snaps (while a tool asks for a point)
+
+| Keys | Snaps to |
+|---|---|
+| SE | Endpoints |
+| SM | Midpoints |
+| SI | Intersections |
+| SC | Centres |
+| SP | Perpendicular |
+| SN | Nearest |
+| SQ | Quadrants |
+| ST | Tangents |
+| AG / OG | Alignment Guides / Orthogonal Guides |
+| SO | Nothing |
+| SS | All snaps back |
+
+## Windows and other
+
+| Keys | Does |
+|---|---|
+| 3D | Open the 3D view |
+| MD | Modify |
+| SB | Floor: Structural |
+| BX | Section Box |
+| LO | Location |
+| AI | Assistant (chat) |
+| CW | Co-Work |
+| PP / VP | Properties |
+| NP | Project Browser |
+| UE | Unhide Elements |
+
+## Plain keys
+
+| Keys | Does |
+|---|---|
+| Ctrl+Z / Ctrl+Y | Undo / Redo |
+| Ctrl+N / O / S | New / Open / Save |
+| Ctrl+D | Home (start page) |
+| Ctrl+, | Settings |
+| Ctrl+K | Find |
+| Esc | Cancel or clear |
+| Enter | Finish a chain or sketch |
+| Space | Flip or turn what you're placing; flip selected walls |
+| Tab | Reach what's underneath |
+| Delete | Delete |
+
+Some shortcuts above are BIMCraft's own where Revit has none (UF, MH, EX, PN, AT, EG, IB, DT, VO, RK, PB…). The defaults are in
+`shortcuts.rs`; yours override them.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+A shortcut is an alias of a command: `bimcraft-cli commands` lists each command's `aliases`. [[All Commands]] shows them.
+Shortcuts are a desktop convenience; scripts and MCP always use command ids.

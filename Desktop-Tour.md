@@ -9,7 +9,7 @@ Revit, switch to the **Rev** profile and the layout will feel familiar.
 [Shortcuts](#shortcuts) · [Settings and looks](#settings-and-looks) · [Saving and autosave](#saving-and-autosave) ·
 [For agents](#for-agents)
 
-![The BIMCraft window](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/desktop.png)
+<img width="1916" height="1028" alt="image" src="https://github.com/user-attachments/assets/b63f8d58-e17e-4898-b7df-fb3e73f8e42b" />
 
 ---
 

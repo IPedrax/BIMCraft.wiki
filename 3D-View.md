@@ -23,6 +23,8 @@ The **navigation triad** (a small axis cube) turns the view to look along an axi
 
 ![The sample house in 3D](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/sample-3d.png)
 
+![The 3D view in the window](images/window-3d-view.png)
+
 ## Visual style
 
 View control bar, **Visual Style**: **Shaded** (lit, in materials' colours and textures), **Hidden Line** (paper-white with edges),

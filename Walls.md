@@ -49,6 +49,10 @@ passes through.
 walls clockwise (for example: up, right, down, left) puts every wall's exterior outward. If one ends up the wrong way
 round, use [Flip](#flip).
 
+The Wall tool in the Rev look: the Type Selector at the top of Properties, and the Options Bar (Height, Location Line, Chain) under the ribbon.
+
+![The Wall tool](images/window-tool-wall.png)
+
 ### Options
 
 **Options Bar, while drawing:**

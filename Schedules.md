@@ -17,6 +17,10 @@ sheets; or a **multi-category** schedule.
 
 ![A schedule](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/schedule.png)
 
+A schedule open in its own tab, with the Door Schedule in the Project Browser:
+
+![A schedule in the window](images/window-schedule.png)
+
 ## Fields, formulas, filters, sorting
 
 In Properties, **Fields**, **Filter** and **Sorting/Grouping** open **Schedule Properties**:

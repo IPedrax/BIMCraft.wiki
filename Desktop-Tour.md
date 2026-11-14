@@ -45,6 +45,10 @@ matching icon on the Tools palette's rail, Properties is the Inspector, and the 
 Sketch also sheets, phasing and view templates). Nothing is lost: **Find** (Ctrl+K) still finds every tool. The same chip
 offers **Edit Tools**, to tick which tools you want shown, and **presets** that remember your layout.
 
+![BIMCraft's own look: the Tools palette on the left, the Inspector and Navigator on the right](images/window-bimcraft.png)
+
+![Rev, Revit's layout: the ribbon on top, Properties and the Project Browser on the left](images/window-rev.png)
+
 ## The window
 
 | Part | What it's for |
@@ -232,6 +236,10 @@ Italiano, Polski, Tiếng Việt, 简体中文 or 繁體中文. The window start
 language; what the **drawings** print is the project's own language (see [[Project Settings]]).
 
 Settings are kept in `settings.json` in your settings folder, so they are there next time.
+
+**File > Settings** (shown here in the BIMCraft look):
+
+![File > Settings](images/window-settings.png)
 
 ## Saving and autosave
 

@@ -69,6 +69,10 @@ line; in sections and elevations, its frame.
 - The sill must be **below the wall's top**. The window's head may go past the top; the wall is notched up round it.
 - Everything else (moving with its wall, fitting, marks, tags) is as for doors.
 
+A selected door: the **Opens** pictures and its values in Properties, and its temporary dimensions on the plan.
+
+![A selected door](images/window-door-selected.png)
+
 ## Changing doors and windows
 
 Select a door or window, then in **Properties**:

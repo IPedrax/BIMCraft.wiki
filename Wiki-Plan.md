@@ -51,8 +51,10 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Shape Editing]] | Modify Sub Elements, Add Point, Add Split Line, Reset Shape, Falls | planned |
 | [[Roofs and Dormers]] | Roof by Footprint, Roof by Extrusion, Gable Edge, Dormer | planned |
 | [[Stairs Ramps and Railings]] | Stair, Ramp, Railing | planned |
-| [[Rooms]] | Room, Room Separator, Area and Volume Computations | planned |
+| [[Rooms]] | Room, Room Separator, Room Finish, Area and Volume Computations | planned |
 | [[Columns]] | Column | planned |
+| [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | planned |
+| [[Adaptive Components]] | Capture Adaptive Context, Place Adaptive Instances, Move Adaptive Point, Evaluate Adaptive Placement | planned |
 | [[Components and Families]] | Component, Load Family, Family Editor, Symbol Sets, Flip, Favorites | planned |
 | [[Massing]] | Mass, Mass Floors, Wall/Floor/Roof by Face, Update to Face, Show Mass | planned |
 | [[Property Lines]] | Property Line | planned |
@@ -61,20 +63,20 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Structure]] | Structural Column, Beam, Isolated Footing, Wall Footing, structural floors | planned |
+| [[Structure]] | Structural Column, Beam, Isolated Footing, Wall Footing, structural floors, steel sections, Timber Wall Framing | planned |
 | [[Reinforcement]] | Rebar, Reinforce, Reinforcement Presets | planned |
-| [[Plumbing and HVAC]] | Pipe, Duct, fixtures, fittings, accessories | planned |
-| [[Electrical]] | Conduit, Cable Tray, Wire, devices, Voltages, Distribution Systems, Wire Types | planned |
+| [[Plumbing and HVAC]] | Pipe, Duct, fixtures, fittings, accessories, Pipe Network | planned |
+| [[Electrical]] | Conduit, Cable Tray, Wire, devices, Voltages, Distribution Systems, Wire Types, Panel, Panel Schedule, Demand Factors | planned |
 | [[Lightning Protection]] | Down Conductor, Earthing Conductor, air terminals, electrodes | planned |
 | [[Data Cabling]] | Cabling, outlets, racks, patch panels | planned |
-| [[Engineering Checks]] | Circuit, Conduit Fill, Drain and Vent Size, Water, Reservoir, Storm, Hydrants, Load Points, DR, DPS, Demand | planned |
+| [[Engineering Checks]] | Circuit, Conduit Fill, Drain and Vent Size, Water, Reservoir, Storm, Hydrants, Load Points, DR, DPS, Demand, Bathroom Volumes | planned |
 
 **Modify**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
 | [[Selecting]] | Click, box, Tab, Filter, Select by ID, IDs of Selection | planned |
-| [[Modify Tools]] | Modify, Move, Copy, Rotate, Mirror, Align, Trim/Extend, Offset, Split, Delete, Match Properties | planned |
+| [[Modify Tools]] | Modify, Move, Copy, Rotate, Mirror, Align, Trim/Extend, Offset, Split, Delete, Match Properties, Pin, Unpin, Wall Length | planned |
 | [[Lines and Curves]] | Join into Polyline, Fillet Arc, Add/Delete Vertex, Convert Spline, Explode | planned |
 | [[Undo and Redo]] | Undo, Redo | planned |
 
@@ -82,9 +84,9 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Dimensions]] | Aligned, Linear, Angular, Radial, Arc Length, 3D dimensions, locks and EQ, Dimension Types | planned |
+| [[Dimensions]] | Aligned, Linear, Angular, Radial, Arc Length, 3D dimensions, locks and EQ, Dimension Types, Delete Dimension Segment | planned |
 | [[Text]] | Text, Text Types | planned |
-| [[Tags and Spot Elevations]] | Tag by Category, Spot Elevation, Spot Slope | planned |
+| [[Tags and Spot Elevations]] | Tag by Category, Spot Elevation, Spot Slope, Spot Coordinate, Spot Coordinate Types | planned |
 | [[Detail Lines and Line Styles]] | Detail Line, Linework, Line Styles, Line Patterns | planned |
 | [[Filled Regions and Fill Patterns]] | Filled Region, Filled Region Types, Fill Patterns, Make Fill Pattern | planned |
 | [[Groups]] | Create Group, Detail Group, Repeating Detail, Ungroup | planned |
@@ -105,7 +107,7 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Sheets]] | Sheet, Place View, Title Blocks, PDF | planned |
+| [[Sheets]] | Sheet, Place View, Title Blocks, Title Block Values, View/Sheet Sets, Publisher, PDF | planned |
 | [[Schedules]] | Schedule, fields, filters, sorting, formulas, export | planned |
 
 **Project data and settings**
@@ -113,16 +115,16 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | Page | Tools (commands) | Status |
 |---|---|---|
 | [[Types and Materials]] | Edit Type, Delete/Rename Type, Materials, Paint, Purge Unused | planned |
-| [[Project Parameters]] | Parameters, dictionaries, import, export, batch, merge, purge, family parameters | planned |
+| [[Project Parameters]] | Parameters, Shared Parameters, dictionaries, import, export, batch, merge, purge, family parameters | planned |
 | [[Project Information]] | Project Information | planned |
 | [[Phasing and Design Options]] | Phases, Phase Filters, Demolish, Design Options | planned |
-| [[Project Settings]] | Units, Language, Technical Standards, Project Location and coordinates | planned |
+| [[Project Settings]] | Units, Language, Technical Standards, Project Location, Coordinates, Location, Specify Coordinates, Rotate Project North, Convert Coordinates | planned |
 
 **Files and exchange**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Projects and Files]] | New, Open, Save, Export, Insert from File, Autosave, Recover | planned |
+| [[Projects and Files]] | New, Open, Save, Export, Export Formats, Insert from File, Autosave, Recover | planned |
 | [[IFC]] | IFC import and export | planned |
 | [[Revit Files]] | Reading `.rvt` and `.rfa` | planned |
 | [[Linked Models]] | Link Model, Reload Links | planned |

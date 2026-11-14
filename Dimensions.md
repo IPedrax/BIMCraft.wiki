@@ -2,7 +2,7 @@
 
 > 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
 
-**It will cover:** Aligned, Linear, Angular, Radial, Arc Length, 3D dimensions, locks and EQ, Dimension Types
+**It will cover:** Aligned, Linear, Angular, Radial, Arc Length, 3D dimensions, locks and EQ, Dimension Types, Delete Dimension Segment
 
 Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
 when something goes wrong), with a **For agents** section at the bottom.

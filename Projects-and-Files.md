@@ -2,7 +2,7 @@
 
 > 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
 
-**It will cover:** New, Open, Save, Export, Insert from File, Autosave, Recover
+**It will cover:** New, Open, Save, Export, Export Formats, Insert from File, Autosave, Recover
 
 Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
 when something goes wrong), with a **For agents** section at the bottom.

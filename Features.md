@@ -29,6 +29,8 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Rooms** | Click inside walls to make a room. It finds its own boundary, area, perimeter and volume, and follows the walls when they move. | [[Rooms]] |
 | **Columns** | Place rectangular or round architectural columns, at any angle. | [[Columns]] |
 | **Components and families** | Place furniture, fixtures and equipment from families: tables, chairs, beds, sofas, desks, wardrobes, cabinets, WCs, basins, bathtubs and more. Make your own in the Family Editor. | [[Components and Families]] |
+| **Reference planes** | Draw reference planes (upright or sloped) and place components on them, a level or a face. | [[Reference and Work Planes]] |
+| **Adaptive components** | Families whose points are placed on and follow project references. | [[Adaptive Components]] |
 | **Massing** | Sketch a building's volume as a mass, then make floors, walls and a roof from its faces. | [[Massing]] |
 | **Property lines** | Draw the plot's outline with survey bearings, its area and perimeter. | [[Property Lines]] |
 

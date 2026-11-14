@@ -6,7 +6,7 @@ from them. If you know Autodesk Revit, it works the way you expect. If you don't
 
 Every action in BIMCraft is also a **command**, so AI agents and scripts can design with it as well as you can.
 
-![The BIMCraft desktop app on the sample house](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/desktop.png)
+<img alt="image" src="https://github.com/user-attachments/assets/5d5dbb90-f4b8-47d2-afd4-a2df47f24708" />
 
 ## Where to start
 

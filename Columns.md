@@ -1,19 +1,68 @@
 # Columns
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+An **architectural column** is a vertical post: round or rectangular, standing on a level. Columns cut in plan with a solid
+fill, take part in room boundaries, and snap like walls do. (For load-bearing columns with a material and reinforcement,
+see the structural column on the [[Structure]] page.)
 
-**It will cover:** Column
+**On this page:** [Column](#column) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/levels-walls-roofs.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/levels-walls-roofs.md).
+## Column
 
-Want to help write it? See [[Contributing]].
+### How to use it
+
+1. Click **Column** (Architecture tab, shortcut **CL**).
+2. Pick a type in the **Type Selector**: *Rectangular 400 x 400* or *Round 300* to start.
+3. In the **Options Bar**, set how high it goes: **up to a level**, or **Unconnected** with a height.
+4. Move over the plan. Distances from the nearest wall or grid show before you click.
+5. Click where the column stands. It snaps to wall ends, wall centre lines and grid crossings.
+6. Keep clicking for more; **Esc** to finish.
+
+### Options
+
+| Option | What it does |
+|---|---|
+| **Type Selector** | Rectangular or round, and its size. **Edit Type** changes width and depth. |
+| **Height** | Up to a level, or an unconnected height. |
+| **Angle** (Properties) | Turns the column about its centre. |
+| **Base Offset**, **Top Offset** | Raise or lower its base or top from its levels. |
+| **Room Bounding** | On: rooms stop at the column. Off: rooms run past. |
+| **Top is Attached / Base is Attached** | Follow a roof or floor, as a wall does. |
+
+### Good to know
+
+- **Temporary dimensions.** A selected column shows how far it stands from the nearest wall centre line or grid, east, north,
+  west and south. Click a number and type a new distance to move it.
+- **Snapping.** Walls snap to a column's centre, its corners and the middle of its edges (a round one's four quadrants), so a
+  wall can start flush with a column's edge.
+- **A free-standing column in a room** is an island: its area is taken out of the room's.
+- Columns can be **aligned**, **moved**, **copied** and **rotated** like anything else: see [[Modify Tools]].
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+### `column` — Column (CL, Architecture > Column)
+
+| Param | Type | Default | Meaning |
+|---|---|---|---|
+| `at` | `[x,y]` (mm) | required | Its centre. |
+| `type` | string | `Rectangular 400 x 400` | Or `Round 300`. |
+| `angle` | number (degrees) | `0` | Its width runs along this direction. |
+| `level` | name or id | lowest | |
+| `top_level` | name or id | the next level | |
+| `top_offset` | number (mm) | `0` | Over `top_level`. |
+| `height` | number (mm) | — | Unconnected height. |
+| `base_offset` | number (mm) | `0` | |
+| `attach_top` / `attach_base` | id | — | A roof or floor to follow. |
+
+```text
+@c = column {"at": [0, 0]}
+column {"at": [4000, 0], "type": "Round 300"}
+column {"at": [8000, 0], "angle": 45, "height": 2700}
+modify {"id": "@c", "room_bounding": false}
+```
+
+Returns `{"id": <column>}`. Dimension refs for columns: centre line (along or `across`), left or right face, start or end
+cap ([[Dimensions]]).

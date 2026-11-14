@@ -96,19 +96,19 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Floor Plans]] | Plans, ceiling plans, view range, crop, duplicate view | planned |
-| [[Sections and Elevations]] | Section, Elevation | planned |
-| [[3D View]] | 3D view, Section Box, Perspective, Camera, Work Plane, Graphic Display Options, Paint | planned |
-| [[View Settings]] | Scale, Detail Level, Visual Style | planned |
-| [[Visibility and Graphics]] | Visibility/Graphics, hide and isolate, View Filters, View Templates | planned |
-| [[Line Weights and Object Styles]] | Line Weights, Object Styles, Technical Standards | planned |
+| [[Floor Plans]] | Plans, ceiling plans, view range, crop, duplicate view | ✅ |
+| [[Sections and Elevations]] | Section, Elevation | ✅ |
+| [[3D View]] | 3D view, Section Box, Perspective, Camera, Work Plane, Graphic Display Options, Paint | ✅ |
+| [[View Settings]] | Scale, Detail Level, Visual Style | ✅ |
+| [[Visibility and Graphics]] | Visibility/Graphics, hide and isolate, View Filters, View Templates | ✅ |
+| [[Line Weights and Object Styles]] | Line Weights, Object Styles, Technical Standards | ✅ |
 
 **Documents**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Sheets]] | Sheet, Place View, Title Blocks, Title Block Values, View/Sheet Sets, Publisher, PDF | planned |
-| [[Schedules]] | Schedule, fields, filters, sorting, formulas, export | planned |
+| [[Sheets]] | Sheet, Place View, Title Blocks, Title Block Values, View/Sheet Sets, Publisher, PDF | ✅ |
+| [[Schedules]] | Schedule, fields, filters, sorting, formulas, export | ✅ |
 
 **Project data and settings**
 

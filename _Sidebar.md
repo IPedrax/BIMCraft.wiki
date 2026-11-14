@@ -42,6 +42,16 @@
 - [[Filled Regions and Fill Patterns]]
 - [[Groups]]
 
+**Views and documents**
+- [[Floor Plans]]
+- [[Sections and Elevations]]
+- [[3D View]]
+- [[View Settings]]
+- [[Visibility and Graphics]]
+- [[Line Weights and Object Styles]]
+- [[Sheets]]
+- [[Schedules]]
+
 **Help build BIMCraft**
 - [[Contributing]]
 - [[Wiki Plan]]

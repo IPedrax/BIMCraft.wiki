@@ -1,19 +1,82 @@
 # 3D View
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+An interactive 3D view of the whole model: orbit, pan, zoom, cut with a section box, look through a camera, paint faces.
 
-**It will cover:** 3D view, Section Box, Perspective, Camera, Work Plane, Graphic Display Options, Paint
+**On this page:** [Moving around](#moving-around) · [Visual style](#visual-style) · [Section box](#section-box) · [Perspective and cameras](#perspective-and-cameras) ·
+[Work plane and drawing in 3D](#work-plane-and-drawing-in-3d) · [Paint](#paint) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/views-and-graphics.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/views-and-graphics.md).
+## Moving around
 
-Want to help write it? See [[Contributing]].
+Open it with the **cube** on the title bar, **View > 3D View**, or **{3D}** in the Project Browser.
+
+| To | Do |
+|---|---|
+| Orbit | **Shift** + middle mouse button, drag |
+| Pan | Middle mouse button, drag |
+| Zoom | Mouse wheel |
+| Back to the default view | **Home** in the navigation bar |
+| Select | Click; or drag a box, as in a plan |
+
+The **navigation triad** (a small axis cube) turns the view to look along an axis. A 3D mouse (SpaceMouse) works too.
+
+![The sample house in 3D](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/sample-3d.png)
+
+## Visual style
+
+View control bar, **Visual Style**: **Shaded** (lit, in materials' colours and textures), **Hidden Line** (paper-white with edges),
+**Wireframe** (every edge). Shortcuts **SD**, **HL**, **WF**. **Graphic Display Options (GD)** adds **edges**, **silhouettes**
+(an outline 1 to 10 px wide) and **ambient shadows** (soft shadows in corners).
+
+## Section box
+
+**Section Box:** six planes that cut the view to a box. What is cut away isn't drawn or picked. Drag the faces' grips. Great for
+looking inside, or cutting a point cloud's floors and ceilings away.
+
+## Perspective and cameras
+
+- **Perspective:** toggles between parallel (axonometric) and perspective; set the **lens** (focal length, 10 to 600 mm, 35 by default).
+- **Camera:** click where the camera **stands**, then what it **looks at**. A new named 3D view (*Camera 1*…) is made, with its
+  mark on the plan. Change Eye, Target and Focal Length in Properties and the mark moves.
+
+## Work plane and drawing in 3D
+
+The 3D view draws on its **work plane**: a **level**, a **face** of the model, or **three points**, at any angle. Walls, beams,
+columns, pipes, ducts, conduits, trays and components draw in 3D on the face under the cursor, snapping as a plan does. Sketches of
+floors, ceilings, roofs and shafts use the same plane.
+
+## Paint
+
+**Modify > Paint (PT):** pick a material in the Options Bar, click a face. **Remove Paint** takes it off. The colour and texture
+show in 3D over what the type is made of.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+wall {"points": [[0,0],[0,6000],[8000,6000],[8000,0]], "closed": true, "type": "Exterior - 300mm"}
+floor {}
+roof {}
+visual_style {"style": "hidden_line"}
+section_box {"on": true}
+perspective {"on": true, "lens": 28}
+camera {"eye": [-5000, -4000, 1600], "target": [4000, 3000, 1200], "lens": 35, "name": "Street view"}
+graphic_display_options {"edges": true, "silhouette": 2, "ambient_shadows": true}
+work_plane {"level": "Level 2", "offset": 0}
+```
+
+| Command | Params |
+|---|---|
+| `render` | `{view: "{3D}", azimuth?, elevation?, width?, height?, path?}` → PNG. |
+| `visual_style` | `{view?, style?: shaded\|hidden_line\|wireframe}` |
+| `section_box` | `{view?, on?, min?, max?}` (mm; each at least 10 mm past the other). On with none: fitted 300 mm round the model. |
+| `perspective` | `{view?, on?, lens?}` |
+| `camera` | `{eye?, target?, lens?, view?, name?}` makes a named perspective view; with `view` it re-aims that one. |
+| `graphic_display_options` (GD) | `{view?, edges?, silhouette?: 0-10, ambient_shadows?}` |
+| `work_plane` | `{view?, level? \| points?: [3 points] \| surface?: {point, normal}, offset?}` |
+| `paint` (PT) | `{id\|ids, face?, material}`: `null` removes. |
+| `save` | a `.glb` path exports the scene as glTF 2.0 (metres, y up). |
+
+Related: [[View Settings]], [[Visibility and Graphics]].

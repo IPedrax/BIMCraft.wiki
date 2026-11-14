@@ -1,19 +1,37 @@
 # Data Cabling
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Data outlets, voice outlets, racks, patch panels and structured cabling, in the vocabulary of **NBR 14565** (*lógica, dados e
+voz*). Cable trays are the Electrical tab's.
 
-**It will cover:** Cabling, outlets, racks, patch panels
+**On this page:** [The tools](#the-tools) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/structure-and-mep.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/structure-and-mep.md).
+## The tools
 
-Want to help write it? See [[Contributing]].
+**Data** tab:
+
+| Tool | Shortcut | What it is |
+|---|---|---|
+| **Data Outlet** | DT | A plate with its jacks cut in. Low 300 or Medium 1100 mm. |
+| **Voice Outlet** | VO | The same, for telephones. |
+| **Rack** | RK | A floor rack: 600 x 800, 600 x 1000 or 800 x 1000. |
+| **Patch Panel** | PB | 24 or 48 ports. |
+| **Cabling** | CB | A run, round: *Cat6*, *Cat6A* or *Optical 3*, in a named **system** (a link, a network). |
+| **Cable Tray** | CT | The Electrical tab's. |
+
+IFC writes them as `IfcOutlet` (data and telephone), `IfcCommunicationsAppliance` and, for the rack, a building element proxy.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+component {"family": "Rack", "type": "600 x 800", "at": [1000, 1000]}
+component {"family": "Patch Panel", "type": "24 ports", "at": [1000, 1500]}
+component {"family": "Data Outlet", "type": "Low 300", "at": [2000, 1500]}
+component {"family": "Voice Outlet", "at": [2500, 1500]}
+cabling {"points": [[1000,1500],[2000,1500]], "type": "Cat6", "offset": 300, "system": "Network 1"}
+```
+
+`cabling` (CB) takes the run params of `pipe` ([[Plumbing and HVAC]]). Related: [[Electrical]], [[Components and Families]].

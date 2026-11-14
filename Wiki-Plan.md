@@ -55,21 +55,21 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Columns]] | Column | planned |
 | [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | planned |
 | [[Adaptive Components]] | Capture Adaptive Context, Place Adaptive Instances, Move Adaptive Point, Evaluate Adaptive Placement | planned |
-| [[Components and Families]] | Component, Load Family, Family Editor, Symbol Sets, Flip, Favorites | planned |
-| [[Massing]] | Mass, Mass Floors, Wall/Floor/Roof by Face, Update to Face, Show Mass | planned |
+| [[Components and Families]] | Component, Load Family, Family Editor, Symbol Sets, Flip, Favorites | ✅ |
+| [[Massing]] | Mass, Mass Floors, Wall/Floor/Roof by Face, Update to Face, Show Mass | ✅ |
 | [[Property Lines]] | Property Line | planned |
 
 **Disciplines**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Structure]] | Structural Column, Beam, Isolated Footing, Wall Footing, structural floors, steel sections, Timber Wall Framing | planned |
-| [[Reinforcement]] | Rebar, Reinforce, Reinforcement Presets | planned |
-| [[Plumbing and HVAC]] | Pipe, Duct, fixtures, fittings, accessories, Pipe Network | planned |
-| [[Electrical]] | Conduit, Cable Tray, Wire, devices, Voltages, Distribution Systems, Wire Types, Panel, Panel Schedule, Demand Factors | planned |
-| [[Lightning Protection]] | Down Conductor, Earthing Conductor, air terminals, electrodes | planned |
-| [[Data Cabling]] | Cabling, outlets, racks, patch panels | planned |
-| [[Engineering Checks]] | Circuit, Conduit Fill, Drain and Vent Size, Water, Reservoir, Storm, Hydrants, Load Points, DR, DPS, Demand, Bathroom Volumes | planned |
+| [[Structure]] | Structural Column, Beam, Isolated Footing, Wall Footing, structural floors, steel sections, Timber Wall Framing | ✅ |
+| [[Reinforcement]] | Rebar, Reinforce, Reinforcement Presets | ✅ |
+| [[Plumbing and HVAC]] | Pipe, Duct, fixtures, fittings, accessories, Pipe Network | ✅ |
+| [[Electrical]] | Conduit, Cable Tray, Wire, devices, Voltages, Distribution Systems, Wire Types, Panel, Panel Schedule, Demand Factors | ✅ |
+| [[Lightning Protection]] | Down Conductor, Earthing Conductor, air terminals, electrodes | ✅ |
+| [[Data Cabling]] | Cabling, outlets, racks, patch panels | ✅ |
+| [[Engineering Checks]] | Circuit, Conduit Fill, Drain and Vent Size, Water, Reservoir, Storm, Hydrants, Load Points, DR, DPS, Demand, Bathroom Volumes | ✅ |
 
 **Modify**
 

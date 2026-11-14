@@ -1,19 +1,83 @@
 # Electrical
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Conduits, cable trays, wires, distribution boards, outlets, switches and luminaires, with the project's **voltages**,
+**distribution systems** and **wire types**. Runs are the same as on the Plumbing tab; devices are components with
+**connectors** (voltage, poles, load).
 
-**It will cover:** Conduit, Cable Tray, Wire, devices, Voltages, Distribution Systems, Wire Types, Panel, Panel Schedule, Demand Factors
+**On this page:** [Conduit, cable tray, wire](#conduit-cable-tray-wire) · [Equipment and devices](#equipment-and-devices) ·
+[Electrical settings](#electrical-settings) · [Panels](#panels) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/structure-and-mep.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/structure-and-mep.md).
+## Conduit, cable tray, wire
 
-Want to help write it? See [[Contributing]].
+**Electrical** tab: **Conduit (CN)**, **Cable Tray (CT)**, **Wire (EW)**. Each takes two clicks or a chain, at a height over the
+level at each end, in a named **system** (a circuit: *Circuito 3*) that IFC carries as an `IfcSystem`.
+
+- A **conduit** (eletroduto) and a **wire** are round. Types: *PVC 20/25/32*, *Steel 25*; *Wire 2.5/4/6*.
+- A **cable tray** (eletrocalha) has a width and depth: *Perforated 100 x 50*, *200 x 50*, *300 x 100*.
+
+## Equipment and devices
+
+**Electrical Equipment (EE)**, **Device (DV)** (outlets and switches), **Lighting Fixture (LF)**. Click where it goes; **Space** turns
+it. Each type has a **mounting height** (an outlet's 300, 1100 or 2100 mm to its centre; a luminaire hangs from the slab).
+`inspect` warns of a device with no connector.
+
+## Electrical settings
+
+**Manage > Electrical Settings** edits, in one dialog, three lists (one undo step on Apply):
+
+| List | What it is |
+|---|---|
+| **Voltages** | Each with the band a device may read within (127 V, 220 V, 230 V, 277 V, 380 V, 400 V, 480 V). |
+| **Distribution systems** | Phases, wires and the voltages each supplies: 230/400 V, 127/220 V, 220/380 V, 277/480 V. |
+| **Wire types** | Material, insulation, temperature and an ampacity for each section in mm²: copper PVC 70 °C and XLPE/EPR 90 °C (NBR 5410 tables), THHN and THW (NEC; AWG sizes kept in mm²). The ampacities are typed from the tables and **unchecked**. |
+
+## Panels
+
+A **distribution board** has a distribution system, a **main breaker** (A), its **slots** (single-pole breakers), and the board
+that **supplies** it. Boards make a tree; a supply loop is refused. Make a **circuit** (`circuit`) from devices on a board: it
+picks a standard breaker for the load, and sizes wires by NBR 5410.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+### `conduit` (CN), `cable_tray` (CT), `wire` (EW)
+
+Same params as `pipe` ([[Plumbing and HVAC]]): `{points, closed?, type?, level?, offset?, end_offset?, justify?, system?}`.
+
+```text
+conduit {"points": [[0,4000],[4000,4000]], "type": "PVC 25", "offset": 2700, "system": "Circuito 1"}
+cable_tray {"points": [[0,4500],[4000,4500]], "type": "Perforated 200 x 50", "offset": 2900}
+wire {"points": [[0,5000],[3000,5000]], "type": "Wire 2.5", "offset": 2700, "system": "Circuito 1"}
+@db = component {"family": "Distribution Board", "type": "12 circuits", "at": [100, 5500]}
+component {"family": "Outlet", "type": "Low 300", "at": [1000, 5900]}
+component {"family": "Switch", "at": [1500, 5900]}
+component {"family": "Ceiling Luminaire", "type": "300", "at": [2000, 5000]}
+panel {"id": "@db", "distribution": "230/400 V", "mains": 63, "slots": 12}
+panel {}
+```
+
+### `panel {id?, distribution?, mains?, slots?, supply_from?}`
+
+Sets a board's data; `""` takes a value away. Without `id`, lists the boards with what each feeds (`circuits`, `current_a`,
+`demand_va`, `installed_va`). A board's `12 circuits` etc. are its **size**, not its slots.
+
+### `circuit`
+
+`{devices: [ids], panel: id, name?, number?, rating?, poles?, voltage?, classification?, demand_factor?, wires?}` makes a
+circuit; `{id, …}` changes one; `{id, add?, remove?}` its devices; `{id, delete}` removes it. `wires`: `{hot: {wire_type, section}, neutral?, ground?}`.
+
+### Settings: `voltage`, `distribution_system`, `wire_type`
+
+Each with no params lists the project's; with a name and fields, adds or edits one.
+
+```text
+voltage {}
+distribution_system {}
+wire_type {}
+```
+
+Related: [[Engineering Checks]] (`circuit` sizing, `conduit_fill`, `dr_check`, `dps_check`, `demand`, `load_points`),
+[[Lightning Protection]], [[Data Cabling]], `panel_schedule` ([[Schedules]]).

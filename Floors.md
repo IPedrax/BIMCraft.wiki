@@ -8,7 +8,7 @@ single click, or draw its outline yourself. Floors can have holes, slope, and be
 
 ---
 
-## Floor
+## <img src="images/icons/floor.png" width="22" height="22" alt=""> Floor
 
 ### What it is
 
@@ -96,6 +96,18 @@ One layer may be marked **variable**, the layer that gets thicker or thinner whe
 | A sloped floor without a slope arrow | A floor can only slope along an arrow. Add one with **Slope Arrow**. |
 
 ### In pictures
+
+![The Floor tool](images/tool-floor.png)
+
+*The Floor tool.*
+
+![A floor selected: its layers in the Inspector](images/selected-floor.png)
+
+*A floor selected: its layers in the Inspector.*
+
+![A floor type's layers](images/edit-type-floor.png)
+
+*A floor type's layers.*
 
 ![A floor shaped with falls to a drain](images/falls-3d.png)
 

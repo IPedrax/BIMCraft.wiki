@@ -15,6 +15,14 @@ the other runs, components, masses) is drawn **halftone** in plans, ceiling plan
 Or place it **by base point** (its Project Base Point on this one's) or **by shared coordinates** (where its location says). **Reload
 Links** reads the files again if they changed on disk. A relative path is relative to this project's file.
 
+### In pictures
+
+**The Insert tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Insert tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-insert.png) | ![The Insert tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-insert.png) |
+
 ---
 
 ## For agents

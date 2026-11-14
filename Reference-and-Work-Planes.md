@@ -15,6 +15,12 @@ deletes them. Tilt it for a sloped plane.
 In a 3D view, **Work Plane** sets what the view draws on: a **level**, a **face** of the model, or **three points**, with an
 **offset**. In the Family Editor, a form can be on any of the family's planes, and **Edit Work Plane** moves it to another.
 
+### In pictures
+
+![Work Plane: pick the plane you draw on](images/dlg-work-plane.png)
+
+*Work Plane: pick the plane you draw on.*
+
 ---
 
 ## For agents

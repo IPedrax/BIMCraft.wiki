@@ -31,6 +31,10 @@ template's name on hover ([[Visibility and Graphics]]).
 
 ### In pictures
 
+![Background Grids](images/dlg-background-grid.png)
+
+*Background Grids.*
+
 ![Coarse detail: one poché](images/plan-coarse.png)
 
 ![Fine detail: layers and patterns](images/plan-fine.png)

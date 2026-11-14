@@ -22,6 +22,14 @@ voz*). Cable trays are the Electrical tab's.
 
 IFC writes them as `IfcOutlet` (data and telephone), `IfcCommunicationsAppliance` and, for the rack, a building element proxy.
 
+### In pictures
+
+**The Data tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Data tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-data.png) | ![The Data tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-data.png) |
+
 ---
 
 ## For agents

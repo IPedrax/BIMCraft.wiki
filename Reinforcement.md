@@ -7,7 +7,7 @@ by rules you set: how many, how thick, how far apart. It places them inside the 
 
 ---
 
-## Reinforce
+## <img src="images/icons/rebar.png" width="22" height="22" alt=""> Reinforce
 
 1. Select a beam, column, footing or floor.
 2. On the **Structure** tab, click **Reinforce** (shortcut **RF**).
@@ -41,6 +41,10 @@ A schedule of **Rebar** lists grade, diameter, length, count and weight (steel a
 schedule**. See [[Schedules]].
 
 ### In pictures
+
+![The Reinforce window for a beam](images/dlg-reinforce.png)
+
+*The Reinforce window for a beam.*
 
 ![A beam reinforced by rules, with the beam hidden to show its bars](images/rebar-3d.png)
 

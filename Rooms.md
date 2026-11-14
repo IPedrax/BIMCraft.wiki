@@ -9,7 +9,7 @@ spaces in an IFC file.
 
 ---
 
-## Room
+## <img src="images/icons/room.png" width="22" height="22" alt=""> Room
 
 ### What it is
 
@@ -69,7 +69,7 @@ on a selected room.
 | The tag says *REDUNDANT* | Another room already holds this space. Delete one, or move it. |
 | The area doesn't match your drawing | Check the measuring setting (centre lines or finish faces). |
 
-## Room Separator
+## <img src="images/icons/room-separator.png" width="22" height="22" alt=""> Room Separator
 
 A room separator is a line that **divides** rooms where there is no wall: a living room and its corridor in one open space.
 It bounds rooms like a wall's centre line, and is nothing else: no solid, no cut, no area. It is drawn in plans only.
@@ -90,6 +90,18 @@ the measured outline changes. IFC spaces carry **both** areas whichever you choo
 Select the room (click its tag or inside it), then edit Properties. **Delete** removes it.
 
 ### In pictures
+
+![The Room tool](images/tool-room.png)
+
+*The Room tool.*
+
+![A room selected](images/selected-room.png)
+
+*A room selected.*
+
+![A room type: its colour, floor and ceiling](images/edit-type-room.png)
+
+*A room type: its colour, floor and ceiling.*
 
 ![Rooms with their names, numbers and areas](images/plan-annotated.png)
 

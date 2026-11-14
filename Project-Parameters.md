@@ -33,6 +33,12 @@ is set in **Type Properties**. Parameters can be **read-only**, **hidden**, or *
 A **dictionary** (`.bimparams`) is a file of definitions you share between projects: each parameter with its GUID, kind,
 categories and scope. **Shared Parameters** reads and writes a plain-text shared parameters file.
 
+### In pictures
+
+![Manage > Project Parameters](images/dlg-project-parameters.png)
+
+*Manage > Project Parameters.*
+
 ---
 
 ## For agents

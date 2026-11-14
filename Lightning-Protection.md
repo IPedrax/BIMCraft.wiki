@@ -22,6 +22,14 @@ these tools are BIMCraft's own, with free shortcut letters.
 
 Conductors belong to a named **system**; IFC carries it as an `IfcSystem`.
 
+### In pictures
+
+**The Lightning Protection tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Lightning Protection tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-lightning-protection.png) | ![The Lightning Protection tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-lightning-protection.png) |
+
 ---
 
 ## For agents

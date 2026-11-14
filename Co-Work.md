@@ -34,6 +34,18 @@ Everyone sees the others' edits, cursors, cameras and selections.
 Everything between the windows is **encrypted under the code**. The window listens on **0.0.0.0, port 41730** by default
 (**File > Settings > Co-Work**). From another network you need to **forward the port** or use a **VPN**: that's yours to set up.
 
+### In pictures
+
+**The Collaborate tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Collaborate tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-collaborate.png) | ![The Collaborate tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-collaborate.png) |
+
+![The Co-Work window: host a session or join one](images/dlg-cowork.png)
+
+*The Co-Work window: host a session or join one.*
+
 ---
 
 ## For agents

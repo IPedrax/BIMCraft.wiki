@@ -7,7 +7,7 @@ and then **make floors, walls and a roof from it**. Masses are their own categor
 
 ---
 
-## Mass
+## <img src="images/icons/mass.png" width="22" height="22" alt=""> Mass
 
 ### How to use it
 
@@ -41,7 +41,7 @@ Select a mass. On the contextual tab, **Model by Face** offers:
 
 Walls, floors and roofs made this way are **ordinary elements** afterwards. Types and slopes you changed stay when you update.
 
-## Show Mass
+## <img src="images/icons/visibility.png" width="22" height="22" alt=""> Show Mass
 
 **Show Mass (MH)** hides the masses in the view, or shows them again, in one step. It's the same as hiding the *Mass*
 category in Visibility/Graphics ([[Visibility and Graphics]]).
@@ -54,6 +54,12 @@ category in Visibility/Graphics ([[Visibility and Graphics]]).
 | A bow-tie outline is refused | Outlines must be simple. Redraw it. |
 
 ### In pictures
+
+**The Massing tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Massing tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-massing.png) | ![The Massing tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-massing.png) |
 
 ![A sloped mass (the top is leaned 2.5 m sideways)](images/mass-3d.png)
 

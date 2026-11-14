@@ -141,6 +141,10 @@ Open `house.bimc` in the desktop app to see it. This is what it makes:
 
 ### In pictures
 
+![The start page: New Project, Open, the Sample Project](images/start-page.png)
+
+*The start page: New Project, Open, the Sample Project.*
+
 ![The same house on a sheet](images/sheet.png)
 
 ---

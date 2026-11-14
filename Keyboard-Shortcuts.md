@@ -29,7 +29,7 @@ the defaults. They're kept in `settings.json`.
 | AT / EG / IB | Air Terminal / Earthing Electrode / Inspection Box | CB | Cabling |
 | DT / VO / RK / PB | Data Outlet / Voice Outlet / Rack / Patch Panel | LK | Link Model |
 
-## Modify
+## <img src="images/icons/modify.png" width="22" height="22" alt=""> Modify
 
 | Keys | Tool | Keys | Tool |
 |---|---|---|---|
@@ -136,6 +136,12 @@ the defaults. They're kept in `settings.json`.
 
 Some shortcuts above are BIMCraft's own where Revit has none (UF, MH, EX, PN, AT, EG, IB, DT, VO, RK, PB…). The defaults are in
 `shortcuts.rs`; yours override them.
+
+### In pictures
+
+![Manage > Shortcuts (KS)](images/dlg-keyboard-shortcuts.png)
+
+*Manage > Shortcuts (KS).*
 
 ---
 

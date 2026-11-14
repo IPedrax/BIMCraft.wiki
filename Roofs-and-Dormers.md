@@ -48,7 +48,7 @@ A **gable end** is an edge stood upright, so the roof ends in a triangular wall 
 3. Click an edge of its footprint (a courtyard's edge too). It stands upright.
 4. Click the same edge again to slope it back.
 
-## Roof by extrusion
+## <img src="images/icons/extrusion-roof.png" width="22" height="22" alt=""> Roof by extrusion
 
 For a roof of a **given profile**: a gable, a shed, or any shape you set.
 
@@ -58,7 +58,7 @@ For a roof of a **given profile**: a gable, a shed, or any shape you set.
 4. Its profile rises from the line at the Options Bar's slope to a ridge over its middle, or, with **Shed**, along its whole
    length.
 
-## Dormer
+## <img src="images/icons/dormer.png" width="22" height="22" alt=""> Dormer
 
 A dormer is a small gabled roof with a front wall and a window that stands on a larger roof.
 
@@ -96,6 +96,18 @@ has the same edge. **Edit Type** sets the thickness and layers.
 | A dormer *runs back over the ridge* | Move it down the slope, or make it lower or narrower. |
 
 ### In pictures
+
+![The Roof tool: slope and overhang in the Options Bar](images/tool-roof.png)
+
+*The Roof tool: slope and overhang in the Options Bar.*
+
+![A roof selected](images/selected-roof.png)
+
+*A roof selected.*
+
+![A roof type](images/edit-type-roof.png)
+
+*A roof type.*
 
 ![A gable roof](images/gable-3d.png)
 

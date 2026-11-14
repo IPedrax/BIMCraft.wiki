@@ -136,6 +136,12 @@ lowest level's plan), `.pdf` (every sheet).
 - The MCP server and the command line never go on the internet.
 - **Read-only** mode (`--read-only`, or the Agents setting) lets an agent look without changing anything.
 
+### In pictures
+
+![Run Script: commands one per line, tried before they run](images/dlg-run-script.png)
+
+*Run Script: commands one per line, tried before they run.*
+
 ---
 
 ## For agents

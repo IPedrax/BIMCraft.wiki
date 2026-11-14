@@ -34,8 +34,22 @@ BIMCraft separates three things Revit mixes up:
 - **Locations (sites):** named positions of the building, each with east, north, elevation, **angle to true north** and a
   grid-to-ground **scale**. The active one is the **georeference** IFC writes; it needs no map system.
 
+The whole story, with the Location window, map systems and spot coordinates: **[[Coordinates and Location]]**.
+
 Geometry stays near the internal origin. **Rotate Project North** turns the whole model. **Specify Coordinates at a Point** sets
 the site so a point reads given map numbers. **Convert Coordinates** converts points between internal, base, shared and WGS84.
+
+### In pictures
+
+**The Manage tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Manage tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-manage.png) | ![The Manage tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-manage.png) |
+
+![Manage > Technical Standards](images/dlg-technical-standards.png)
+
+*Manage > Technical Standards.*
 
 ---
 

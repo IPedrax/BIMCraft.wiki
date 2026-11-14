@@ -15,7 +15,7 @@ Works like a column ([[Columns]]) but is in its own category, with its own types
 *Concrete 200 x 500*, *Concrete Round 400*. On the **Structure** tab it is the **Column** tool (shortcut **CL**). Set its
 height in the Options Bar; Properties holds its offsets.
 
-## Beam
+## <img src="images/icons/beam.png" width="22" height="22" alt=""> Beam
 
 A beam is a run with a **section** (width across, depth deep, or round) of a material.
 
@@ -50,6 +50,12 @@ Beam and structural-column types support **I/H, U, L, T** (turned for an inverte
 quantities. See `docs/areas/structure-and-mep.md#steel-sections` in the repository for the exact list.
 
 ### In pictures
+
+**The Structure tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Structure tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-structure.png) | ![The Structure tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-structure.png) |
 
 ![Columns, footings, beams and a structural floor](images/structure-3d.png)
 

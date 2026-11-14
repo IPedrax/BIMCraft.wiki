@@ -38,6 +38,10 @@ Place a schedule on a sheet as a ruled table ([[Sheets]]). Export it as **CSV** 
 
 ### In pictures
 
+![A door schedule in the window](images/view-schedule.png)
+
+*A door schedule in the window.*
+
 ![Schedules placed on a sheet](images/sheet.png)
 
 ---

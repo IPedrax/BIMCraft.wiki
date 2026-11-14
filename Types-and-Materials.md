@@ -28,7 +28,7 @@ A wall type's layers go **from the exterior in**; a floor's, roof's or ceiling's
 the sum. **Insert Layer**, **Out/In** (Up/Down), **Delete**. A floor or roof layer may be **variable**: it takes up the
 difference when the top is shaped ([[Shape Editing]]).
 
-## Materials
+## <img src="images/icons/materials.png" width="22" height="22" alt=""> Materials
 
 **Manage > Materials** is the project's library. Each material has a **shading colour** (and **transparency**, 0 to 100 %), a
 **cut pattern** (in plans and sections) and a **surface pattern** (solid, diagonal, crosshatch, horizontal, vertical, grid, brick,
@@ -38,10 +38,16 @@ while a layer uses it.
 
 ![Materials](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/materials.png)
 
-## Purge Unused
+## <img src="images/icons/delete.png" width="22" height="22" alt=""> Purge Unused
 
 **Manage > Purge Unused (PU)** lists what nothing uses, by kind (types and families checked; also materials, pictures, filters,
 templates, title blocks) and takes it out in one undo step. A category keeps one type and a family one type.
+
+### In pictures
+
+![Favorites](images/dlg-favorites.png)
+
+*Favorites.*
 
 ---
 

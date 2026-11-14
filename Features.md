@@ -98,7 +98,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Phasing** | Existing, demolished, new and temporary work, shown by phase filters. | [[Phasing and Design Options]] |
 | **Design options** | Keep alternative designs side by side and pick one. | [[Phasing and Design Options]] |
 | **Units and language** | Metric or imperial units; the project's drawings in English, Portuguese, Spanish, Swedish, Czech, French, German, Dutch, Italian, Polish or Vietnamese. | [[Project Settings]] |
-| **Coordinates** | Project Base Point, Survey Point, named sites and shared coordinates, written to IFC as a georeference. | [[Project Settings]] |
+| **Coordinates** | Project Base Point, Survey Point, named sites and shared coordinates, written to IFC as a georeference. | [[Coordinates and Location]] |
 
 ## Files and exchange
 
@@ -111,7 +111,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **CAD** | Import or link DXF and DWG drawings. | [[CAD Import]] |
 | **3D models** | Import OBJ and glTF models as components. | [[3D Model Import]] |
 | **Point clouds** | Bring in PTS, XYZ, PLY, LAS and E57 scans. | [[Point Clouds]] |
-| **Export** | Views and sheets as PDF, SVG, PNG, JPEG, DXF and DWG (experimental); the 3D scene as glTF, OBJ and STL; schedules as CSV, XLSX and ODS; issues as BCF. | [[Projects and Files]] |
+| **Export** | Views and sheets as PDF, SVG, PNG, JPEG, DXF and DWG (experimental); the 3D scene as glTF, OBJ and STL; schedules as CSV, XLSX and ODS; issues as BCF. | [[Export]], [[Publisher and Print Sets]] |
 | **Insert from File** | Bring elements from another project into this one. | [[Projects and Files]] |
 
 ## Working together and AI
@@ -133,6 +133,12 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Interface languages** | English, Português (Brasil), Español, Čeština, Français, Deutsch, Nederlands, Italiano, Polski, Tiếng Việt, 简体中文, 繁體中文. | [[Desktop Tour]] |
 | **Updates** | BIMCraft tells you when a new version is out and can install it itself. | [[Updates]] |
 | **Platforms** | Windows, Linux (AppImage, Flatpak, deb, rpm, Arch, tarball; x86_64, Arm and RISC-V) and macOS. | [[Installing]] |
+
+### In pictures
+
+![The sample house in the BIMCraft look](images/window-sample.png)
+
+*The sample house in the BIMCraft look.*
 
 ---
 

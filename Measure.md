@@ -6,7 +6,7 @@ A ruler between two points. It changes nothing.
 
 ---
 
-## Measure
+## <img src="images/icons/measure.png" width="22" height="22" alt=""> Measure
 
 1. **Annotate > Measure (ME)**.
 2. Click two points. A ruler with graduations lies between them, reading its **length**, its **angle** (from east,

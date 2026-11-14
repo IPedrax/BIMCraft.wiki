@@ -21,7 +21,7 @@ Copying a wall copies its doors and windows.
 - **Mirror - Pick Axis (MM):** mirrors across a wall or grid you click. **Mirror - Draw Axis (DM):** across a line you draw. **Copy**
   is on by default. A mirrored wall runs back the other way (its exterior mirrored), and a mirrored door opens the other way.
 
-## Align
+## <img src="images/icons/align.png" width="22" height="22" alt=""> Align
 
 **Align (AL):** hover to highlight an edge or centre line, click the **reference**, then the **target** edge. It turns and moves
 walls, columns, components, slabs, roofs, structural and MEP runs and detail geometry onto the reference in one undo step.
@@ -46,10 +46,18 @@ same category take it.
 **Pin (PN)** fixes elements where they are: Move, Rotate, Mirror, Align, Delete and the rest refuse them until you **Unpin
 (UP)**.
 
-## Delete
+## <img src="images/icons/delete.png" width="22" height="22" alt=""> Delete
 
 **Delete (DE)** or the Delete key. A wall takes its doors and windows (and their tags); a view takes its notes and spots;
 dimensions lose what's deleted. Deleting a room asks whether to delete its own floor and ceiling too.
+
+### In pictures
+
+**The Modify tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Modify tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-modify.png) | ![The Modify tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-modify.png) |
 
 ---
 

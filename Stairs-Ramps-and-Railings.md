@@ -6,7 +6,7 @@ Stairs and ramps climb from one level to the next. Railings run down their sides
 
 ---
 
-## Stair
+## <img src="images/icons/stair.png" width="22" height="22" alt=""> Stair
 
 ### What it is
 
@@ -38,13 +38,13 @@ Select the stair, then in Properties:
 | **Width** | The stair's width. |
 | **Top** | The level or height it climbs to. |
 
-## Ramp
+## <img src="images/icons/ramp.png" width="22" height="22" alt=""> Ramp
 
 A ramp is used like a stair: click where its foot starts, then where its run ends. Its runs are as long as the Options Bar's
 **slope** makes them (8.33%, 1 in 12, by default), and as high as its **Height** says. A ramp has a **landing** at a height you
 choose and turns as stairs do. It is solid down to its level.
 
-## Railing
+## <img src="images/icons/railing.png" width="22" height="22" alt=""> Railing
 
 1. Click **Railing**.
 2. **Click a stair or a ramp** for a railing down **each side**, 50 mm in from its edges, climbing with it.
@@ -67,6 +67,10 @@ Pick the railing's type in the Type Selector. **Edit Type** sets its **height** 
 | The railing is on the wrong side | Delete it and place it on one side with the Options Bar's side choice. |
 
 ### In pictures
+
+![The Stair tool: width and railings in the Options Bar](images/tool-stair.png)
+
+*The Stair tool: width and railings in the Options Bar.*
 
 ![Two stairs with railings: one straight, one with a landing that turns](images/stairs-3d.png)
 

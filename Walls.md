@@ -8,7 +8,7 @@ take their outline from them. This page covers drawing walls and everything you 
 
 ---
 
-## Wall
+## <img src="images/icons/wall.png" width="22" height="22" alt=""> Wall
 
 ### What it is
 
@@ -116,7 +116,7 @@ Select a wall (click it), then:
 - **Move, copy, rotate, mirror:** see [[Modify Tools]].
 - **Delete:** press **Delete**. Its doors and windows, and their tags, go with it.
 
-## Flip
+## <img src="images/icons/flip.png" width="22" height="22" alt=""> Flip
 
 ### What it is
 
@@ -127,7 +127,7 @@ windows stay where they are.
 
 Select one or more walls, then click **Flip** on the contextual tab, or press **Space**.
 
-## Attach Top/Base
+## <img src="images/icons/attach.png" width="22" height="22" alt=""> Attach Top/Base
 
 ### What it is
 
@@ -165,6 +165,28 @@ A new project comes with three wall types: **Generic - 200mm**, **Interior - 100
 insulation 50, concrete block 140, plaster 10). Names follow the project's language.
 
 ### In pictures
+
+**The Architecture tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Architecture tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-architecture.png) | ![The Architecture tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-architecture.png) |
+
+![The Wall tool in hand: the Options Bar sets its height, location line and chain](images/tool-wall.png)
+
+*The Wall tool in hand: the Options Bar sets its height, location line and chain.*
+
+![A wall selected in the BIMCraft look: the Inspector draws its layers](images/selected-wall.png)
+
+*A wall selected in the BIMCraft look: the Inspector draws its layers.*
+
+![The same in the Rev look](images/selected-wall-rev.png)
+
+*The same in the Rev look.*
+
+![Edit Type on a wall: its layers, materials and thicknesses](images/edit-type-wall.png)
+
+*Edit Type on a wall: its layers, materials and thicknesses.*
 
 ![Three walls on different location lines, and a curved wall](images/walls-location.png)
 

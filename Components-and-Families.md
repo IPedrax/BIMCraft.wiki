@@ -11,7 +11,7 @@ BIMCraft has its **own** families, made in its own Family Editor and saved as `.
 
 ---
 
-## Component
+## <img src="images/icons/component.png" width="22" height="22" alt=""> Component
 
 ### How to use it
 
@@ -58,7 +58,7 @@ Favorites** keeps it for every project.
 
 ![The Family Editor](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/family-editor.png)
 
-## Favorites
+## <img src="images/icons/favorite.png" width="22" height="22" alt=""> Favorites
 
 **Manage > Favorites** lists the materials and families you keep for **every** project, with a swatch. **Add to Project** brings
 one in (under another name if the project has that name already); **Remove** takes it out. A material comes with its texture
@@ -70,6 +70,10 @@ A **symbol set** is a family of plan symbols and nothing else. BIMCraft can load
 (76 families: switches, sockets, light points, appliances). Load it with `symbol_set`, then place them as components.
 
 ### In pictures
+
+![Favorites: your materials and families for every project](images/dlg-favorites.png)
+
+*Favorites: your materials and families for every project.*
 
 ![Furniture families placed as components](images/furniture-3d.png)
 

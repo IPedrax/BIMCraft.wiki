@@ -88,7 +88,7 @@ Flip or Attach Top for walls. It goes away when you finish.
 **More room (Rev):** double-click a ribbon tab to fold the ribbon to its tab names. Click a tab to see its tools for a moment;
 double-click again to keep it open.
 
-## Properties
+## <img src="images/icons/properties.png" width="22" height="22" alt=""> Properties
 
 The **Properties** palette shows the values of what's selected:
 
@@ -189,7 +189,7 @@ Click a number and type a new one to move the element there.
 
 <img alt="image" src="https://github.com/user-attachments/assets/068666cb-0021-46a9-a894-d7a8fae963a4" />
 
-## Shortcuts
+## <img src="images/icons/keyboard.png" width="22" height="22" alt=""> Shortcuts
 
 BIMCraft uses Revit's two-letter shortcuts. **Hold Ctrl (Cmd on a Mac) and type the two letters** over a view: **Ctrl+W A**
 starts Wall. A few you'll use all the time:
@@ -213,7 +213,7 @@ Plain keys: **Ctrl+Z** undo, **Ctrl+Y** redo, **Ctrl+S** save, **Ctrl+N** new, *
 view by typing its name, **Esc** cancel, **Enter** finish a chain, **Space** flip or turn what you're placing.
 
 **KS** opens the list of every shortcut. You can add your own, change one, or load a file of them (including Revit's own
-shortcut file format). The full list: [[Keyboard Shortcuts]].
+shortcut file format). The full list: [[Keyboard Shortcuts]]. Your own looks, presets and shortcuts: [[Customizing the Desktop]].
 
 ## Settings and looks
 
@@ -243,13 +243,27 @@ Settings are kept in `settings.json` in your settings folder, so they are there 
 
 ## Saving and autosave
 
-- **Ctrl+S** saves the project as a `.bimc` file. **File > Export** writes IFC, PDF, PNG and SVG.
+- **Ctrl+S** saves the project as a `.bimc` file. **File > Export** (Ctrl+P) writes PDF, DWG, DXF, IFC, pictures and spreadsheets, or prints: see [[Export]] and [[Publisher and Print Sets]].
 - **Autosave** saves a recovery copy every two minutes while there are unsaved changes, beside the project as
   `<name>.bimb` (or in a temporary folder for an unsaved project). It's not your project file: it's only for recovery.
 - If BIMCraft closed without saving, the next time you open the project it offers **Recover** (open the unsaved work),
   **Discard** (delete the copy) or **Postpone** (keep it for later, under **File > Recover Autosave**).
 
 See [[Projects and Files]].
+
+### In pictures
+
+![The sample house in the BIMCraft look](images/window-sample.png)
+
+*The sample house in the BIMCraft look.*
+
+![The sample house in the Rev look](images/window-sample-rev.png)
+
+*The sample house in the Rev look.*
+
+![Find (Ctrl+K)](images/dlg-find.png)
+
+*Find (Ctrl+K).*
 
 ---
 

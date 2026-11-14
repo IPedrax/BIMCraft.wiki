@@ -9,6 +9,12 @@ The project's name, number, client, address and more: the values title blocks an
 Fill in: **Name**, **Number**, **Client**, **Address** (several lines), **Status**, **Issue Date**, **Author**, **Organization**,
 **Organization Description**, **Building**. Project parameters of the *Project* category appear too. Sheets' title blocks read these.
 
+### In pictures
+
+![Manage > Project Information](images/dlg-project-information.png)
+
+*Manage > Project Information.*
+
 ---
 
 ## For agents

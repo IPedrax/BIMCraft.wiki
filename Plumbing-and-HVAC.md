@@ -8,7 +8,7 @@ are **runs**, like beams: straight, from one point to another, at a height over 
 
 ---
 
-## Pipe
+## <img src="images/icons/pipe.png" width="22" height="22" alt=""> Pipe
 
 1. **Plumbing** tab, **Pipe** (shortcut **PI**).
 2. Pick the type: *PVC 25*, *PVC 50*, *PVC 110* or *Copper 22*. A pipe is **round**; its width is its outside diameter.
@@ -43,6 +43,12 @@ tolerance, 1 mm by default). A pipe's end on another pipe's length splits it int
 connect.
 
 ### In pictures
+
+**The Plumbing tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Plumbing tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-plumbing.png) | ![The Plumbing tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-plumbing.png) |
 
 ![Pipes, fixtures, a duct, a conduit and a cable tray, with the walls hidden](images/mep-3d.png)
 

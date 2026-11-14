@@ -7,7 +7,7 @@ the model, always up to date.
 
 ---
 
-## Section
+## <img src="images/icons/section.png" width="22" height="22" alt=""> Section
 
 1. **View > Section (CR)**.
 2. Click the line's **start**, then its **end**.
@@ -15,7 +15,7 @@ the model, always up to date.
 It looks to the **left** of the line: drawn west to east, it looks **north**. Its mark shows in the plan (double-click it to
 open the section). It cuts the model at the line and sees everything beyond it, or up to a **depth** you set.
 
-## Elevation
+## <img src="images/icons/elevation.png" width="22" height="22" alt=""> Elevation
 
 **View > Elevation:** click beside the building. It looks at that side. A new project (and the sample) starts with North,
 South, East and West. You can also place one square to a wall or an edge: it looks straight at that edge from the side you click.
@@ -31,6 +31,10 @@ South, East and West. You can also place one square to a wall or an edge: it loo
 - **Notes, spot elevations and dimensions** can be added in them; points run along the line from its start, and up.
 
 ### In pictures
+
+![A section of the sample house in the window](images/view-section.png)
+
+*A section of the sample house in the window.*
 
 ![A section through the house](images/section.png)
 

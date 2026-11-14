@@ -8,7 +8,7 @@ see the structural column on the [[Structure]] page.)
 
 ---
 
-## Column
+## <img src="images/icons/column.png" width="22" height="22" alt=""> Column
 
 ### How to use it
 
@@ -38,6 +38,12 @@ see the structural column on the [[Structure]] page.)
   wall can start flush with a column's edge.
 - **A free-standing column in a room** is an island: its area is taken out of the room's.
 - Columns can be **aligned**, **moved**, **copied** and **rotated** like anything else: see [[Modify Tools]].
+
+### In pictures
+
+![The Column tool](images/tool-column.png)
+
+*The Column tool.*
 
 ---
 

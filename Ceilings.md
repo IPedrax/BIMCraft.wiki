@@ -7,7 +7,7 @@ A ceiling is a thin horizontal element hung inside a room, at a height above its
 
 ---
 
-## Ceiling
+## <img src="images/icons/ceiling.png" width="22" height="22" alt=""> Ceiling
 
 ### What it is
 

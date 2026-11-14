@@ -56,6 +56,12 @@ holds it.
 
 ### In pictures
 
+**The Annotate tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Annotate tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-annotate.png) | ![The Annotate tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-annotate.png) |
+
 ![A plan with a dimension, tags, a spot elevation and a note](images/plan-annotated.png)
 
 ---

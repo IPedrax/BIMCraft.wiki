@@ -23,7 +23,7 @@ level at each end, in a named **system** (a circuit: *Circuito 3*) that IFC carr
 it. Each type has a **mounting height** (an outlet's 300, 1100 or 2100 mm to its centre; a luminaire hangs from the slab).
 `inspect` warns of a device with no connector.
 
-## Electrical settings
+## <img src="images/icons/wire.png" width="22" height="22" alt=""> Electrical settings
 
 **Manage > Electrical Settings** edits, in one dialog, three lists (one undo step on Apply):
 
@@ -40,6 +40,16 @@ that **supplies** it. Boards make a tree; a supply loop is refused. Make a **cir
 picks a standard breaker for the load, and sizes wires by NBR 5410.
 
 ### In pictures
+
+**The Electrical tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Electrical tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-electrical.png) | ![The Electrical tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-electrical.png) |
+
+![Manage > Electrical Settings: voltages, distribution systems, wire types](images/dlg-electrical-settings.png)
+
+*Manage > Electrical Settings: voltages, distribution systems, wire types.*
 
 ![A conduit, a cable tray, a board and a luminaire among other services](images/mep-3d.png)
 

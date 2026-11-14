@@ -21,6 +21,14 @@ It keeps layers' colours, line weights and linetypes, text and solid hatches. **
 **Query** tells you what lies nearest a point: kind, layer, colour, linetype and weight. A **linked** drawing is read again with
 **Reload CAD**. Only a few kinds of entity are left out, and the import says which.
 
+### In pictures
+
+**The Insert tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)**
+
+| Tools palette | Ribbon |
+|---|---|
+| ![The Insert tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/palette-insert.png) | ![The Insert tools: the Tools palette (BIMCraft look) and the ribbon (Rev look)](images/ribbon-insert.png) |
+
 ---
 
 ## For agents

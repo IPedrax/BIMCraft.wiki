@@ -31,6 +31,9 @@ The sidebar follows this order. Every page below is written (✅). Pages still t
 | [[Desktop Tour]] | The window: ribbon, Properties, Project Browser, views, shortcuts, settings | ✅ |
 | [[Working with Agents]] | How agents drive BIMCraft: commands, scripts, the CLI, the MCP server, the control port | ✅ |
 | [[Glossary]] | Every BIM word the wiki uses, in plain English | ✅ |
+| [[Project Browser and Navigator]] | The Project Browser, the minimap, the Inspector's pictures, moving palettes | ✅ |
+| [[Customizing the Desktop]] | Settings, the two looks, themes and colours, scale, Edit Tools, presets, shortcuts, Find, the start page | ✅ |
+| [[Tool Icons]] | Every icon by tab, with its tool and page | ✅ |
 | [[Contributing]] | How anyone can help: issues, pull requests, and contributing with an AI agent, step by step | ✅ |
 
 ### 2. Tools
@@ -118,13 +121,17 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Project Parameters]] | Parameters, Shared Parameters, dictionaries, import, export, batch, merge, purge, family parameters | ✅ |
 | [[Project Information]] | Project Information | ✅ |
 | [[Phasing and Design Options]] | Phases, Phase Filters, Demolish, Design Options | ✅ |
-| [[Project Settings]] | Units, Language, Technical Standards, Project Location, Coordinates, Location, Specify Coordinates, Rotate Project North, Convert Coordinates | ✅ |
+| [[Project Settings]] | Units, Language, Technical Standards | ✅ |
+| [[Coordinates and Location]] | The three points, the Location window, map systems (EPSG), Specify Coordinates, Rotate Project North, Convert, spot coordinates, IFC | ✅ |
+| [[Purge and Inquiry]] | Purge Unused, Select by ID, IDs of Selection | ✅ |
 
 **Files and exchange**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Projects and Files]] | New, Open, Save, Export, Export Formats, Insert from File, Autosave, Recover | ✅ |
+| [[Projects and Files]] | New, Open, Save, Insert from File, Autosave, Recover | ✅ |
+| [[Export]] | File > Export: every format, the page, regions, PDF/A, printing | ✅ |
+| [[Publisher and Print Sets]] | Print sets (View/Sheet Sets), the Publisher, file name templates | ✅ |
 | [[IFC]] | IFC import and export | ✅ |
 | [[Revit Files]] | Reading `.rvt` and `.rfa` | ✅ |
 | [[Linked Models]] | Link Model, Reload Links | ✅ |
@@ -196,7 +203,8 @@ One or two sentences: what these tools are for.
 - **Exact for agents.** Parameter names, types and defaults come from the command catalog (`bimcraft-cli commands`), never
   from memory. Every example is run with `bimcraft-cli run --script` before it goes in.
 - **Millimetres.** Every length in a command is in millimetres, whatever units the project shows.
-- **Show it.** Where a picture helps, render it with `bimcraft-cli` and put it in `images/`.
+- **Show it.** Where a picture helps, render it with `bimcraft-cli` and put it in `images/`. Pictures of the window (dialogs, palettes, the ribbon) are taken with an egui_kittest test that drives the app and
+  saves `Harness::render()`, as `docs/areas/looking-at-results.md` describes; icons are in `images/icons/`, one per icon.
 - **One home per fact.** A tool is explained on its own page; other pages link to it.
 - **Clean-room.** Nothing copied from Autodesk's help, icons or files. Revit is named only to say "it works as Revit's does".
 - **Keep it true.** When a command changes, its page changes in the same pull request.

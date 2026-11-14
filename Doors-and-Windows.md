@@ -8,7 +8,7 @@ by clicking a wall.
 
 ---
 
-## Door
+## <img src="images/icons/door.png" width="22" height="22" alt=""> Door
 
 ### What it is
 
@@ -50,7 +50,7 @@ middle.
 | The door doesn't fit | The wall is shorter than the door, or the door would overlap another opening. Pick a narrower type, or move it. |
 | It opens the wrong way | Select it and use the **Opens** pictures in Properties, or press **Space** (see below). |
 
-## Window
+## <img src="images/icons/window.png" width="22" height="22" alt=""> Window
 
 ### What it is
 
@@ -107,6 +107,26 @@ Families show in the Type Selector as **Family: Type**. Edit a family in the **F
 files: see [[Components and Families]]. Names follow the project's language.
 
 ### In pictures
+
+![The Door tool in hand](images/tool-door.png)
+
+*The Door tool in hand.*
+
+![The Window tool in hand](images/tool-window.png)
+
+*The Window tool in hand.*
+
+![A window selected](images/selected-window.png)
+
+*A window selected.*
+
+![A door type: width and height](images/edit-type-door.png)
+
+*A door type: width and height.*
+
+![A window type](images/edit-type-window.png)
+
+*A window type.*
 
 ![Doors and windows in plan, with their swings and tags](images/plan-fine.png)
 

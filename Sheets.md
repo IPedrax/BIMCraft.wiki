@@ -31,9 +31,17 @@ date, the sheet's place among them). **None** gives a bare sheet.
 ## Print and publish
 
 - **File > Export > Export…** writes the sheets (or a **View/Sheet Set**) as one **PDF**, SVG or PNG files.
-- **Publisher** writes saved sets of them: folders of print sets, each as a format, with a naming template.
+- **Publisher** ([[Publisher and Print Sets]]) writes saved sets of them: folders of print sets, each as a format, with a naming template.
 
 ### In pictures
+
+![A sheet in the window](images/view-sheet.png)
+
+*A sheet in the window.*
+
+![Title Blocks: edit what a sheet's title block holds](images/dlg-title-blocks.png)
+
+*Title Blocks: edit what a sheet's title block holds.*
 
 ![A sheet: a plan, a section and two schedules, with a title block](images/sheet.png)
 

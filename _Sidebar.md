@@ -9,16 +9,28 @@
 - [[Working with Agents]]
 - [[Glossary]]
 
+**The desktop**
+- [[Project Browser and Navigator]]
+- [[Customizing the Desktop]]
+- [[Tool Icons]]
+
 **Model the building**
 - [[Levels and Grids]]
 - [[Walls]]
 - [[Doors and Windows]]
 - [[Floors]]
 - [[Ceilings]]
+- [[Roofs and Dormers]]
+- [[Stairs Ramps and Railings|Stairs, Ramps and Railings]]
+- [[Rooms]]
+- [[Columns]]
 - [[Shafts]]
-
+- [[Sketch Mode]]
+- [[Shape Editing]]
 - [[Components and Families]]
+- [[Adaptive Components]]
 - [[Massing]]
+- [[Reference and Work Planes]]
 
 **Disciplines**
 - [[Structure]]
@@ -58,20 +70,20 @@
 - [[Project Information]]
 - [[Phasing and Design Options]]
 - [[Project Settings]]
+- [[Coordinates and Location]]
 - [[Property Lines]]
-- [[Reference and Work Planes]]
+- [[Purge and Inquiry]]
 
 **Files and exchange**
 - [[Projects and Files]]
+- [[Export]]
+- [[Publisher and Print Sets]]
 - [[IFC]]
 - [[Revit Files]]
 - [[Linked Models]]
 - [[CAD Import]]
 - [[Point Clouds]]
 - [[3D Model Import]]
-
-**Components**
-- [[Adaptive Components]]
 
 **Together, AI and extending**
 - [[Assistant]]
@@ -88,5 +100,3 @@
 **Help build BIMCraft**
 - [[Contributing]]
 - [[Wiki Plan]]
-
-

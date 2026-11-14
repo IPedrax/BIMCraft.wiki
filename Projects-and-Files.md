@@ -37,7 +37,7 @@ rest opens ("a file is read kindly").
 | Drawings | **PDF** (pages), **SVG**, **PNG**, **JPEG**, **JPEG XL**, **DXF** (stable), **DWG** (experimental) |
 | Schedules | **CSV**, **XLSX**, **ODS** |
 | Coordination | **BCF** (issue zip) |
- **Export…** takes a **View/Sheet Set**; **Publisher** writes saved sets.
+ **Export…** takes a **View/Sheet Set**; **Publisher** writes saved sets. See [[Export]] and [[Publisher and Print Sets]].
 See [[Sheets]].
 
 ## Insert from File

@@ -8,7 +8,7 @@ splines, and take polylines apart. Most also work on walls (Fillet, Trim).
 
 ---
 
-## Join into Polyline
+## <img src="images/icons/join-polyline.png" width="22" height="22" alt=""> Join into Polyline
 
 **Join into Polyline (PJ):** select detail lines, arcs and polylines of one view that meet end to end. They become one polyline
 in the first one's line style (closed if they come round). The first keeps its id; the rest are deleted.
@@ -23,7 +23,7 @@ in the first one's line style (closed if they come round). The first keeps its i
 Select a polyline or spline and click **Add Vertex** near where the new point goes, or **Delete Vertex** near a corner. A spline
 through control points gains a control point and keeps its shape.
 
-## Convert Spline
+## <img src="images/icons/convert-spline.png" width="22" height="22" alt=""> Convert Spline
 
 A spline **through points** becomes the same curve by its **control points**, exactly. A spline by control points becomes one
 through points that lie within 0.05 mm of it.

@@ -48,12 +48,24 @@ The 3D view draws on its **work plane**: a **level**, a **face** of the model, o
 columns, pipes, ducts, conduits, trays and components draw in 3D on the face under the cursor, snapping as a plan does. Sketches of
 floors, ceilings, roofs and shafts use the same plane.
 
-## Paint
+## <img src="images/icons/paint.png" width="22" height="22" alt=""> Paint
 
 **Modify > Paint (PT):** pick a material in the Options Bar, click a face. **Remove Paint** takes it off. The colour and texture
 show in 3D over what the type is made of.
 
 ### In pictures
+
+![The 3D view of the sample house](images/view-3d.png)
+
+*The 3D view of the sample house.*
+
+![The section box (BX): grips trim the model](images/view-3d-section-box.png)
+
+*The section box (BX): grips trim the model.*
+
+![Graphic Display Options: edges, silhouettes, shadows](images/dlg-display.png)
+
+*Graphic Display Options: edges, silhouettes, shadows.*
 
 ![Shaded, with edges, silhouettes and ambient shadows](images/house-shadows.png)
 

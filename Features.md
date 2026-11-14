@@ -17,7 +17,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Levels** | Add floor heights. Each level gets its own floor plan and ceiling plan. Levels show in sections, elevations and 3D. | [[Levels and Grids]] |
 | **Grids** | Draw column grid lines that name themselves 1, 2, 3… or A, B, C…, with bubbles at both ends. | [[Levels and Grids]] |
 | **Walls** | Draw straight or curved walls in chains. Walls are built of layers (brick, insulation, block, plaster…). Corners join cleanly at any angle. A wall's top can stop at a level, at a height, or follow the roof or floor above it. | [[Walls]] |
-| **Doors and windows** | Click a wall to put a door or window in it. They cut their own hole, number themselves (D1, D2…), and move with their wall. Single, double and sliding doors; fixed, casement and sliding windows; or your own families. | [[Doors and Windows]] |
+| **Doors and windows** | Click a wall to put a door or window in it. They cut their own hole, number themselves (1, 2, 3…), and move with their wall. Single, double and sliding doors; fixed, casement and sliding windows; or your own families. | [[Doors and Windows]] |
 | **Floors** | Make a floor from the walls around it with one click, or draw its outline. Floors can have holes, slope along a slope arrow, or be shaped with points and creases (for falls to a drain). | [[Floors]], [[Shape Editing]] |
 | **Ceilings** | Click inside a room for a ceiling that fills it, at 2600 mm unless you say otherwise. Tiled ceilings show their grid in the ceiling plan. | [[Ceilings]] |
 | **Shafts** | Cut a vertical hole through every floor, ceiling and roof it passes (for a lift or a stair). | [[Shafts]] |

@@ -34,7 +34,7 @@ The words this wiki uses, in plain English, A to Z. When a page uses one of thes
 | **Instance** | One placed element. Its **instance properties** belong to it alone. |
 | **Level** | A named height (Level 1 at 0 mm, Level 2 at 3000 mm) that elements stand on. Each has a floor plan. |
 | **Location line** | The line of a wall you draw along: its centre, its core's centre, or one of its faces. |
-| **Mark** | An element's label number, like a door's D1, shown in tags and schedules. |
+| **Mark** | An element's label number, like a door's 1 or P3, shown in tags and schedules. |
 | **Mass** | A rough volume of a building, used to plan it before drawing walls and floors. See [[Massing]]. |
 | **MCP** | Model Context Protocol, the standard way AI agents connect to tools. `bimcraft-cli mcp` is an MCP server. |
 | **Model** | The whole building and everything in it, saved in one project file. |

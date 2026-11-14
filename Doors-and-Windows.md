@@ -13,7 +13,7 @@ by clicking a wall.
 ### What it is
 
 A door is an opening in a wall with a door drawn in it. In plan it shows its **swing** (the arc it opens through); in 3D and
-sections its frame and leaf. Every door has a **mark** (D1, D2… in English projects) that numbers itself and shows in tags
+sections its frame and leaf. Every door has a **mark** (1, 2, 3…, or P1, P2… once you start a series of your own) that numbers itself and shows in tags
 and schedules.
 
 ### How to use it
@@ -77,7 +77,7 @@ Select a door or window, then in **Properties**:
 |---|---|
 | **Type Selector** | Pick another type or family type. |
 | **Level** | The level it belongs to. |
-| **Mark** | Its label (D1, W3…). |
+| **Mark** | Its label (1, 2…, or your own such as P1). |
 | **Host Wall** | The wall it's in (click to select the wall). |
 | **Offset** | How far its middle is from the start of the wall. |
 | **Sill Height** (windows) | Height of the bottom of the window above the wall's base. |

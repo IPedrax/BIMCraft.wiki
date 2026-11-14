@@ -47,10 +47,10 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Floors]] | Floor, slope arrow | ✅ |
 | [[Ceilings]] | Ceiling | ✅ |
 | [[Shafts]] | Shaft Opening | ✅ |
-| [[Sketch Mode]] | Sketch, Edit Boundary | planned |
-| [[Shape Editing]] | Modify Sub Elements, Add Point, Add Split Line, Reset Shape, Falls | planned |
+| [[Sketch Mode]] | Sketch, Edit Boundary | ✅ |
+| [[Shape Editing]] | Modify Sub Elements, Add Point, Add Split Line, Reset Shape, Falls | ✅ |
 | [[Roofs and Dormers]] | Roof by Footprint, Roof by Extrusion, Gable Edge, Dormer | planned |
-| [[Stairs Ramps and Railings]] | Stair, Ramp, Railing | planned |
+| [[Stairs Ramps and Railings]] | Stair, Ramp, Railing | ✅ |
 | [[Rooms]] | Room, Room Separator, Room Finish, Area and Volume Computations | planned |
 | [[Columns]] | Column | planned |
 | [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | planned |

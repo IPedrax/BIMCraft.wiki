@@ -9,7 +9,7 @@ Revit, switch to the **Rev** profile and the layout will feel familiar.
 [Shortcuts](#shortcuts) · [Settings and looks](#settings-and-looks) · [Saving and autosave](#saving-and-autosave) ·
 [For agents](#for-agents)
 
-<img width="1916" height="1028" alt="image" src="https://github.com/user-attachments/assets/b63f8d58-e17e-4898-b7df-fb3e73f8e42b" />
+<img alt="image" src="https://github.com/user-attachments/assets/b63f8d58-e17e-4898-b7df-fb3e73f8e42b" />
 
 ---
 
@@ -183,7 +183,7 @@ far toward the cursor.
 **Temporary dimensions.** Select a wall and its length shows; select a door and its distances to the walls beside it show.
 Click a number and type a new one to move the element there.
 
-![Snaps and the angle guide](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/snap-guide.png)
+<img alt="image" src="https://github.com/user-attachments/assets/068666cb-0021-46a9-a894-d7a8fae963a4" />
 
 ## Shortcuts
 

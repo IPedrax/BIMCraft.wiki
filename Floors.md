@@ -8,7 +8,9 @@ single click, or draw its outline yourself. Floors can have holes, slope, and be
 
 ---
 
-## <img src="images/icons/floor.png" width="22" height="22" alt=""> Floor
+## Floor
+
+<img src="images/icons/floor.png" width="32" height="32" alt="Floor icon">
 
 ### What it is
 

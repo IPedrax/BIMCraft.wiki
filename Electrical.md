@@ -23,7 +23,9 @@ level at each end, in a named **system** (a circuit: *Circuito 3*) that IFC carr
 it. Each type has a **mounting height** (an outlet's 300, 1100 or 2100 mm to its centre; a luminaire hangs from the slab).
 `inspect` warns of a device with no connector.
 
-## <img src="images/icons/wire.png" width="22" height="22" alt=""> Electrical settings
+## Electrical settings
+
+<img src="images/icons/wire.png" width="32" height="32" alt="Electrical settings icon">
 
 **Manage > Electrical Settings** edits, in one dialog, three lists (one undo step on Apply):
 

@@ -11,7 +11,9 @@ BIMCraft has its **own** families, made in its own Family Editor and saved as `.
 
 ---
 
-## <img src="images/icons/component.png" width="22" height="22" alt=""> Component
+## Component
+
+<img src="images/icons/component.png" width="32" height="32" alt="Component icon">
 
 ### How to use it
 
@@ -58,7 +60,9 @@ Favorites** keeps it for every project.
 
 ![The Family Editor](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/family-editor.png)
 
-## <img src="images/icons/favorite.png" width="22" height="22" alt=""> Favorites
+## Favorites
+
+<img src="images/icons/favorite.png" width="32" height="32" alt="Favorites icon">
 
 **Manage > Favorites** lists the materials and families you keep for **every** project, with a swatch. **Add to Project** brings
 one in (under another name if the project has that name already); **Remove** takes it out. A material comes with its texture

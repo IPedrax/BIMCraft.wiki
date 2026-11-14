@@ -8,7 +8,9 @@ see the structural column on the [[Structure]] page.)
 
 ---
 
-## <img src="images/icons/column.png" width="22" height="22" alt=""> Column
+## Column
+
+<img src="images/icons/column.png" width="32" height="32" alt="Column icon">
 
 ### How to use it
 

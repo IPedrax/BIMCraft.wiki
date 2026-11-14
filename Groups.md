@@ -13,7 +13,9 @@ A **detail group** keeps a set of detail lines, filled regions and text notes to
 2. **Create Group (GP)**: name it (*Group 1, 2…* if you don't). One group replaces them.
 3. **Place Detail Group:** pick the group type and click where it goes. **Move, Copy, Rotate and Mirror** take it whole.
 
-## <img src="images/icons/repeating-detail.png" width="22" height="22" alt=""> Repeating Detail
+## Repeating Detail
+
+<img src="images/icons/repeating-detail.png" width="32" height="32" alt="Repeating Detail icon">
 
 **Repeating Detail:** pick the group type, click the line's start and end, and set the **spacing**. A copy is placed every
 spacing, each turned along the line (up to 2000 copies; a view draws up to 10,000 members in all).

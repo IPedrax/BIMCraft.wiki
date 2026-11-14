@@ -7,7 +7,9 @@ by rules you set: how many, how thick, how far apart. It places them inside the 
 
 ---
 
-## <img src="images/icons/rebar.png" width="22" height="22" alt=""> Reinforce
+## Reinforce
+
+<img src="images/icons/rebar.png" width="32" height="32" alt="Reinforce icon">
 
 1. Select a beam, column, footing or floor.
 2. On the **Structure** tab, click **Reinforce** (shortcut **RF**).

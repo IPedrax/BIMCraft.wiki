@@ -8,7 +8,9 @@ by clicking a wall.
 
 ---
 
-## <img src="images/icons/door.png" width="22" height="22" alt=""> Door
+## Door
+
+<img src="images/icons/door.png" width="32" height="32" alt="Door icon">
 
 ### What it is
 
@@ -50,7 +52,9 @@ middle.
 | The door doesn't fit | The wall is shorter than the door, or the door would overlap another opening. Pick a narrower type, or move it. |
 | It opens the wrong way | Select it and use the **Opens** pictures in Properties, or press **Space** (see below). |
 
-## <img src="images/icons/window.png" width="22" height="22" alt=""> Window
+## Window
+
+<img src="images/icons/window.png" width="32" height="32" alt="Window icon">
 
 ### What it is
 

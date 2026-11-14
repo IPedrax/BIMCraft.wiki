@@ -27,13 +27,17 @@ In a **schedule**, rows of selected elements are highlighted, and clicking a row
 With many things selected, **Filter** (on the contextual tab) lists what you have by **category** (or by a parameter they
 share) with a count, so you can untick what you don't want. Example: drag a box over a room, then keep only the doors.
 
-## <img src="images/icons/select-by-id.png" width="22" height="22" alt=""> Select by ID
+## Select by ID
+
+<img src="images/icons/select-by-id.png" width="32" height="32" alt="Select by ID icon">
 
 **Manage > Inquiry > Select by ID.** Paste any number of **IDs**, **GUIDs** or **IFC GlobalIds** (from a schedule, a clash
 report or an IFC viewer), separated by spaces, commas or lines. It says as you type what it found and what nothing has, then
 adds to the selection or replaces it, and opens the plan they are in, zoomed to them.
 
-## <img src="images/icons/ids-of-selection.png" width="22" height="22" alt=""> IDs of Selection
+## IDs of Selection
+
+<img src="images/icons/ids-of-selection.png" width="32" height="32" alt="IDs of Selection icon">
 
 **Manage > Inquiry > IDs of Selection** lists each selected element's category, name, ID, GUID and IFC GlobalId. Each row is
 selectable; copy a row, a column or all of it, tab-separated for a spreadsheet.

@@ -10,7 +10,9 @@ it's yours, in your settings file, and the same for every project.
 
 ---
 
-## <img src="images/icons/settings.png" width="22" height="22" alt=""> Settings
+## Settings
+
+<img src="images/icons/settings.png" width="32" height="32" alt="Settings icon">
 
 **File > Settings**, **Ctrl+,** or the cog. Its pages:
 

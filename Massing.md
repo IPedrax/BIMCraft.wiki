@@ -7,7 +7,9 @@ and then **make floors, walls and a roof from it**. Masses are their own categor
 
 ---
 
-## <img src="images/icons/mass.png" width="22" height="22" alt=""> Mass
+## Mass
+
+<img src="images/icons/mass.png" width="32" height="32" alt="Mass icon">
 
 ### How to use it
 
@@ -41,7 +43,9 @@ Select a mass. On the contextual tab, **Model by Face** offers:
 
 Walls, floors and roofs made this way are **ordinary elements** afterwards. Types and slopes you changed stay when you update.
 
-## <img src="images/icons/visibility.png" width="22" height="22" alt=""> Show Mass
+## Show Mass
+
+<img src="images/icons/visibility.png" width="32" height="32" alt="Show Mass icon">
 
 **Show Mass (MH)** hides the masses in the view, or shows them again, in one step. It's the same as hiding the *Mass*
 category in Visibility/Graphics ([[Visibility and Graphics]]).

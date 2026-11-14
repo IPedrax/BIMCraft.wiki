@@ -8,7 +8,9 @@ take their outline from them. This page covers drawing walls and everything you 
 
 ---
 
-## <img src="images/icons/wall.png" width="22" height="22" alt=""> Wall
+## Wall
+
+<img src="images/icons/wall.png" width="32" height="32" alt="Wall icon">
 
 ### What it is
 
@@ -116,7 +118,9 @@ Select a wall (click it), then:
 - **Move, copy, rotate, mirror:** see [[Modify Tools]].
 - **Delete:** press **Delete**. Its doors and windows, and their tags, go with it.
 
-## <img src="images/icons/flip.png" width="22" height="22" alt=""> Flip
+## Flip
+
+<img src="images/icons/flip.png" width="32" height="32" alt="Flip icon">
 
 ### What it is
 
@@ -127,7 +131,9 @@ windows stay where they are.
 
 Select one or more walls, then click **Flip** on the contextual tab, or press **Space**.
 
-## <img src="images/icons/attach.png" width="22" height="22" alt=""> Attach Top/Base
+## Attach Top/Base
+
+<img src="images/icons/attach.png" width="32" height="32" alt="Attach Top/Base icon">
 
 ### What it is
 

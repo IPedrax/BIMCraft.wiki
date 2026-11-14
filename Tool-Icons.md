@@ -23,7 +23,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/search.png" width="24" height="24" alt=""> | **Find** | [[Customizing the Desktop]] |
 | <img src="images/icons/interface.png" width="24" height="24" alt=""> | **Palettes** | [[Project Browser and Navigator]] |
 
-## <img src="images/icons/wall.png" width="24" height="24" alt=""> Architecture
+## Architecture
+
+<img src="images/icons/wall.png" width="32" height="32" alt="Architecture icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -52,7 +54,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/grid.png" width="24" height="24" alt=""> | **Grid** | [[Levels and Grids]] |
 | <img src="images/icons/ref-plane.png" width="24" height="24" alt=""> | **Ref Plane** | [[Reference and Work Planes]] |
 
-## <img src="images/icons/beam.png" width="24" height="24" alt=""> Structure
+## Structure
+
+<img src="images/icons/beam.png" width="32" height="32" alt="Structure icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -67,7 +71,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/footing.png" width="24" height="24" alt=""> | **Isolated Footing** | [[Structure]] |
 | <img src="images/icons/wall-footing.png" width="24" height="24" alt=""> | **Wall Footing** | [[Structure]] |
 
-## <img src="images/icons/pipe.png" width="24" height="24" alt=""> Plumbing
+## Plumbing
+
+<img src="images/icons/pipe.png" width="32" height="32" alt="Plumbing icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -77,7 +83,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 |---|---|---|
 | <img src="images/icons/pipe.png" width="24" height="24" alt=""> | **Pipe** | [[Plumbing and HVAC]] |
 
-## <img src="images/icons/luminaire.png" width="24" height="24" alt=""> Electrical
+## Electrical
+
+<img src="images/icons/luminaire.png" width="32" height="32" alt="Electrical icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -92,7 +100,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/schedule.png" width="24" height="24" alt=""> | **Panel Schedule** | [[Electrical]] |
 | <img src="images/icons/load-family.png" width="24" height="24" alt=""> | **Load AREI Symbols** | [[Electrical]] |
 
-## <img src="images/icons/down-conductor.png" width="24" height="24" alt=""> Lightning Protection
+## Lightning Protection
+
+<img src="images/icons/down-conductor.png" width="32" height="32" alt="Lightning Protection icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -103,7 +113,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/down-conductor.png" width="24" height="24" alt=""> | **Down Conductor** | [[Lightning Protection]] |
 | <img src="images/icons/ground-conductor.png" width="24" height="24" alt=""> | **Earthing Conductor** | [[Lightning Protection]] |
 
-## <img src="images/icons/data-outlet.png" width="24" height="24" alt=""> Data
+## Data
+
+<img src="images/icons/data-outlet.png" width="32" height="32" alt="Data icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -113,7 +125,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 |---|---|---|
 | <img src="images/icons/cabling.png" width="24" height="24" alt=""> | **Cabling** | [[Data Cabling]] |
 
-## <img src="images/icons/import-cad.png" width="24" height="24" alt=""> Insert
+## Insert
+
+<img src="images/icons/import-cad.png" width="32" height="32" alt="Insert icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -127,7 +141,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/point-cloud.png" width="24" height="24" alt=""> | **Point Cloud** | [[Point Clouds]] |
 | <img src="images/icons/component.png" width="24" height="24" alt=""> | **Import 3D Model** | [[3D Model Import]] |
 
-## <img src="images/icons/dimension.png" width="24" height="24" alt=""> Annotate
+## Annotate
+
+<img src="images/icons/dimension.png" width="32" height="32" alt="Annotate icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -154,7 +170,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/tag-all.png" width="24" height="24" alt=""> | **Tag All** | [[Tags and Spot Elevations]] |
 | <img src="images/icons/measure.png" width="24" height="24" alt=""> | **Measure** | [[Measure]] |
 
-## <img src="images/icons/mass.png" width="24" height="24" alt=""> Massing
+## Massing
+
+<img src="images/icons/mass.png" width="32" height="32" alt="Massing icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -170,7 +188,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/roof.png" width="24" height="24" alt=""> | **Roof by Face** | [[Massing]] |
 | <img src="images/icons/align.png" width="24" height="24" alt=""> | **Update to Face** | [[Massing]] |
 
-## <img src="images/icons/cowork.png" width="24" height="24" alt=""> Collaborate
+## Collaborate
+
+<img src="images/icons/cowork.png" width="32" height="32" alt="Collaborate icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -180,7 +200,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 |---|---|---|
 | <img src="images/icons/cowork.png" width="24" height="24" alt=""> | **Co-Work** | [[Co-Work]] |
 
-## <img src="images/icons/view3d.png" width="24" height="24" alt=""> View
+## View
+
+<img src="images/icons/view3d.png" width="32" height="32" alt="View icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -206,7 +228,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/close-inactive.png" width="24" height="24" alt=""> | **Close Inactive** | [[Desktop Tour]] |
 | <img src="images/icons/interface.png" width="24" height="24" alt=""> | **User Interface** | [[Customizing the Desktop]] |
 
-## <img src="images/icons/settings.png" width="24" height="24" alt=""> Manage
+## Manage
+
+<img src="images/icons/settings.png" width="32" height="32" alt="Manage icon">
 
 | Tools palette | Ribbon |
 |---|---|
@@ -239,7 +263,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/code.png" width="24" height="24" alt=""> | **Plugins** | [[Plugins]] |
 | <img src="images/icons/code.png" width="24" height="24" alt=""> | **Run Script** | [[Working with Agents]] |
 
-## <img src="images/icons/modify.png" width="24" height="24" alt=""> Modify
+## Modify
+
+<img src="images/icons/modify.png" width="32" height="32" alt="Modify icon">
 
 | | Tool | Page |
 |---|---|---|
@@ -272,7 +298,9 @@ the same icons sit on the ribbon. See [[Customizing the Desktop]].
 | <img src="images/icons/linework.png" width="24" height="24" alt=""> | **Linework** | [[View Settings]] |
 | <img src="images/icons/visibility.png" width="24" height="24" alt=""> | **Hide Element** | [[Visibility and Graphics]] |
 
-## <img src="images/icons/add-point.png" width="24" height="24" alt=""> Shape Editing
+## Shape Editing
+
+<img src="images/icons/add-point.png" width="32" height="32" alt="Shape Editing icon">
 
 | | Tool | Page |
 |---|---|---|

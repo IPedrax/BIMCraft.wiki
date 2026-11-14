@@ -15,7 +15,9 @@ Works like a column ([[Columns]]) but is in its own category, with its own types
 *Concrete 200 x 500*, *Concrete Round 400*. On the **Structure** tab it is the **Column** tool (shortcut **CL**). Set its
 height in the Options Bar; Properties holds its offsets.
 
-## <img src="images/icons/beam.png" width="22" height="22" alt=""> Beam
+## Beam
+
+<img src="images/icons/beam.png" width="32" height="32" alt="Beam icon">
 
 A beam is a run with a **section** (width across, depth deep, or round) of a material.
 

@@ -88,7 +88,9 @@ Flip or Attach Top for walls. It goes away when you finish.
 **More room (Rev):** double-click a ribbon tab to fold the ribbon to its tab names. Click a tab to see its tools for a moment;
 double-click again to keep it open.
 
-## <img src="images/icons/properties.png" width="22" height="22" alt=""> Properties
+## Properties
+
+<img src="images/icons/properties.png" width="32" height="32" alt="Properties icon">
 
 The **Properties** palette shows the values of what's selected:
 
@@ -189,7 +191,9 @@ Click a number and type a new one to move the element there.
 
 <img alt="image" src="https://github.com/user-attachments/assets/068666cb-0021-46a9-a894-d7a8fae963a4" />
 
-## <img src="images/icons/keyboard.png" width="22" height="22" alt=""> Shortcuts
+## Shortcuts
+
+<img src="images/icons/keyboard.png" width="32" height="32" alt="Shortcuts icon">
 
 BIMCraft uses Revit's two-letter shortcuts. **Hold Ctrl (Cmd on a Mac) and type the two letters** over a view: **Ctrl+W A**
 starts Wall. A few you'll use all the time:

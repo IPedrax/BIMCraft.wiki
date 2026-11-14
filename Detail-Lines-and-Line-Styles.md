@@ -7,24 +7,32 @@ of the building. A **line style** sets a line's pen, colour and pattern.
 
 ---
 
-## <img src="images/icons/line.png" width="22" height="22" alt=""> Detail Line
+## Detail Line
+
+<img src="images/icons/line.png" width="32" height="32" alt="Detail Line icon">
 
 **Annotate > Detail Line (DL)**, then pick a shape in the **Draw** panel: Line, Rectangle, Polygon, Circle, Arc (several ways),
 Spline, Ellipse, Polyline, or **Pick Lines**. Choose a **line style** in the Options Bar. Snaps pick up model edges and other
 lines. Edit with the [[Lines and Curves]] and [[Modify Tools]].
 
-## <img src="images/icons/thin-lines.png" width="22" height="22" alt=""> Line styles
+## Line styles
+
+<img src="images/icons/thin-lines.png" width="32" height="32" alt="Line styles icon">
 
 **Manage > Line Styles:** a style has a **pen** (0, a hairline, to 16), a **colour** and a **pattern**. A project starts with
 *Hairline, Thin Lines, Medium Lines, Wide Lines, Hidden Lines, Centre Lines* and *Overhead Lines*. Renaming a style renames it
 for every line; you can't delete one while a line uses it. Pens are paper widths: see [[Line Weights and Object Styles]].
 
-## <img src="images/icons/line-patterns.png" width="22" height="22" alt=""> Line patterns
+## Line patterns
+
+<img src="images/icons/line-patterns.png" width="32" height="32" alt="Line patterns icon">
 
 **Manage > Line Patterns:** a pattern is 1 to 32 segments: dash, space, dot, offset lines, wave, zigzag, or text along the
 line. Each is 0.05 to 100 mm on paper, so a pattern reads the same at any scale.
 
-## <img src="images/icons/linework.png" width="22" height="22" alt=""> Linework
+## Linework
+
+<img src="images/icons/linework.png" width="32" height="32" alt="Linework icon">
 
 **Linework (LW):** click an **edge** of an element in a plan: it is drawn in that view only in another line style, or **not at
 all** (invisible). Click again with Remove to restore it. A view holds at most 2000 such edges.

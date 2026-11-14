@@ -7,7 +7,9 @@
 
 ---
 
-## <img src="images/icons/level.png" width="22" height="22" alt=""> Level
+## Level
+
+<img src="images/icons/level.png" width="32" height="32" alt="Level icon">
 
 ### What it is
 
@@ -61,7 +63,9 @@ Browser right away.
 
 ---
 
-## <img src="images/icons/grid.png" width="22" height="22" alt=""> Grid
+## Grid
+
+<img src="images/icons/grid.png" width="32" height="32" alt="Grid icon">
 
 ### What it is
 

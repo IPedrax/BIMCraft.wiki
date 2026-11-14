@@ -7,7 +7,9 @@ elevations**, **spot slopes** and **spot coordinates** read heights, falls and m
 
 ---
 
-## <img src="images/icons/tag.png" width="22" height="22" alt=""> Tag by Category
+## Tag by Category
+
+<img src="images/icons/tag.png" width="32" height="32" alt="Tag by Category icon">
 
 **Annotate > Tag by Category (TG):** click any element that has a place in the plan: a door or window, a wall, a column, a
 component, a floor, ceiling or roof, a room, a beam or pipe, a stair. It is tagged with its **type**; a door or window with its
@@ -15,17 +17,23 @@ component, a floor, ceiling or roof, a room, a beam or pipe, a stair. It is tagg
 in the Options Bar. **Tag All** tags every door and window on the level not tagged yet. A tag follows its element and is deleted
 with it.
 
-## <img src="images/icons/spot.png" width="22" height="22" alt=""> Spot Elevation
+## Spot Elevation
+
+<img src="images/icons/spot.png" width="32" height="32" alt="Spot Elevation icon">
 
 **Annotate > Spot Elevation (EL):** in a plan, click a floor, roof, stair or wall: it reads the **height of its top** there, and
 follows it. In a section or elevation, click a **point** to mark its height. It reads from the **Project Base Point** (default)
 or the **Survey Point** (shared coordinates).
 
-## <img src="images/icons/spot-slope.png" width="22" height="22" alt=""> Spot Slope
+## Spot Slope
+
+<img src="images/icons/spot-slope.png" width="32" height="32" alt="Spot Slope icon">
 
 Click a floor or roof in a plan: it shows how steeply the top **falls** there, in percent, with an arrow pointing **downhill**.
 
-## <img src="images/icons/spot-coordinate.png" width="22" height="22" alt=""> Spot Coordinate
+## Spot Coordinate
+
+<img src="images/icons/spot-coordinate.png" width="32" height="32" alt="Spot Coordinate icon">
 
 Click a point in a plan: it reads its **north, east and elevation** from the survey point (default), the base point, or the
 internal origin, as its **spot coordinate type** says. See [[Project Settings]].

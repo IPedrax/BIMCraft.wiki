@@ -7,7 +7,9 @@ draws, at any scale) and 1 to 16 are widths on paper from 0.10 to 4 mm.
 
 ---
 
-## <img src="images/icons/line-weights.png" width="22" height="22" alt=""> Line Weights
+## Line Weights
+
+<img src="images/icons/line-weights.png" width="32" height="32" alt="Line Weights icon">
 
 **Manage > Line Weights** sets what each pen draws, in mm on paper:
 
@@ -17,13 +19,17 @@ draws, at any scale) and 1 to 16 are widths on paper from 0.10 to 4 mm.
 
 **Thin Lines (TL)** shows every line as a hairline, to see small detail. Each width is 0.01 to 20 mm. **Reset** goes back.
 
-## <img src="images/icons/object-styles.png" width="22" height="22" alt=""> Object Styles
+## Object Styles
+
+<img src="images/icons/object-styles.png" width="32" height="32" alt="Object Styles icon">
 
 **Manage > Object Styles:** for each **model category**, the pen of its lines where it is **seen** (**Projection**) and where a view
 **cuts** it (**Cut**). A project starts with cut pen 10 and seen pen 4 (a door's and window's cut is 6). A view's
 Visibility/Graphics overrides them. A compound wall's layer lines and a door's jambs keep their own pens.
 
-## <img src="images/icons/settings.png" width="22" height="22" alt=""> Technical Standards
+## Technical Standards
+
+<img src="images/icons/settings.png" width="32" height="32" alt="Technical Standards icon">
 
 **Manage > Technical Standards** sets the project's standard: **NBR, ISO, ANSI, EU or JIS**. It adapts line weights, **sheet
 layouts**, object styles and dimensioning conventions. NBR includes NBR 16861 (pen widths stepping by root 2), NBR 16752, NBR

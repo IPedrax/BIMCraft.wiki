@@ -8,7 +8,9 @@ as a **view template** and apply it to many views.
 
 ---
 
-## <img src="images/icons/visibility.png" width="22" height="22" alt=""> Visibility/Graphics
+## Visibility/Graphics
+
+<img src="images/icons/visibility.png" width="32" height="32" alt="Visibility/Graphics icon">
 
 **View > Visibility/Graphics (VV or VG)** opens the active view's dialog:
 
@@ -39,7 +41,9 @@ Temporary changes are not saved and not undone.
 **View > Filters (FT):** a filter holds **categories** and **rules** (*Type equals Exterior - 300mm*, *Area greater than 20*). A view
 applies it by hiding what it picks out, or drawing it another way.
 
-## <img src="images/icons/template.png" width="22" height="22" alt=""> View templates
+## View templates
+
+<img src="images/icons/template.png" width="32" height="32" alt="View templates icon">
 
 **View > View Templates (VT):** a template keeps a view's **scale, detail, visual style, V/G overrides, filters, design options,
 view range, phase, phase filter and background grid**. Tick **Include** for what the views following it should take. **New from

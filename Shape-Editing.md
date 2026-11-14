@@ -17,7 +17,9 @@ the screed takes up the difference.
 
 A shaped floor can't also have a slope arrow.
 
-## <img src="images/icons/modify-sub-elements.png" width="22" height="22" alt=""> Modify Sub Elements
+## Modify Sub Elements
+
+<img src="images/icons/modify-sub-elements.png" width="32" height="32" alt="Modify Sub Elements icon">
 
 1. Select a floor (or a flat roof).
 2. On the contextual tab, under **Shape Editing**, click **Modify Sub Elements**.
@@ -40,7 +42,9 @@ as deep as the fall needs for its farthest corner.
 
 Use **ridges** (lines from the outline to another) to split the surface into parts, each needing its own drain.
 
-## <img src="images/icons/reset-shape.png" width="22" height="22" alt=""> Reset Shape
+## Reset Shape
+
+<img src="images/icons/reset-shape.png" width="32" height="32" alt="Reset Shape icon">
 
 Click **Reset Shape** to take every point and line off. The floor is flat at its offset again.
 

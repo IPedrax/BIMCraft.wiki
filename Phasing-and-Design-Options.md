@@ -7,7 +7,9 @@ designs side by side.
 
 ---
 
-## <img src="images/icons/phasing.png" width="22" height="22" alt=""> Phasing
+## Phasing
+
+<img src="images/icons/phasing.png" width="32" height="32" alt="Phasing icon">
 
 **Manage > Phasing (PH)**. A project starts with **Existing** and **New Construction**.
 
@@ -23,12 +25,16 @@ Demolished**). A view has a **Phase** (the last by default) and a **Phase Filter
 
 ![Phasing](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/phasing.png)
 
-## <img src="images/icons/demolish.png" width="22" height="22" alt=""> Demolish
+## Demolish
+
+<img src="images/icons/demolish.png" width="32" height="32" alt="Demolish icon">
 
 **Modify > Phasing > Demolish (DW)**, then click an element: its *Phase Demolished* becomes the view's phase, and it shows
 demolished there. Click again to bring it back. A door or window with no phase of its own comes down with its wall. The tool stays on until **Esc**.
 
-## <img src="images/icons/options.png" width="22" height="22" alt=""> Design options
+## Design options
+
+<img src="images/icons/options.png" width="32" height="32" alt="Design options icon">
 
 **Manage > Design Options (DO):** **New Set** makes a set with one option. **Add Option**, **Rename**, **Make Primary**, **Delete**,
 or **Edit Option** (makes it the active one). **Accept Primary** keeps the primary's elements and takes the others' and the set

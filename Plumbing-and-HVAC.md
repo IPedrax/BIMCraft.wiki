@@ -8,7 +8,9 @@ are **runs**, like beams: straight, from one point to another, at a height over 
 
 ---
 
-## <img src="images/icons/pipe.png" width="22" height="22" alt=""> Pipe
+## Pipe
+
+<img src="images/icons/pipe.png" width="32" height="32" alt="Pipe icon">
 
 1. **Plumbing** tab, **Pipe** (shortcut **PI**).
 2. Pick the type: *PVC 25*, *PVC 50*, *PVC 110* or *Copper 22*. A pipe is **round**; its width is its outside diameter.

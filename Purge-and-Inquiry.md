@@ -9,7 +9,9 @@ follow up a clash report, a warning, or a colleague's message saying "look at el
 
 ---
 
-## <img src="images/icons/delete.png" width="22" height="22" alt=""> Purge Unused
+## Purge Unused
+
+<img src="images/icons/delete.png" width="32" height="32" alt="Purge Unused icon">
 
 A project collects types, families and materials that nothing uses any more: the twelve door types you tried, a material from
 a family you deleted. Purge takes them out, making the file smaller and the lists shorter.
@@ -29,7 +31,9 @@ a family you deleted. Purge takes them out, making the file smaller and the list
 - **Undo** brings everything back.
 - **Nothing is unused** means the project is already clean.
 
-## <img src="images/icons/select-by-id.png" width="22" height="22" alt=""> Select by ID
+## Select by ID
+
+<img src="images/icons/select-by-id.png" width="32" height="32" alt="Select by ID icon">
 
 1. **Manage > Inquiry > Select by ID**.
 2. Type or paste **IDs, GUIDs or IFC GlobalIds**, as many as you like, separated by spaces, commas, semicolons or new lines.
@@ -44,7 +48,9 @@ a family you deleted. Purge takes them out, making the file smaller and the list
 
 This is the way back from an IFC viewer or a clash report: copy the GlobalIds it lists, paste them here.
 
-## <img src="images/icons/ids-of-selection.png" width="22" height="22" alt=""> IDs of Selection
+## IDs of Selection
+
+<img src="images/icons/ids-of-selection.png" width="32" height="32" alt="IDs of Selection icon">
 
 1. Select one or more elements.
 2. **Manage > Inquiry > IDs of Selection**.

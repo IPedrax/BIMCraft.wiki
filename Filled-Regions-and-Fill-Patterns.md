@@ -19,7 +19,9 @@ region covers the model. Sketches snap to visible model edges, detail lines and 
 **colours** separately, set **masking**, and check a combined preview. A type change updates every region using it. A project
 starts with *Solid Black, Diagonal Up, Crosshatch, Sand, Brick* and *Masking*.
 
-## <img src="images/icons/fill-patterns.png" width="22" height="22" alt=""> Fill patterns
+## Fill patterns
+
+<img src="images/icons/fill-patterns.png" width="32" height="32" alt="Fill patterns icon">
 
 **Manage > Fill Patterns.** A pattern is **drafting** (mm on paper, the same at any scale) or **model** (mm in the building). Each
 line family has an **angle**, an **origin**, a **spacing**, a **shift** and optional **dashes**. No lines fills solid.

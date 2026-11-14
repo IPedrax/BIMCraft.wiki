@@ -1,19 +1,47 @@
 # Filled Regions and Fill Patterns
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+A **filled region** is a hatched or solid area drawn in one view. **Fill patterns** are the hatches: families of parallel
+lines, which you can draw, load from a PAT file, or make from detail lines.
 
-**It will cover:** Filled Region, Filled Region Types, Fill Patterns, Make Fill Pattern
+**On this page:** [Filled Region](#filled-region) · [Region types](#region-types) · [Fill patterns](#fill-patterns) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/views-and-graphics.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/views-and-graphics.md).
+## Filled Region
 
-Want to help write it? See [[Contributing]].
+**Annotate > Filled Region (FR)** or **Masking Region** starts a boundary sketch ([[Sketch Mode]]): draw loops (a loop inside
+one is a hole). **Finish Edit Mode** makes it. A filled region draws **over the model and under annotation**. A **masking**
+region covers the model. Sketches snap to visible model edges, detail lines and existing region boundaries.
+
+## Region types
+
+**Edit Type** opens **Type Properties**: duplicate and rename types, choose the **foreground** and **background** patterns and
+**colours** separately, set **masking**, and check a combined preview. A type change updates every region using it. A project
+starts with *Solid Black, Diagonal Up, Crosshatch, Sand, Brick* and *Masking*.
+
+## Fill patterns
+
+**Manage > Fill Patterns.** A pattern is **drafting** (mm on paper, the same at any scale) or **model** (mm in the building). Each
+line family has an **angle**, an **origin**, a **spacing**, a **shift** and optional **dashes**. No lines fills solid.
+
+- **Import/Export** PAT files.
+- **Make from lines:** draw detail lines, then pick them and the tile's corners. The rectangle is the tile the pattern repeats.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+filled_region_type {"name": "Hatch", "foreground": "Diagonal Up", "foreground_color": "#336699"}
+@r = filled_region {"sketch": [[[0,11000],[3000,11000]],[[3000,11000],[3000,12500]],[[3000,12500],[0,12500]],[[0,12500],[0,11000]]], "type": "Hatch"}
+```
+
+| Command | Params |
+|---|---|
+| `filled_region` (FR) | `{sketch: [lines], view?, type?, line_style?}`. Default type `Solid Black`; boundary line style `Thin Lines` (null: unseen). Edit with `edit_boundary`. Pattern via `pattern_origin`, `pattern_angle` in `modify`. |
+| `filled_region_type` | `{name?, foreground?, foreground_color?, background?, background_color?, masking?, rename?, delete?}` |
+| `fill_pattern` | `{name?, target?: drafting\|model, lines?: [{angle, spacing, origin?, shift?, dashes?}], rename?, delete?}` |
+| `make_fill_pattern` | `{ids, from, to, name, target?}`: a pattern made of detail lines. |
+| `import_fill_patterns`, `export_fill_patterns` | PAT files. |
+
+Related: [[Detail Lines and Line Styles]], [[Sketch Mode]].

@@ -29,6 +29,19 @@
 - [[Data Cabling]]
 - [[Engineering Checks]]
 
+**Modify and annotate**
+- [[Selecting]]
+- [[Modify Tools]]
+- [[Undo and Redo]]
+- [[Lines and Curves]]
+- [[Dimensions]]
+- [[Text]]
+- [[Tags and Spot Elevations]]
+- [[Measure]]
+- [[Detail Lines and Line Styles]]
+- [[Filled Regions and Fill Patterns]]
+- [[Groups]]
+
 **Help build BIMCraft**
 - [[Contributing]]
 - [[Wiki Plan]]

@@ -1,19 +1,60 @@
 # Selecting
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Select elements to edit them, copy them, change their type or read their values. The selection belongs to the **model**, not
+to a view: open another view, a schedule or the 3D view, and the same elements stay selected.
 
-**It will cover:** Click, box, Tab, Filter, Select by ID, IDs of Selection
+**On this page:** [Selecting in a view](#selecting-in-a-view) · [Filter](#filter) · [Select by ID](#select-by-id) · [IDs of Selection](#ids-of-selection) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/desktop.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/desktop.md).
+## Selecting in a view
 
-Want to help write it? See [[Contributing]].
+| To | Do |
+|---|---|
+| Select one element | Click it. |
+| Add to the selection | **Ctrl** + click. |
+| Take one away | **Shift** + click. |
+| Reach what's underneath (the wall under a door) | Hover and press **Tab** until it highlights, then click. |
+| Select what a box wholly contains | Drag a box **left to right**. |
+| Select what a box touches too | Drag **right to left**. In a section or elevation, any drag draws a box. |
+| Select every element of the same type | Select one, then **SA**. |
+| Clear | **Esc**. |
+
+In a **schedule**, rows of selected elements are highlighted, and clicking a row selects what it lists (Ctrl adds, Shift takes away).
+
+## Filter
+
+With many things selected, **Filter** (on the contextual tab) lists what you have by **category** (or by a parameter they
+share) with a count, so you can untick what you don't want. Example: drag a box over a room, then keep only the doors.
+
+## Select by ID
+
+**Manage > Inquiry > Select by ID.** Paste any number of **IDs**, **GUIDs** or **IFC GlobalIds** (from a schedule, a clash
+report or an IFC viewer), separated by spaces, commas or lines. It says as you type what it found and what nothing has, then
+adds to the selection or replaces it, and opens the plan they are in, zoomed to them.
+
+## IDs of Selection
+
+**Manage > Inquiry > IDs of Selection** lists each selected element's category, name, ID, GUID and IFC GlobalId. Each row is
+selectable; copy a row, a column or all of it, tab-separated for a spreadsheet.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+The selection is a front-end concept: commands take `ids`. These three help you find them:
+
+```text
+@w = wall {"points": [[0,0],[4000,0]]}
+@d = door {"at": [1000, 0]}
+select_by_id {"text": "100002 100003"}
+ids_of {"ids": ["@w.ids.0"]}
+filter_selection {"ids": ["@w.ids.0", "@d"]}
+```
+
+- `select_by_id {text}`: names by id, GUID (dashes and braces or not) or IFC GlobalId. Returns `ids`, `missing`, and `plan` and
+  `extent` (the level's plan that shows them and where). It selects nothing itself.
+- `ids_of {ids}`: for each element, `id`, `guid`, `ifc` (GlobalId), `category` and `name`.
+- `filter_selection {ids, by?, keep?}`: `groups` `[{value, count, ids}]` by category (or a parameter), and `fields` to filter by;
+  with `keep` it returns the ids holding those values.
+- `elements {category?}` / MCP `query_elements {category?, level?, field?, value?}`: list elements with their values.

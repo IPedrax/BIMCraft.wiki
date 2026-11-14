@@ -1,19 +1,27 @@
 # Measure
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+A ruler between two points. It changes nothing.
 
-**It will cover:** Measure
+**On this page:** [Measure](#measure-1) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/desktop.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/desktop.md).
+## Measure
 
-Want to help write it? See [[Contributing]].
+1. **Annotate > Measure (ME)**.
+2. Click two points. A ruler with graduations lies between them, reading its **length**, its **angle** (from east,
+   counter-clockwise) and its parts along **x and y**.
+3. **Esc** takes the ruler away; **Esc** again leaves the tool.
+
+In the **3D view**, Measure takes a chain of points (corners, edges, middles of edges, points on a face): each segment's
+length at its middle, the total, and, for three or more in one plane, the **area**. **Enter** ends a chain.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+measure {"from": [0, 0], "to": [8000, 6000]}
+```
+
+Reply: `{length, dx, dy, angle}` in mm and degrees. No model change. Related: [[Dimensions]].

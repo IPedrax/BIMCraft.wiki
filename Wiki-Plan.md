@@ -75,22 +75,22 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Selecting]] | Click, box, Tab, Filter, Select by ID, IDs of Selection | planned |
-| [[Modify Tools]] | Modify, Move, Copy, Rotate, Mirror, Align, Trim/Extend, Offset, Split, Delete, Match Properties, Pin, Unpin, Wall Length | planned |
-| [[Lines and Curves]] | Join into Polyline, Fillet Arc, Add/Delete Vertex, Convert Spline, Explode | planned |
-| [[Undo and Redo]] | Undo, Redo | planned |
+| [[Selecting]] | Click, box, Tab, Filter, Select by ID, IDs of Selection | ✅ |
+| [[Modify Tools]] | Modify, Move, Copy, Rotate, Mirror, Align, Trim/Extend, Offset, Split, Delete, Match Properties, Pin, Unpin, Wall Length | ✅ |
+| [[Lines and Curves]] | Join into Polyline, Fillet Arc, Add/Delete Vertex, Convert Spline, Explode | ✅ |
+| [[Undo and Redo]] | Undo, Redo | ✅ |
 
 **Annotate**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Dimensions]] | Aligned, Linear, Angular, Radial, Arc Length, 3D dimensions, locks and EQ, Dimension Types, Delete Dimension Segment | planned |
-| [[Text]] | Text, Text Types | planned |
-| [[Tags and Spot Elevations]] | Tag by Category, Spot Elevation, Spot Slope, Spot Coordinate, Spot Coordinate Types | planned |
-| [[Detail Lines and Line Styles]] | Detail Line, Linework, Line Styles, Line Patterns | planned |
-| [[Filled Regions and Fill Patterns]] | Filled Region, Filled Region Types, Fill Patterns, Make Fill Pattern | planned |
-| [[Groups]] | Create Group, Detail Group, Repeating Detail, Ungroup | planned |
-| [[Measure]] | Measure | planned |
+| [[Dimensions]] | Aligned, Linear, Angular, Radial, Arc Length, 3D dimensions, locks and EQ, Dimension Types, Delete Dimension Segment | ✅ |
+| [[Text]] | Text, Text Types | ✅ |
+| [[Tags and Spot Elevations]] | Tag by Category, Spot Elevation, Spot Slope, Spot Coordinate, Spot Coordinate Types | ✅ |
+| [[Detail Lines and Line Styles]] | Detail Line, Linework, Line Styles, Line Patterns | ✅ |
+| [[Filled Regions and Fill Patterns]] | Filled Region, Filled Region Types, Fill Patterns, Make Fill Pattern | ✅ |
+| [[Groups]] | Create Group, Detail Group, Repeating Detail, Ungroup | ✅ |
+| [[Measure]] | Measure | ✅ |
 
 **Views**
 

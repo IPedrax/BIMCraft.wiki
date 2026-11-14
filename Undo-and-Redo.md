@@ -1,19 +1,30 @@
 # Undo and Redo
 
-> 🚧 **This page is being written.** It is part of the [[Wiki Plan]].
+Every change you make is one **undo step**. You can take back as many as you like, up to the last **200**.
 
-**It will cover:** Undo, Redo
+**On this page:** [Undo and redo](#undo-and-redo-1) · [For agents](#for-agents)
 
-Each tool will be explained in plain English first (what it is, how to use it step by step, its options, and what to do
-when something goes wrong), with a **For agents** section at the bottom.
+---
 
-**Meanwhile**, read the README's [What works today](https://github.com/IPedrax/BIMCraft#what-works-today) table and [desktop app](https://github.com/IPedrax/BIMCraft#the-desktop-app) section and the developer notes in [docs/areas/desktop.md](https://github.com/IPedrax/BIMCraft/blob/main/docs/areas/desktop.md).
+## Undo and redo
 
-Want to help write it? See [[Contributing]].
+- **Ctrl+Z** undoes, **Ctrl+Y** redoes, or use the buttons on the title bar.
+- The **arrow beside Undo** lists the steps, newest first, named for what each did (*Create Walls*, *Delete Door*) or by its
+  command (*Move*). Hover to see which steps would be undone; click to undo (or redo) all of them at once.
+- A tool that places many things is **one step per click**; an agent's whole script can be one step.
+- Views you open, the selection and temporary hide/isolate are **not** steps.
+- In a **Co-Work** session, Undo takes back **your own** edits. If someone changed the same thing after you, it says who.
 
 ---
 
 ## For agents
 
-Until this page is written, the command catalog is the reference: `bimcraft-cli commands` (or the MCP tool
-`list_commands`) prints every command's id, shortcut, menu and parameters. See [[Working with Agents]].
+```text
+wall {"points": [[0,0],[4000,0]]}
+undo {}
+redo {}
+```
+
+- `undo {count?}` and `redo {count?}` (default 1). Reply: `{count, undone: "<step name>"}`.
+- An `atomic` script (`script {text, atomic: true}`) is one step; a failed command changes nothing and makes no step.
+- `inspect` lists the `history` of step names.

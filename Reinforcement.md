@@ -40,6 +40,10 @@ Save the settings you use again as a **reinforcement preset** (per kind of host)
 A schedule of **Rebar** lists grade, diameter, length, count and weight (steel at 7850 kg/m³). Grouped, it is a **bar
 schedule**. See [[Schedules]].
 
+### In pictures
+
+![A beam reinforced by rules, with the beam hidden to show its bars](images/rebar-3d.png)
+
 ---
 
 ## For agents

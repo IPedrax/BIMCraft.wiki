@@ -45,6 +45,12 @@ Select the shaft, then in **Properties**:
 - Changing the shaft's outline (**Edit Boundary**) or height changes every hole it makes.
 - Delete the shaft, and the floors, ceilings and roofs close again.
 
+### In pictures
+
+![A shaft opening cut through the floors](images/shaft-3d.png)
+
+![The shaft in plan](images/shaft-plan.png)
+
 ---
 
 ## For agents

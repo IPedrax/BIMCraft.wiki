@@ -50,6 +50,12 @@ A plan view's name, view range and crop are in Properties.
 
 The Project Browser lists a **Ceiling Plan** for each level. It looks up, draws ceilings and tile grids, and shows lighting.
 
+### In pictures
+
+![A floor plan](images/plan-fine.png)
+
+![A ceiling plan](images/rcp.png)
+
 ---
 
 ## For agents

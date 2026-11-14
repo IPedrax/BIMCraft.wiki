@@ -69,6 +69,14 @@ picture, a family with its materials.
 A **symbol set** is a family of plan symbols and nothing else. BIMCraft can load the Belgian AREI/RGIE electrical symbols
 (76 families: switches, sockets, light points, appliances). Load it with `symbol_set`, then place them as components.
 
+### In pictures
+
+![Furniture families placed as components](images/furniture-3d.png)
+
+![The same in plan](images/furniture-plan.png)
+
+![A family on its own](images/family-chair.png)
+
 ---
 
 ## For agents

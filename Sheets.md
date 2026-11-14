@@ -33,6 +33,10 @@ date, the sheet's place among them). **None** gives a bare sheet.
 - **File > Export > Export…** writes the sheets (or a **View/Sheet Set**) as one **PDF**, SVG or PNG files.
 - **Publisher** writes saved sets of them: folders of print sets, each as a format, with a naming template.
 
+### In pictures
+
+![A sheet: a plan, a section and two schedules, with a title block](images/sheet.png)
+
 ---
 
 ## For agents

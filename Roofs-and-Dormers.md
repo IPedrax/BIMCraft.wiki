@@ -95,6 +95,14 @@ has the same edge. **Edit Type** sets the thickness and layers.
 | A slope outside 0 to 75° | Roof slopes must be between 0° and 75°. |
 | A dormer *runs back over the ridge* | Move it down the slope, or make it lower or narrower. |
 
+### In pictures
+
+![A gable roof](images/gable-3d.png)
+
+![A hipped roof over an L-shaped building: a valley forms where the slopes meet](images/roof-l-shape-3d.png)
+
+![A dormer on a steep hipped roof](images/dormer-3d.png)
+
 ---
 
 ## For agents

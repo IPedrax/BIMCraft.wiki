@@ -53,6 +53,10 @@ category in Visibility/Graphics ([[Visibility and Graphics]]).
 | *Update to Face* refuses and names a face | The footprint has fewer corners now. Fix the mass, or delete what that face made. |
 | A bow-tie outline is refused | Outlines must be simple. Redraw it. |
 
+### In pictures
+
+![A sloped mass (the top is leaned 2.5 m sideways)](images/mass-3d.png)
+
 ---
 
 ## For agents

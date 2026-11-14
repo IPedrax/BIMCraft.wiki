@@ -160,6 +160,12 @@ Plans and sections hatch each layer with its material's cut pattern where it is 
 A new project comes with three wall types: **Generic - 200mm**, **Interior - 100mm**, and **Exterior - 300mm** (brick 100,
 insulation 50, concrete block 140, plaster 10). Names follow the project's language.
 
+### In pictures
+
+![Three walls on different location lines, and a curved wall](images/walls-location.png)
+
+![The same walls in 3D](images/walls-3d.png)
+
 ---
 
 ## For agents

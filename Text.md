@@ -23,6 +23,10 @@ width factor, colour, and a **border**. Fonts: any your system has, or the ones 
 Lettering: single-stroke capitals). Arial is the default; where it isn't installed, a stand-in letters it. A font a file names that
 your system hasn't is stood in for likewise. A project starts with **2.5mm**, **3.5mm** and **5mm**.
 
+### In pictures
+
+![A text note in the 3.5 mm type under the plan](images/plan-annotated.png)
+
 ---
 
 ## For agents

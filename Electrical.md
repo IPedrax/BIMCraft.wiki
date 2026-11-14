@@ -39,6 +39,10 @@ A **distribution board** has a distribution system, a **main breaker** (A), its 
 that **supplies** it. Boards make a tree; a supply loop is refused. Make a **circuit** (`circuit`) from devices on a board: it
 picks a standard breaker for the load, and sizes wires by NBR 5410.
 
+### In pictures
+
+![A conduit, a cable tray, a board and a luminaire among other services](images/mep-3d.png)
+
 ---
 
 ## For agents

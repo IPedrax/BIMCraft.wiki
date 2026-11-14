@@ -89,6 +89,10 @@ the measured outline changes. IFC spaces carry **both** areas whichever you choo
 
 Select the room (click its tag or inside it), then edit Properties. **Delete** removes it.
 
+### In pictures
+
+![Rooms with their names, numbers and areas](images/plan-annotated.png)
+
 ---
 
 ## For agents

@@ -65,6 +65,10 @@ Select it (in a ceiling plan, a section or 3D), then in **Properties**:
 | Nothing happens when you click | The point isn't inside a room bounded by walls. Click inside walls that close a room, or use **Sketch Ceiling**. |
 | An outline *crosses itself* | Redraw it with **Edit Boundary**. Outlines must be simple loops. |
 
+### In pictures
+
+![A reflected ceiling plan: tiles on the left, a plain ceiling on the right](images/rcp.png)
+
 ---
 
 ## For agents

@@ -29,6 +29,14 @@ In a 3D view: **Shaded**, **Hidden Line** or **Wireframe**; see [[3D View]].
 If a view follows a **view template** that controls one of these, it shows the template's value, greyed out, with the
 template's name on hover ([[Visibility and Graphics]]).
 
+### In pictures
+
+![Coarse detail: one poché](images/plan-coarse.png)
+
+![Fine detail: layers and patterns](images/plan-fine.png)
+
+![At 1 : 20 the line weights and lettering follow the paper](images/plan-1-20.png)
+
 ---
 
 ## For agents

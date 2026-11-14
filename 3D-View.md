@@ -51,6 +51,14 @@ floors, ceilings, roofs and shafts use the same plane.
 **Modify > Paint (PT):** pick a material in the Options Bar, click a face. **Remove Paint** takes it off. The colour and texture
 show in 3D over what the type is made of.
 
+### In pictures
+
+![Shaded, with edges, silhouettes and ambient shadows](images/house-shadows.png)
+
+![Hidden line](images/house-hidden.png)
+
+![Wireframe](images/house-wire.png)
+
 ---
 
 ## For agents

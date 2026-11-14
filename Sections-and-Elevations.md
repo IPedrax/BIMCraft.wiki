@@ -30,6 +30,12 @@ South, East and West. You can also place one square to a wall or an edge: it loo
 - **Scale, detail level, visibility** work as in plans ([[View Settings]], [[Visibility and Graphics]]).
 - **Notes, spot elevations and dimensions** can be added in them; points run along the line from its start, and up.
 
+### In pictures
+
+![A section through the house](images/section.png)
+
+![The south elevation](images/elevation-south.png)
+
 ---
 
 ## For agents

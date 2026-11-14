@@ -95,6 +95,10 @@ One layer may be marked **variable**, the layer that gets thicker or thinner whe
 | *Lines don't meet* when you Finish | An end is not joined to another line. Drag the end onto its neighbour (the snaps help), or trim the two to a corner. |
 | A sloped floor without a slope arrow | A floor can only slope along an arrow. Add one with **Slope Arrow**. |
 
+### In pictures
+
+![A floor shaped with falls to a drain](images/falls-3d.png)
+
 ---
 
 ## For agents

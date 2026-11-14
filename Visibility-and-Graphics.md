@@ -45,6 +45,10 @@ applies it by hiding what it picks out, or drawing it another way.
 view range, phase, phase filter and background grid**. Tick **Include** for what the views following it should take. **New from
 This View**, **Duplicate**, **Rename**, **Delete**. A view's Properties names its template on a button that opens the dialog.
 
+### In pictures
+
+![Walls cut in red at weight 8, and the doors hidden](images/vis-override.png)
+
 ---
 
 ## For agents

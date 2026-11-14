@@ -53,6 +53,10 @@ Click **Reset Shape** to take every point and line off. The floor is flat at its
 | Split lines cross | Redraw one so they don't cross. |
 | *the variable layer would be thinner than nothing* | Raise the layer's thickness; the message says by how much. |
 
+### In pictures
+
+![Falls to a drain in the middle of a floor](images/falls-3d.png)
+
 ---
 
 ## For agents

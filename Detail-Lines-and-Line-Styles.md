@@ -29,6 +29,10 @@ line. Each is 0.05 to 100 mm on paper, so a pattern reads the same at any scale.
 **Linework (LW):** click an **edge** of an element in a plan: it is drawn in that view only in another line style, or **not at
 all** (invisible). Click again with Remove to restore it. A view holds at most 2000 such edges.
 
+### In pictures
+
+![Detail lines in different shapes and a red dashed line style](images/annotation-shapes.png)
+
 ---
 
 ## For agents

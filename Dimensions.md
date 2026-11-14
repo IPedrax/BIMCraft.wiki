@@ -54,6 +54,10 @@ colour, witness line gap and extension, text font and size, units format. Types:
 In a 3D view, **Aligned (DI)** measures between two points of the model (or an edge), drawn in that view and on a sheet that
 holds it.
 
+### In pictures
+
+![A plan with a dimension, tags, a spot elevation and a note](images/plan-annotated.png)
+
 ---
 
 ## For agents

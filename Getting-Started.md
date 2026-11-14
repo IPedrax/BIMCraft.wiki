@@ -139,6 +139,10 @@ Open `house.bimc` in the desktop app to see it. This is what it makes:
 
 ![The tutorial house in 3D](images/getting-started-3d.png)
 
+### In pictures
+
+![The same house on a sheet](images/sheet.png)
+
 ---
 
 ## For agents

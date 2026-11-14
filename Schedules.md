@@ -32,6 +32,10 @@ In Properties, **Fields**, **Filter** and **Sorting/Grouping** open **Schedule P
 
 Place a schedule on a sheet as a ruled table ([[Sheets]]). Export it as **CSV** or a one-sheet **XLSX** workbook.
 
+### In pictures
+
+![Schedules placed on a sheet](images/sheet.png)
+
 ---
 
 ## For agents

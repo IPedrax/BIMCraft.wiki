@@ -42,6 +42,12 @@ The pipe network is **worked out from the model**, never stored: where pipes' en
 tolerance, 1 mm by default). A pipe's end on another pipe's length splits it into two edges. Use it to check that pipes
 connect.
 
+### In pictures
+
+![Pipes, fixtures, a duct, a conduit and a cable tray, with the walls hidden](images/mep-3d.png)
+
+![The same in plan](images/mep-plan.png)
+
 ---
 
 ## For agents

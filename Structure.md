@@ -49,6 +49,10 @@ Beam and structural-column types support **I/H, U, L, T** (turned for an inverte
 **IPE / HEA / HEB** catalogue. Schedules list the section area and steel mass, and IFC carries matching profiles and
 quantities. See `docs/areas/structure-and-mep.md#steel-sections` in the repository for the exact list.
 
+### In pictures
+
+![Columns, footings, beams and a structural floor](images/structure-3d.png)
+
 ---
 
 ## For agents

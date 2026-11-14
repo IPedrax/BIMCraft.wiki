@@ -102,6 +102,10 @@ There are two kinds of door and window types:
 Families show in the Type Selector as **Family: Type**. Edit a family in the **Family Editor**, or load more from `.bimf`
 files: see [[Components and Families]]. Names follow the project's language.
 
+### In pictures
+
+![Doors and windows in plan, with their swings and tags](images/plan-fine.png)
+
 ---
 
 ## For agents

@@ -30,6 +30,10 @@ Click a floor or roof in a plan: it shows how steeply the top **falls** there, i
 Click a point in a plan: it reads its **north, east and elevation** from the survey point (default), the base point, or the
 internal origin, as its **spot coordinate type** says. See [[Project Settings]].
 
+### In pictures
+
+![Door tags, room tags and a spot elevation](images/plan-annotated.png)
+
 ---
 
 ## For agents

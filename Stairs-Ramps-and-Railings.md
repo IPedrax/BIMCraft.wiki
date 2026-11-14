@@ -66,6 +66,14 @@ Pick the railing's type in the Type Selector. **Edit Type** sets its **height** 
 | The stair is too short for the height | Drag the end further, or add a landing so a second run continues it. |
 | The railing is on the wrong side | Delete it and place it on one side with the Options Bar's side choice. |
 
+### In pictures
+
+![Two stairs with railings: one straight, one with a landing that turns](images/stairs-3d.png)
+
+![The same stairs in plan: UP marks the way](images/stairs-plan.png)
+
+![A ramp with railings](images/ramp-3d.png)
+
 ---
 
 ## For agents

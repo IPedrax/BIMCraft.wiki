@@ -27,6 +27,10 @@ line family has an **angle**, an **origin**, a **spacing**, a **shift** and opti
 - **Import/Export** PAT files.
 - **Make from lines:** draw detail lines, then pick them and the tile's corners. The rectangle is the tile the pattern repeats.
 
+### In pictures
+
+![A hatched and a brick filled region](images/annotation-shapes.png)
+
 ---
 
 ## For agents

@@ -12,6 +12,14 @@ even if you have never written Rust. This page shows you how, step by step.
 [A good pull request](#a-good-pull-request) · [After you send it](#after-you-send-it) · [For agents](#for-agents)
 
 ---
+## We get it
+
+**Everyone has a pain point or bright idea they want to see in the software as soon as possible. Having agents do it for you quickly is just the cherry on the cake. However, please understand that not everything can be implemented and not as soon as possible.**
+
+1. **There is a sequence of operations. For example, you cannot have Civil3D landscape import before we figure out coordinates and if they are working. Start to work on the actual foundations first to reach your final goal.**
+2. **Your idea may collide with an existing one. This is a collaborative project and we are sitting here with an open mind. Everything can be argued over or improved upon. You might have a great idea but others can still give you great insights on how to make it better. Post about it, ask for review or comments.**
+3. **This is an international project. Submitting tiny little tweaks to fit your local code is not welcome. Instead think in a system: "How we can make the software work with any National Code? These kinds of contributions are very welcome.**
+4. **Be kind, be civil and be professional. If your idea is not accepted, the software still supports plugins. Just create one for yourself to suit your needs.**
 
 ## Ways to help
 

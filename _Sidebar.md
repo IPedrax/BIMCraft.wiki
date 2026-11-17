@@ -76,6 +76,7 @@
 
 **Files and exchange**
 - [[Projects and Files]]
+- [[Project Templates]]
 - [[Export]]
 - [[Publisher and Print Sets]]
 - [[IFC]]

@@ -11,7 +11,7 @@ Create, open, save and export projects, and bring elements in from another one.
 | Extension | What it is |
 |---|---|
 | `.bimc` | A BIMCraft **project** (compact JSON; optionally compressed). |
-| `.bimt` | A project **template**. |
+| `.bimt` | A project **template**: opens as a new, unsaved project ([[Project Templates]]). |
 | `.bimb` | A **backup** or autosave. |
 | `.bimf` | A **family**. |
 | `.bimparams` | A parameter **dictionary** ([[Project Parameters]]). |
@@ -22,7 +22,9 @@ rest opens ("a file is read kindly").
 
 ## New, Open, Save
 
-- **Ctrl+N** new, **Ctrl+O** open, **Ctrl+S** save. **File > New** offers Project or Family.
+- **Ctrl+N** new, **Ctrl+O** open, **Ctrl+S** save. **File > New** offers Project or Family; a new project starts from one of
+  your templates or empty ([[Project Templates]]).
+- **File > Save As** saves the project under a new name (**Project…**, Ctrl+Shift+S) or as a template (**Template…**).
 - **Open** takes `.bimc`, `.ifc` ([[IFC]]) and Revit `.rvt`/`.rfa` ([[Revit Files]]). A note says what came in and what was left out.
 - **Compressed save** (File > Settings > Files): the same JSON in a zip. The 100-storey reference tower is 316 MB plain and 44 MB
   compressed; compressed files are slower to save and open.
@@ -73,8 +75,8 @@ recover {"path": "house.bimb"}
 | Command | Params |
 |---|---|
 | `new` | `{name?, language?}`: Level 1 at 0 and Level 2 at 3000, named in its language. |
-| `open` | `{path}`: `.bimc` (under 256 MiB), `.ifc` (under 512 MiB, read into a new project: `elements`, `generic`, `skipped`), `.rvt`. |
-| `save` | `{path?, compress?}`: by extension: `.bimc` (Save As with a path), `.ifc` (IFC4), `.glb` (glTF 2.0, metres, y up; returns `elements`, `triangles`), `.svg`/`.png` (lowest level's plan), `.pdf` (every sheet). |
+| `open` | `{path, as_template?}`: `.bimc` (under 256 MiB; a `.bimt`, or `as_template: true`, opens as a new project with no file), `.ifc` (under 512 MiB, read into a new project: `elements`, `generic`, `skipped`), `.rvt`. |
+| `save` | `{path?, compress?}`: by extension: `.bimc` (Save As with a path), `.bimt` (a template; the project keeps its file), `.ifc` (IFC4), `.glb` (glTF 2.0, metres, y up; returns `elements`, `triangles`), `.svg`/`.png` (lowest level's plan), `.pdf` (every sheet). |
 | `insert` | `{path, ids?, same_parameters?}` → `ids {there: here}`, `copies`, `library`, `left_out`. |
 | `autosave` | `{path}` writes a snapshot atomically. |
 | `recover` | `{path, project?}` opens and validates a snapshot. |

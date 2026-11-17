@@ -8,7 +8,7 @@ The words this wiki uses, in plain English, A to Z. When a page uses one of thes
 | **Annotation** | Things added to explain a drawing (dimensions, tags, text, detail lines). They belong to one view and are not part of the building. |
 | **Attach (top/base)** | Making a wall's top follow the underside of a roof or floor above it, or its base stand on a floor below. See [[Walls]]. |
 | **BIM** | Building Information Modeling: designing with a model of real building parts instead of lines. See [[Introduction]]. |
-| **`.bimc`** | A BIMCraft project file. `.bimt` is a template, `.bimb` a backup or autosave, `.bimf` a family. Older versions used `.bimcraft`. |
+| **`.bimc`** | A BIMCraft project file. `.bimt` is a template ([[Project Templates]]), `.bimb` a backup or autosave, `.bimf` a family. Older versions used `.bimcraft`. |
 | **Category** | The kind of an element: Walls, Doors, Rooms, Floors… Visibility, schedules and tags work by category. |
 | **Ceiling plan** (reflected ceiling plan, RCP) | A plan of a level looking up at its ceilings, as if reflected in a mirror on the floor. |
 | **Command** | One action BIMCraft can do, with a name and values, like `wall {"points": …}`. Every button runs one. |

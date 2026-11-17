@@ -104,7 +104,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 
 | Feature | What you can do | Page |
 |---|---|---|
-| **Projects** | Save `.bimc` projects (optionally compressed), templates (`.bimt`) and backups. Background autosave and recovery. | [[Projects and Files]] |
+| **Projects** | Save `.bimc` projects (optionally compressed), templates (`.bimt`) and backups. New starts from your templates. Background autosave and recovery. | [[Projects and Files]], [[Project Templates]] |
 | **IFC** | Open IFC2x3 and IFC4 files from Revit and other tools; export IFC4, IFC4.3 and IFC2x3. | [[IFC]] |
 | **Revit files** | Read `.rvt` and `.rfa` files (2015–2027): levels, walls, floors, ceilings, doors, windows, columns, rooms, roofs and more. Read only. | [[Revit Files]] |
 | **Linked models** | Show another project or IFC as a reference to draw over. | [[Linked Models]] |

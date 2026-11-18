@@ -113,6 +113,9 @@ modify {"id": "$last", "mark": "Entry"}
 
 In the desktop app, **Run Script** runs a script on the open project.
 
+For tools in **Python**, with a form, a ribbon button and loops and logic, see [[PyAddins]]: an agent writes them over MCP
+(`pyaddin_save`, `pyaddin_run`, `pyaddin_button`) with the **bimcraft-pyaddins** skill (`bimcraft-cli skill install`).
+
 ## The command line
 
 ```sh

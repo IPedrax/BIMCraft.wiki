@@ -2,7 +2,7 @@
 
 An interactive 3D view of the whole model: orbit, pan, zoom, cut with a section box, look through a camera, paint faces.
 
-**On this page:** [Moving around](#moving-around) · [Visual style](#visual-style) · [Section box](#section-box) · [Perspective and cameras](#perspective-and-cameras) ·
+**On this page:** [Moving around](#moving-around) · [Fly mode](#fly-mode) · [Visual style](#visual-style) · [Section box](#section-box) · [Perspective and cameras](#perspective-and-cameras) ·
 [Work plane and drawing in 3D](#work-plane-and-drawing-in-3d) · [Paint](#paint) · [For agents](#for-agents)
 
 ---
@@ -24,6 +24,30 @@ The **navigation triad** (a small axis cube) turns the view to look along an axi
 ![The sample house in 3D](https://raw.githubusercontent.com/IPedrax/BIMCraft/main/docs/images/sample-3d.png)
 
 ![The 3D view in the window](images/window-3d-view.png)
+
+## Fly mode
+
+Fly through the model as in a game. **Fly Mode (FY)**, or the **wing** on the 3D view's control bar, turns it on and off.
+
+| To | Do |
+|---|---|
+| Fly forward / back | **W** / **S** (where the view looks) |
+| Fly left / right | **A** / **D** |
+| Rise / fall | **Q** / **E** |
+| Look around | Move the mouse: the view turns about your eye |
+| Faster / slower | Mouse **wheel** (it starts at a speed that crosses the model in about eight seconds); hold **Shift** for 4× |
+| Stop flying | **Esc**, **FY** or the wing again |
+
+- A banner over the view says you are flying, your speed (m/s, or ft/s in imperial units) and the keys.
+- While flying the window holds the pointer, hidden, and clicks do nothing. **Ctrl+S** still saves and **Alt**+drag still turns the view.
+- A parallel view turns to **perspective** when you start, since only a perspective view has an eye.
+- In a **camera** view, where you flew to is saved to the camera when you stop: the whole flight is one step to undo.
+- Fly mode ends by itself when you leave the 3D view, open a family, open a dialog that takes the keys, or switch to another window.
+- It is for the 3D view only: elsewhere, FY says so.
+
+![Fly mode: the banner over the 3D view with the speed and the keys](images/fly-mode.png)
+
+*Fly mode: the banner over the 3D view with the speed and the keys.*
 
 ## Visual style
 
@@ -102,5 +126,7 @@ work_plane {"level": "Level 2", "offset": 0}
 | `work_plane` | `{view?, level? \| points?: [3 points] \| surface?: {point, normal}, offset?}` |
 | `paint` (PT) | `{id\|ids, face?, material}`: `null` removes. |
 | `save` | a `.glb` path exports the scene as glTF 2.0 (metres, y up). |
+
+Fly mode is the desktop's alone, with no command: an agent moves the eye with `camera {view, eye, target}`.
 
 Related: [[View Settings]], [[Visibility and Graphics]].

@@ -46,6 +46,7 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 |---|---|---|
 | [[Levels and Grids]] | Level, Grid | ✅ |
 | [[Walls]] | Wall, Flip, Attach Top/Base | ✅ |
+| [[Curtain Walls]] | Curtain Wall, Edit Pattern, panel and mullion types, Curtain Grid, Add/Remove Segments, Replace Panel with Wall | ✅ |
 | [[Doors and Windows]] | Door, Window | ✅ |
 | [[Floors]] | Floor, slope arrow | ✅ |
 | [[Ceilings]] | Ceiling | ✅ |
@@ -53,7 +54,7 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Sketch Mode]] | Sketch, Edit Boundary | ✅ |
 | [[Shape Editing]] | Modify Sub Elements, Add Point, Add Split Line, Reset Shape, Falls | ✅ |
 | [[Roofs and Dormers]] | Roof by Footprint, Roof by Extrusion, Gable Edge, Dormer | ✅ |
-| [[Stairs Ramps and Railings]] | Stair, Ramp, Railing | ✅ |
+| [[Stairs Ramps and Railings]] | Stair (flights, landings, winders, spirals, by risers, multistorey), stair types, Building Codes, Code Check, Ramp, Railing | ✅ |
 | [[Rooms]] | Room, Room Separator, Room Finish, Area and Volume Computations | ✅ |
 | [[Columns]] | Column | ✅ |
 | [[Reference and Work Planes]] | Reference Plane, Work Plane, Edit Work Plane | ✅ |
@@ -92,16 +93,16 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 | [[Tags and Spot Elevations]] | Tag by Category, Spot Elevation, Spot Slope, Spot Coordinate, Spot Coordinate Types | ✅ |
 | [[Detail Lines and Line Styles]] | Detail Line, Linework, Line Styles, Line Patterns | ✅ |
 | [[Filled Regions and Fill Patterns]] | Filled Region, Filled Region Types, Fill Patterns, Make Fill Pattern | ✅ |
-| [[Groups]] | Create Group, Detail Group, Repeating Detail, Ungroup | ✅ |
+| [[Groups]] | Create Group, Model Group, Detail Group, Edit Group, Exclude, Restore All Excluded, flexible groups, Repeating Detail, Ungroup | ✅ |
 | [[Measure]] | Measure | ✅ |
 
 **Views**
 
 | Page | Tools (commands) | Status |
 |---|---|---|
-| [[Floor Plans]] | Plans, ceiling plans, view range, crop, duplicate view | ✅ |
+| [[Floor Plans]] | Plans, ceiling plans, view range, crop, duplicate view, Underlay | ✅ |
 | [[Sections and Elevations]] | Section, Elevation | ✅ |
-| [[3D View]] | 3D view, Section Box, Perspective, Camera, Work Plane, Graphic Display Options, Paint | ✅ |
+| [[3D View]] | 3D view, Fly Mode, Section Box, Perspective, Camera, Work Plane, Graphic Display Options, Paint | ✅ |
 | [[View Settings]] | Scale, Detail Level, Visual Style | ✅ |
 | [[Visibility and Graphics]] | Visibility/Graphics, hide and isolate, View Filters, View Templates | ✅ |
 | [[Line Weights and Object Styles]] | Line Weights, Object Styles, Technical Standards | ✅ |
@@ -119,6 +120,7 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 |---|---|---|
 | [[Types and Materials]] | Edit Type, Delete/Rename Type, Materials, Paint, Purge Unused | ✅ |
 | [[Project Parameters]] | Parameters, Shared Parameters, dictionaries, import, export, batch, merge, purge, family parameters | ✅ |
+| [[Classification]] | Classification Manager: systems, tables, parameters, by hand and with the AI, IFC | ✅ |
 | [[Project Information]] | Project Information | ✅ |
 | [[Phasing and Design Options]] | Phases, Phase Filters, Demolish, Design Options | ✅ |
 | [[Project Settings]] | Units, Language, Technical Standards | ✅ |
@@ -150,6 +152,7 @@ One page per tool or per small family of tools. Grouped as the ribbon groups the
 
 | Page | Tools (commands) | Status |
 |---|---|---|
+| [[PyAddins]] | PyAddins tab, Script Automation (Player), buttons, the form, the agent skill | ✅ |
 | [[Plugins]] | WebAssembly plugins | ✅ |
 | [[Updates]] | Update check and install | ✅ |
 | [[Inspecting the Model]] | Inspect, Elements, Library, Render | ✅ |

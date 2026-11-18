@@ -45,6 +45,17 @@ the defaults. They're kept in `settings.json`.
 | PT | Paint | CS | Create Similar |
 | SA | Select all of the same type | GP / UG | Create Group / Ungroup |
 
+## Groups, curtain walls and stairs
+
+| Keys | Tool | Keys | Tool |
+|---|---|---|---|
+| MG | Place Model Group | GE | Edit Group |
+| EM | Exclude (a group's member) | RA | Restore All Excluded |
+| CG | Add Curtain Grid | AS | Add/Remove Segments |
+| PW | Replace Panel with Wall | BC | Building Codes |
+| CK | Code Check (a stair) | TS | Convert Stair to Sketch |
+| SY | Separate Storeys | | |
+
 ## Annotate
 
 | Keys | Tool | Keys | Tool |
@@ -120,6 +131,14 @@ the defaults. They're kept in `settings.json`.
 | PP / VP | Properties |
 | NP | Project Browser |
 | UE | Unhide Elements |
+| FY | Fly Mode (3D view) |
+| UD | Underlay Settings |
+| CI | Classification Manager |
+| PY | PyAddins Player |
+| RS | Run Script (the script open in the Player) |
+| LS | Reload PyAddins |
+| NS | New Script (PyAddins) |
+| XS | Stop the running script |
 
 ## Plain keys
 

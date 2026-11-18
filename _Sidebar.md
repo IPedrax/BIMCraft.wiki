@@ -17,6 +17,7 @@
 **Model the building**
 - [[Levels and Grids]]
 - [[Walls]]
+- [[Curtain Walls]]
 - [[Doors and Windows]]
 - [[Floors]]
 - [[Ceilings]]
@@ -67,6 +68,7 @@
 **Project data**
 - [[Types and Materials]]
 - [[Project Parameters]]
+- [[Classification]]
 - [[Project Information]]
 - [[Phasing and Design Options]]
 - [[Project Settings]]
@@ -89,6 +91,7 @@
 **Together, AI and extending**
 - [[Assistant]]
 - [[Co-Work]]
+- [[PyAddins]]
 - [[Plugins]]
 - [[Updates]]
 

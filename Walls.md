@@ -1,7 +1,8 @@
 # Walls
 
 Walls are the backbone of a BIM model. Doors and windows live in them, rooms find their edges from them, floors and roofs
-take their outline from them. This page covers drawing walls and everything you can do with them afterwards.
+take their outline from them. This page covers drawing walls and everything you can do with them afterwards. Glazed façades
+of panels and mullions are walls too: see [[Curtain Walls]].
 
 **On this page:** [Wall](#wall) · [Changing a wall](#changing-a-wall) · [Flip](#flip) · [Attach Top/Base](#attach-topbase) ·
 [Wall types and layers](#wall-types-and-layers) · [For agents](#for-agents)
@@ -303,3 +304,4 @@ wall_length {"id": "@low.ids.0", "value": 3500}
 - `wall_by_face` (walls on a mass's edges): [[Massing]].
 - `elements {"category": "wall"}` (MCP `query_elements`) returns each wall's derived `length` and `height`.
 - `render` a plan or the 3D view to check joins and orientation: [[Inspecting the Model]].
+- Curtain walls (a wall type with a `curtain` pattern): [[Curtain Walls]].

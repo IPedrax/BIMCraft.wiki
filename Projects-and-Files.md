@@ -27,7 +27,11 @@ rest opens ("a file is read kindly").
 - **File > Save As** saves the project under a new name (**Project…**, Ctrl+Shift+S) or as a template (**Template…**).
 - **Open** takes `.bimc`, `.ifc` ([[IFC]]) and Revit `.rvt`/`.rfa` ([[Revit Files]]). A note says what came in and what was left out.
 - **Compressed save** (File > Settings > Files): the same JSON in a zip. The 100-storey reference tower is 316 MB plain and 44 MB
-  compressed; compressed files are slower to save and open.
+  compressed; compressed files are slower to save and open. The File menu and `save {compress: true}` choose it too, and Open
+  reads either kind.
+- **Large projects** open off the window's thread, with a progress box and **Cancel**: the window stays at full speed while a
+  big file is read, on every core. A file is held to the memory the machine has free; one that can't fit is refused before it
+  is read. See [[Troubleshooting]] for a slow window.
 
 ## Export
 

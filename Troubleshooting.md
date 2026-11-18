@@ -37,7 +37,8 @@ A refused command changes **nothing**.
 ## A file won't open
 
 - **A newer BIMCraft saved it:** BIMCraft refuses a file of a newer `format` and says so. Update BIMCraft.
-- **Too big:** a project over 256 MiB or an IFC over 512 MiB is refused. A file that can't fit in memory is refused before it's read.
+- **Too big:** a file is held to the memory the machine has free: one that can't fit is refused before it's read, saying so. Where
+  the free memory can't be measured, a project over 1 GiB (of JSON, unzipped) or an IFC over 512 MiB is refused.
 - **Left out:** BIMCraft opens what it knows and lists what it left out (`left_out`).
 - **IFC or Revit:** see the import report for what came in and what didn't ([[IFC]], [[Revit Files]]).
 - **Unsaved work after a crash:** open the project and choose **Recover** ([[Projects and Files]]).
@@ -47,6 +48,19 @@ A refused command changes **nothing**.
 - **Lines too thin or thick:** check the view's scale and the Line Weights ([[Line Weights and Object Styles]]); **TL** toggles thin lines.
 - **Something is missing in a view:** check Visibility/Graphics, the view range, phase filter and design option ([[Visibility and Graphics]], [[Floor Plans]]).
 - **A room says NOT ENCLOSED:** close the walls or draw a room separator ([[Rooms]]).
+
+## Slow or stuttering window
+
+- **A large project:** opening one runs off the window's thread, with a progress box and **Cancel**, so the window keeps answering.
+  Plans redraw only what changed, zooming stays sharp, and the 3D view of a very large model is **streamed**: it holds the
+  building's shell and the storeys round where you look, and brings in the rest as the camera moves.
+- **A banner says the machine is swapping:** BIMCraft (or something else) needs more memory than is free, and everything slows
+  down. Close other programs, or save and reopen the project.
+- **Windows, low frame rate:** the window paces its own frames to the monitor's refresh instead of the graphics driver's vsync,
+  which held it to a fraction of the screen's rate. To compare with the driver's vsync, start BIMCraft with the environment
+  variable `BIMCRAFT_VSYNC=1`.
+- **Big files on disk:** turn on **Compressed save** (File > Settings > Files): the 100-storey reference tower is 316 MB plain and
+  44 MB compressed ([[Projects and Files]]).
 
 ## Getting help
 

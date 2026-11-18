@@ -44,6 +44,11 @@ South, East and West. You can also place one square to a wall or an edge: it loo
 
 ![The south elevation](images/elevation-south.png)
 
+## Underlay
+
+A section or an elevation can show another section, elevation or plan faintly under it, to trace from: **Properties > Underlay**,
+or right-click a view in the Project Browser > **Show as Underlay**. See [[Floor Plans#underlay|Underlay]].
+
 ---
 
 ## For agents

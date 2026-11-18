@@ -24,11 +24,23 @@ from a tool, a dialog, or only by agents).
 | `import_cad` | Import CAD |  |  | [[CAD Import]] |
 | `reload_cad` | Reload CAD |  |  | [[CAD Import]] |
 | `ceiling` | Ceiling |  | Architecture > Ceiling | [[Ceilings]] |
+| `classification_answer` | Read Classification Answer |  |  | [[Classification]] |
+| `classification_brief` | Classification Brief |  |  | [[Classification]] |
+| `classification_check` | Check Classification |  |  | [[Classification]] |
+| `classification_parameters` | Load Classification Parameters |  |  | [[Classification]] |
+| `classification_systems` | Classification Systems |  |  | [[Classification]] |
+| `classification_table` | Load Classification Table |  |  | [[Classification]] |
+| `classify` | Classify |  |  | [[Classification]] |
 | `column` | Column | CL | Architecture > Column | [[Columns]] |
 | `component` | Component | CM | Architecture > Component | [[Components and Families]] |
 | `family` | Load Family |  | Manage > Family Editor | [[Components and Families]] |
 | `favorite` | Favorites |  | Manage > Favorites | [[Components and Families]] |
 | `symbol_set` | Load Symbol Set |  |  | [[Components and Families]] |
+| `curtain_grid` | Curtain Grid | CG |  | [[Curtain Walls]] |
+| `curtain_panel_wall` | Replace Panel with Wall | PW |  | [[Curtain Walls]] |
+| `curtain_part` | Curtain Part |  |  | [[Curtain Walls]] |
+| `curtain_parts` | Curtain Parts |  |  | [[Curtain Walls]] |
+| `curtain_segment` | Add/Remove Segments | AS |  | [[Curtain Walls]] |
 | `cabling` | Cabling | CB |  | [[Data Cabling]] |
 | `detail_line` | Detail Line | DL |  | [[Detail Lines and Line Styles]] |
 | `line_pattern` | Line Patterns |  |  | [[Detail Lines and Line Styles]] |
@@ -73,11 +85,21 @@ from a tool, a dialog, or only by agents).
 | `make_fill_pattern` | Make Fill Pattern |  |  | [[Filled Regions and Fill Patterns]] |
 | `crop` | Crop View |  |  | [[Floor Plans]] |
 | `duplicate_view` | Duplicate View | DP |  | [[Floor Plans]] |
+| `underlay` | Underlay |  |  | [[Floor Plans]] |
 | `floor` | Floor |  | Architecture > Floor | [[Floors]] |
+| `add_to_group` | Add to Group |  |  | [[Groups]] |
+| `cancel_group` | Cancel Group |  |  | [[Groups]] |
 | `create_group` | Create Group | GP |  | [[Groups]] |
 | `detail_group` | Place Detail Group |  |  | [[Groups]] |
+| `edit_group` | Edit Group | GE |  | [[Groups]] |
+| `exclude_member` | Exclude | EM |  | [[Groups]] |
+| `finish_group` | Finish Group |  |  | [[Groups]] |
 | `group_type` | Detail Groups |  |  | [[Groups]] |
+| `model_group` | Place Model Group | MG |  | [[Groups]] |
+| `remove_from_group` | Remove from Group |  |  | [[Groups]] |
 | `repeating_detail` | Repeating Detail |  |  | [[Groups]] |
+| `resolve_group` | Resolve Group Conflict |  |  | [[Groups]] |
+| `restore_excluded` | Restore All Excluded | RA |  | [[Groups]] |
 | `ungroup` | Ungroup | UG |  | [[Groups]] |
 | `compare_crosscheck` | Compare Cross-Check |  |  | [[Inspecting the Model]] |
 | `elements` | Elements |  |  | [[Inspecting the Model]] |
@@ -191,9 +213,18 @@ from a tool, a dialog, or only by agents).
 | `title_values` | Title Block Values |  |  | [[Sheets]] |
 | `edit_boundary` | Edit Boundary |  |  | [[Sketch Mode]] |
 | `sketch` | Sketch |  |  | [[Sketch Mode]] |
+| `building_code` | Building Codes |  | Manage > Building Codes | [[Stairs Ramps and Railings]] |
+| `building_code_export` | Export Building Code |  |  | [[Stairs Ramps and Railings]] |
+| `building_code_import` | Import Building Code |  |  | [[Stairs Ramps and Railings]] |
 | `railing` | Railing |  | Architecture > Railing | [[Stairs Ramps and Railings]] |
 | `ramp` | Ramp |  | Architecture > Ramp | [[Stairs Ramps and Railings]] |
 | `stair` | Stair |  | Architecture > Stair | [[Stairs Ramps and Railings]] |
+| `stair_check` | Check Stairs |  |  | [[Stairs Ramps and Railings]] |
+| `stair_display` | Stair Display |  |  | [[Stairs Ramps and Railings]] |
+| `stair_opening` | Stair Opening |  |  | [[Stairs Ramps and Railings]] |
+| `stair_sketch` | Convert Stair to Sketch |  |  | [[Stairs Ramps and Railings]] |
+| `stair_solve` | Solve Stair |  |  | [[Stairs Ramps and Railings]] |
+| `stair_storeys` | Separate Storeys |  |  | [[Stairs Ramps and Railings]] |
 | `beam` | Beam | BM |  | [[Structure]] |
 | `footing` | Isolated Footing | FI |  | [[Structure]] |
 | `strip_footing` | Wall Footing | FW |  | [[Structure]] |

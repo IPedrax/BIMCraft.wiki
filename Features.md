@@ -23,7 +23,8 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Shafts** | Cut a vertical hole through every floor, ceiling and roof it passes (for a lift or a stair). | [[Shafts]] |
 | **Roofs** | Click inside the walls for a hipped roof over any shape of building, with valleys, gable ends and courtyards worked out for you. Or draw a roof by extrusion (gable or shed). Each edge can have its own slope. | [[Roofs and Dormers]] |
 | **Dormers** | Click a roof slope to add a dormer with its own small roof and walls; the main roof opens under it. | [[Roofs and Dormers]] |
-| **Stairs** | Click where a stair starts and ends. BIMCraft works out the risers (max 180 mm) and treads (280 mm), with landings that turn left, right or back. | [[Stairs Ramps and Railings]] |
+| **Curtain walls** | Glazed façades and shopfronts: a wall whose type holds a grid pattern of panels and mullions, edited in a visual pattern editor. Fit the grid to any length, change one panel or mullion, add grid lines, merge panels, put a door in a panel. | [[Curtain Walls]] |
+| **Stairs** | Draw a stair along a line, flight by flight and landing by landing, straight or curved: L, U, winders, spirals, multistorey, or riser by riser. Its type says how it is built (cast concrete, stringers, a centre stringer, treads in a wall), and it is checked live against a building code (NBR 9050, NBR 9077, IBC, DIN 18065, Japan). | [[Stairs Ramps and Railings]] |
 | **Ramps** | Like stairs, at a slope (1 in 12 by default). | [[Stairs Ramps and Railings]] |
 | **Railings** | Click a stair or ramp for a railing down each side, or draw one along a path. | [[Stairs Ramps and Railings]] |
 | **Rooms** | Click inside walls to make a room. It finds its own boundary, area, perimeter and volume, and follows the walls when they move. | [[Rooms]] |
@@ -66,16 +67,16 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Tags and spots** | Tag any element; spot elevations and spot slopes that read heights and falls. | [[Tags and Spot Elevations]] |
 | **Detail lines** | 2D lines, arcs, circles, splines and polylines in line styles of your own. | [[Detail Lines and Line Styles]] |
 | **Filled regions** | Hatched and masking regions with fill patterns, including patterns you draw yourself or load from PAT files. | [[Filled Regions and Fill Patterns]] |
-| **Groups** | Detail groups and repeating details. | [[Groups]] |
+| **Groups** | Model groups and detail groups: place them again and again, Edit Group changes every copy, Exclude one member, flexible groups that stretch with the levels; repeating details. | [[Groups]] |
 | **Measure** | A ruler between two points with its length, angle and x/y parts. | [[Measure]] |
 
 ## Views
 
 | Feature | What you can do | Page |
 |---|---|---|
-| **Floor and ceiling plans** | A plan and a reflected ceiling plan per level, with Revit's view range (cut plane, bottom, view depth), crop regions, duplicates and dependent views. | [[Floor Plans]] |
+| **Floor and ceiling plans** | A plan and a reflected ceiling plan per level, with Revit's view range (cut plane, bottom, view depth), crop regions, duplicates and dependent views. Show any plan, section or elevation faintly under a view to trace from (underlay). | [[Floor Plans]] |
 | **Sections and elevations** | Cut a section anywhere; place elevations looking at any side. | [[Sections and Elevations]] |
-| **3D view** | Orbit, pan and zoom; perspective cameras; section box; work planes; shaded, hidden line or wireframe; edges, silhouettes and ambient shadows; paint faces. Drawn on the graphics card where one is available. | [[3D View]] |
+| **3D view** | Orbit, pan and zoom; perspective cameras; section box; work planes; shaded, hidden line or wireframe; edges, silhouettes and ambient shadows; paint faces; fly through it with W A S D and the mouse. Drawn on the graphics card where one is available. | [[3D View]] |
 | **Scale, detail and style** | Each view's scale (metric or imperial), detail level (coarse, medium, fine) and visual style. | [[View Settings]] |
 | **Visibility and graphics** | Hide or override categories, elements and filters per view; temporary hide and isolate; view filters; view templates. | [[Visibility and Graphics]] |
 | **Line weights and styles** | Pens 0 to 16, true line weights on paper, object styles per category, by technical standard (ISO, NBR, ANSI, EU, JIS). | [[Line Weights and Object Styles]] |
@@ -98,6 +99,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Phasing** | Existing, demolished, new and temporary work, shown by phase filters. | [[Phasing and Design Options]] |
 | **Design options** | Keep alternative designs side by side and pick one. | [[Phasing and Design Options]] |
 | **Units and language** | Metric or imperial units; the project's drawings in English, Portuguese, Spanish, Swedish, Czech, French, German, Dutch, Italian, Polish or Vietnamese. | [[Project Settings]] |
+| **Classification** | Give elements Uniclass, OmniClass, UniFormat, MasterFormat, NBR 15965, CoClass, CCI, NL-SfB or COBie codes from the tables you hold, by hand or with the AI assistant; written to IFC. | [[Classification]] |
 | **Coordinates** | Project Base Point, Survey Point, named sites and shared coordinates, written to IFC as a georeference. | [[Coordinates and Location]] |
 
 ## Files and exchange
@@ -121,6 +123,7 @@ list follows version 0.12. BIMCraft is in early development, so a few things are
 | **Agents** | Every command can be run by an AI agent over MCP, by a script, or from the command line, on a project of its own or on the one open in your window. | [[Working with Agents]] |
 | **Assistant** | A chat inside BIMCraft with Claude, OpenAI's models or Gemini, on your own key, that changes the open project for you. Each message is one undo step. | [[Assistant]] |
 | **Co-Work** | Work on one project with others at the same time, on the same network or over the internet, encrypted. | [[Co-Work]] |
+| **PyAddins** | Your own tools in Python: run them from the Player with a form, or as buttons on the PyAddins tab. An AI agent can write them for you. | [[PyAddins]] |
 | **Plugins** | Add your own tools as WebAssembly plugins that run in a sandbox. | [[Plugins]] |
 
 ## The app

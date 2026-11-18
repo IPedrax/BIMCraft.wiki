@@ -3,7 +3,7 @@
 Every level has a **floor plan** and a **ceiling plan**. A plan is the building cut horizontally and seen from above (a ceiling
 plan, looking up). Plans are views: they're drawn from the model each time and never hold a drawing of their own.
 
-**On this page:** [What a plan shows](#what-a-plan-shows) · [View range](#view-range) · [Crop](#crop) · [Duplicate a plan](#duplicate-a-plan) · [Ceiling plans](#ceiling-plans) · [For agents](#for-agents)
+**On this page:** [What a plan shows](#what-a-plan-shows) · [View range](#view-range) · [Crop](#crop) · [Duplicate a plan](#duplicate-a-plan) · [Ceiling plans](#ceiling-plans) · [Underlay](#underlay) · [For agents](#for-agents)
 
 ---
 
@@ -50,6 +50,37 @@ A plan view's name, view range and crop are in Properties.
 
 The Project Browser lists a **Ceiling Plan** for each level. It looks up, draws ceilings and tile grids, and shows lighting.
 
+## Underlay
+
+An **underlay** shows another view faintly under (or over) the one you're working in, to trace from or line things up with:
+the floor below, the floor above, or any plan, section or elevation. Plans, sections and elevations can underlay one another.
+It is like Archicad's Trace & Reference, freer than Revit's Underlay.
+
+1. With nothing selected, in **Properties > Underlay**, tick **Show Underlay**. A plan starts with the **level below**.
+2. Pick the view it shows. Or right-click a plan, section or elevation in the **Project Browser** and choose **Show as Underlay**.
+3. **Underlay Settings > Edit…** (or **UD**) has the rest:
+
+| Setting | What it does |
+|---|---|
+| **On** / **View** | Show it, and which view. |
+| **Colour** | Eight swatches or your own; the whole underlay is drawn in it. |
+| **Fills** | Draw its fills and patterns in a light wash of the colour, or leave them out. |
+| **Hide annotation** | On by default: leaves out its dimensions, tags, notes, grids, levels, marks and lettering. |
+| **Behind / in front** | Under the view (the default) or over it. |
+| **Move** and **Rotate** | Pick points in the view (the dialog stands aside); **Esc** stops. **Reset Position** puts it back. |
+
+![Underlay Settings, and the level below shown under a plan](images/underlay.png)
+
+*Underlay Settings, and the level below shown under a plan in one colour.*
+
+Good to know:
+
+- The underlay is drawn as **its own view** draws: its view range, Visibility/Graphics, template, detail level and crop.
+- It lines up by the **internal origin**. In a section, that is where the origin falls along the section's line, at height 0.
+- You can't **select** anything in it, but you can **snap** to its lines: their ends, middles and crossings with your own.
+- It is saved with the view, and a duplicate of the view has it too. Deleting the view it shows takes it off.
+- It is a working aid: it is **not printed, exported or put on sheets**. A ceiling plan shows none.
+
 ### In pictures
 
 ![A floor plan](images/plan-fine.png)
@@ -65,11 +96,13 @@ The Project Browser lists a **Ceiling Plan** for each level. It looks up, draws 
 modify {"id": "@lv", "view_range": {"cut": 1500}}
 crop {"view": "Level 1", "region": [[-1000,-1000],[9000,7000]]}
 duplicate_view {"view": "Level 1", "mode": "dependent", "name": "Level 1 - Kitchen"}
+underlay {"view": "Level 2", "source": "Level 1", "color": "#2060c0", "fills": false}
 ```
 
 - A plan's view range is a field of its **level**: `modify {id: <level>, view_range: {top?, cut?, bottom?, depth?}}` (merged).
 - `crop {view, region: [[x,y],[x,y]] | null}`: south-west and north-east corners in plan mm; `null` uncrops; with no region it crops to what is shown.
 - `duplicate_view {view, mode?: duplicate|detailing|dependent, name?}`: names default to `<view> Copy 1`.
+- `underlay {view, source?: view|null, on?, color?: "#rrggbb"|[r,g,b], fills?, hide_annotation?, front?, offset?: [x,y], move?: [dx,dy], angle?, rotate?: degrees, about?: [x,y], reset?}`: another view under plan, section or elevation `view`. `source` picks it (by name or id) and turns it on; `null` takes it off; `on: false` hides it, keeping its settings. `offset` (mm, in the view's own axes) and `angle` (degrees counter-clockwise) place it; `move` and `rotate` (about `about`) move it by as much again; `reset` puts it back on the internal origin. With only `view`, says what the view has.
 - `render {"view": "Level 1", "path": "plan.png"}`; `"ceiling": true` for the reflected ceiling plan. `width`/`height` set the size.
 
 Related: [[View Settings]], [[Visibility and Graphics]], [[Sections and Elevations]].

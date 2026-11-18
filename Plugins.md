@@ -1,6 +1,7 @@
 # Plugins
 
-**Plugins** add your own tools to BIMCraft. A plugin is a **WebAssembly** module that runs in a **sandbox**: it has no files,
+**Plugins** add your own tools to BIMCraft. (For quick tools of your own in Python, with a form and a ribbon button, see
+[[PyAddins]].) A plugin is a **WebAssembly** module that runs in a **sandbox**: it has no files,
 clock, randomness or network, and reaches the model **only through commands**, so validation and rollback apply to it too.
 
 **On this page:** [Install a plugin](#install-a-plugin) · [What a plugin can do](#what-a-plugin-can-do) · [Write one](#write-one) · [For agents](#for-agents)
